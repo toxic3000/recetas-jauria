@@ -1,5 +1,5 @@
-// Guarda la app en el teléfono para que abra sin internet. Versión 6d5d81ed2f
-const CACHE='jauria-6d5d81ed2f',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=[];
+// Guarda la app en el teléfono para que abra sin internet. Versión 3f93668976
+const CACHE='jauria-3f93668976',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(BASE).then(()=>c.addAll(LIBS).catch(()=>{}))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
