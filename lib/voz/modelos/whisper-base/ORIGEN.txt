@@ -1,0 +1,2 @@
+whisper-base (onnx-community/whisper-base, commit 27a07b4b52b3a4c5886134bb4320e93e1a4bbc7c)
+Modelo original de OpenAI, licencia MIT (ver LICENSE-whisper)
