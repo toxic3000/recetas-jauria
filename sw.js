@@ -1,0 +1,13 @@
+// Guarda la app en el teléfono para que abra sin internet. Versión 6d5d81ed2f
+const CACHE='jauria-6d5d81ed2f',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=[];
+self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(BASE).then(()=>c.addAll(LIBS).catch(()=>{}))).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+  const q=e.request;if(q.method!=='GET'||new URL(q.url).origin!==location.origin)return;
+  // primero lo guardado (abre al instante y sin internet); si hay internet, se actualiza para la próxima
+  e.respondWith(caches.open(CACHE).then(async c=>{
+    const ya=await c.match(q,{ignoreSearch:true})||(q.mode==='navigate'?await c.match('index.html'):null);
+    const red=fetch(q).then(r=>{if(r.ok)c.put(q,r.clone());return r}).catch(()=>null);
+    return ya||await red||new Response('Sin internet',{status:503});
+  }));
+});
