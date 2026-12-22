@@ -1,0 +1,23 @@
+# Cada lunes junta los precios promedio de las fuentes oficiales y guarda los nuevos
+name: Precios promedio
+on:
+  schedule:
+    - cron: '20 11 * * 1'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  precios:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Juntar precios
+        run: python3 herramientas/precios.py
+      - name: Guardar si cambiaron
+        run: |
+          git diff --quiet -- precios.json && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Precios promedio al día" -- precios.json
+          git push
