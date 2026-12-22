@@ -1,5 +1,5 @@
-// Guarda la app en el teléfono para que abra sin internet. Versión a3f7772b4f
-const CACHE='jauria-a3f7772b4f',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js"];
+// Guarda la app en el teléfono para que abra sin internet. Versión 089afeb97b
+const CACHE='jauria-089afeb97b',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js"];
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(BASE.map(u=>new Request(u,{cache:'reload'}))).then(()=>c.addAll(LIBS).catch(()=>{}))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(l=>Promise.all(l.filter(k=>k!==CACHE&&k!==LECTOR&&k!==OIDO).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 self.addEventListener('fetch',e=>{
