@@ -1,6 +1,6 @@
-const HUELLA='12fe5bc7cbdf14fc6d49e28e55ff4b19d156de2b0e4f91f13384ac085f0568da';
-// Guarda la app en el teléfono para que abra sin internet. Versión 73e9988228
-const CACHE='jauria-73e9988228',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',LIBC='libs-0283fd3b',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js", "lib/jspdf/4.2.1/jspdf.umd.min.js"];
+const HUELLA='4ab42709fe61998861019e9a45940ff775647142b79f7afd6f3e155ca45a7679';
+// Guarda la app en el teléfono para que abra sin internet. Versión 64c63bc9be
+const CACHE='jauria-64c63bc9be',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',LIBC='libs-0283fd3b',BASE=["./", "index.html", "manifest.webmanifest", "icono-180.png", "icono-192.png", "icono-512.png", "icono-mask.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js", "lib/jspdf/4.2.1/jspdf.umd.min.js"];
 const esApp=async r=>r.ok&&(t=>t.includes('recetas-jauria')&&t.trimEnd().endsWith('</html>'))(await r.clone().text());
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{
   const r=await fetch(new Request('./',{cache:'reload'}));if(!await esApp(r))throw Error('no es la app');
