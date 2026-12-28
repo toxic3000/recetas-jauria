@@ -452,6 +452,7 @@ body:has(#nav:not([hidden])) #toast{bottom:calc(92px + env(safe-area-inset-botto
 #ingc{margin:14px 0 10px}#ingc p{margin:0 0 6px;font-weight:600}#ingc .bv{height:8px;border-radius:4px;background:var(--azull);overflow:hidden}#ingc .bv i{display:block;height:100%;background:var(--azul);transition:width .2s}
 #ingc .bs{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#ingc .btn{min-height:48px;padding:6px 14px;font-size:16px}#ingc .btn[aria-pressed=true]{background:var(--azul)!important;color:var(--azult);border-color:var(--azul)!important}
 .ing li.parte{font:700 18px/1.2 var(--serif);color:var(--azul);padding:16px 0 4px}#ding .ing li.parte{color:var(--who)}
+#pasl li.parte{display:block;min-height:0;padding:18px 0 2px;border:0;font:700 19px/1.25 var(--serif);color:var(--azul)}
 .ing .enp{display:block;font-size:14px;color:var(--dim);text-decoration:none!important}
 #ver .dpg[data-dpgh="2"] ol>li::before{display:none}li:has(>.npaso){min-height:56px}.npaso{position:absolute;left:0;top:0;width:48px;height:48px;border-radius:50%;border:2px solid var(--azul);background:var(--azul);color:var(--azult);font:700 19px/1 var(--serif);padding:0}
 .npaso[aria-pressed=true]{background:var(--panel);color:var(--azul)}li:has(.npaso[aria-pressed=true])>span{color:var(--dim);text-decoration:line-through}
@@ -1566,7 +1567,7 @@ const preguntar=(t,p,si)=>new Promise(ok=>{$('dt').textContent=t;$('dp').textCon
 
 let deTodo=false,todoY=0;
 function casa(){ir(deTodo?'todo':'home');lista()}
-const NOVS=[["2.3.2","La nutrición ya cuenta lo que antes se saltaba: la carne del caldo de res y de las milanesas, la pasta de la lasaña y la sal del consomé en polvo.",""],["2.3.2","Descuento el hueso, la cáscara y el olote, y le digo cuánto supuse.",""],["2.3.2","Si la receta rinde «1 pastel», le doy las calorías por rebanada, no las del pastel entero. Usted cambia cuántas rebanadas salen.",""],["2.3.2","Al ordenar por «Menos sal», las recetas que dicen «sal al gusto» van al final, porque no se sabe cuánta llevan.",""],["2.3.2","Pregunte «¿tiene hierro?» o «¿cuánta sal tiene?» y le digo cuánto por porción y de qué ingrediente viene.",""],["2.3.2","En los datos de cada receta le digo de dónde sale cada número y cuáles son aproximados.",""],["2.3.1","Las alergias avisan más: reconozco nombres en inglés (butter, flour, shrimp), palabras de etiqueta, marcas comunes, y más pescados, panes y pastas.",""],["2.3.1","Si anota una alergia mal escrita o que no conozco, se lo digo y le ofrezco corregirla con un toque. También si ya la tenía anotada.",""],["2.3.1","Quité avisos que sobraban, como los de «leche de coco» o «concha de naranja».",""],["2.3.1","Al preguntar «¿lleva…?» ya no digo «no» si no lo sé: le digo qué revisar en la etiqueta.",""],["2.3.1","Pregunte «¿cómo sé que ya está?», «¿cuánto puede estar fuera?» o «¿cómo lo descongelo?». Las temperaturas y las horas son de CDC y FDA.",""],["2.3.1","Busque «que pueda comer Ana» y le enseño solo recetas sin lo que ella no come.",""],["2.3.1","Al adaptar una receta reviso las alergias de su familia, y los pasos cambian junto con los ingredientes.",""],["2.3.0","Recetaro tiene icono nuevo: una cazuela de barro con el recetario abierto.",""],["2.3.0","Al abrir ya ve sus recetas. Para ver solo postres, una colección o cambiar el orden, toque «Filtrar y ordenar».",""],["2.3.0","Tome foto a una o a varias hojas del cuaderno. Las enderezo, les quito la sombra y, si cierra antes de terminar, ahí siguen.","nueva"],["2.3.0","Pase su cuaderno de 12 en 12 hojas: cada hoja puede quedar como una receta aparte, con su foto.","nueva"],["2.3.0","Si no entiendo la letra, guardo la foto de la hoja y usted me la cuenta o la escribe viéndola.","nueva"],["2.3.0","Las fotos se toman o se escogen con un botón. La del platillo la mueve, acerca o gira con «Acomodar». Tóquelas para verlas en grande.",""],["2.3.0","Mientras cuenta una receta, lo que va diciendo se guarda solo. Si se corta, puede seguir donde iba.","nueva"],["2.3.0","«Pegar lo que copié» reconoce solo si es una receta, un enlace o varias recetas juntas.","nueva"],["2.3.0","El botón «Empezar a cocinar» está siempre a la vista en la receta y le dice en qué paso se quedó.",""],["2.3.0","El menú de la semana abre en el día de hoy.","irmenu"],["2.3.0","En «Más opciones» puede escribir qué busca con sus palabras: copia, letra, imprimir.","irtodo"],["2.2.0","Pegue el enlace de un video de TikTok, Instagram, YouTube o Facebook y yo guardo la receta. Si le falta algo, le digo qué.","nueva"],["2.2.0","El temporizador puede sonar con el teléfono bloqueado, y los números se ven enormes. Pruébelo primero con 1 minuto.","irreloj"],["2.2.0","Ponga su ciudad y sus recetas le dicen más o menos cuánto cuestan, y cuánto por persona, si la receta dice para cuántas personas es. Si falta un precio, se lo digo. También puede comparar ciudades.","ircat"],["2.2.0","Después de comer, abra la receta, toque «Que califiquen todos» y pásense el teléfono. El ranking dice cuál va ganando.","irrank"],["2.2.0","Vea el PDF antes de mandarlo. Quien lo reciba puede guardar la receta en su Recetaro con el botón que trae.",""],["2.2.0","En el súper, «Lo de siempre» agrega lo que compra cada semana, y «Estoy en la tienda» le muestra en grande solo lo que falta.","irsuper"],["2.2.0","Al leer un cuaderno, un dictado o un mensaje, primero le enseño lo que entendí. Toque un renglón para corregirlo.","nueva"],["2.2.0","Busque como habla: «menos de 30 minutos», «barato» o «sin gluten».",""],["2.2.0","Ponga sus fechas y el menú de la semana en el calendario de su teléfono, con aviso. En Android, el aviso depende de su calendario.","irfec"],["2.2.0","«¿Cómo hago para…?» le explica lo más usado en tres pasos. Y con «Inicio sencillo» ve cuatro botones grandes.","ajir"],["2.1.1","Lo que deja a medias ya no se pierde: aunque se cierre la app, al volver le ofrece seguir.",""],["2.1.1","Reconoce mejor las alergias, escritas como usted habla: «intolerante a la lactosa», «celíaca», «vegetariano».","irnoc"],["2.1.1","Los temporizadores entienden «treinta y cinco minutos» y la pantalla no se apaga mientras corren.",""],["2.1.1","Hay un tamaño de letra más grande, y casi todo lo que borra se puede deshacer.","irletra"],["2.1.1","Más fácil de instalar: al abrir la liga sale un botón o una guía con dibujos, según el teléfono.",""],["2.1.0","Las recetas de TikTok, reels y shorts ya se guardan: pegue el texto, elija una captura o deje que la app escuche el video.","nueva"],["2.1.0","Todas las recetas llevan la huellita con los colores de su bandera. Si alguna no es de ahí, ábrala y tóquela para cambiarla.",""],["2.1.0","Los precios dicen de qué mes son, de qué ciudad, estado y país, y cuándo se buscaron por última vez.","ircat"],["2.1.0","El botón «atrás» del teléfono regresa una pantalla en lugar de cerrar la app, y todo abre más rápido.",""],["2.0.0","Ya sabe cuánto cuesta cada receta sin anotar nada: usa precios promedio de su ciudad. Si anota lo que usted paga, gana el suyo.","ircat"],["2.0.0","Le digo cómo gastar menos: la marca más barata o algo parecido, y en qué tienda le sale mejor lo que ya ha comprado.","ircat"],["2.0.0","Los precios se actualizan por internet. Le aviso antes si va a usar datos o wifi.","ircat"],["2.0.0","La nutrición trae azúcares, sodio, grasa saturada, calcio, hierro y vitaminas, con el por ciento de lo que se necesita al día.","nueva"],["1.9.0","Capturar una receta ahora va por partes, con botones para las cantidades y los pasos. Al final le digo qué es lo que la receta no dice, como a cuántos grados va el horno, para que lo complete.","nueva"],["1.9.0","Sus recetas pueden ser de cualquier país, con una huellita de los colores de su bandera. Toque una y ve todas las de ese lugar.","irpais"],["1.9.0","Las recetas se hacen PDF con su propio membrete: su nombre, su frase, sus datos y hasta su logotipo.","irmemb"],["1.9.0","Hay cinco temas de color más: Cielo, Lavanda, Fresa con crema, Limón y hierbabuena, y Mole negro. Cada tipo de platillo tiene también su color.","irtema"],["1.8.0","Escoja sus colores: hay 13 temas, claro u oscuro, y ahora pintan toda la app, también la receta y el modo cocina. Abajo hay una barra para llegar a todo con un toque. La portada le propone una receta cada día, los ingredientes le dicen en qué paso van, y al cocinar ve lo que lleva cada paso y cuánto falta.","irtema"],["1.7.0","Se llama Recetaro y estrena cara: barro y talavera. La portada, la receta y el modo cocina se ven distintos para que sepa en qué parte va. Regresó «Desde una liga de internet»: pegue la liga de una página o de un video y la lleno yo. Las 50 recetas traen foto de referencia. Y quien abre la liga que usted manda por WhatsApp ya la puede usar aunque no tenga Claude.",""],["1.6.0","Ahora puede contar la receta en voz alta: toque «Agregar receta», luego «Contándola en voz alta» y el botón grande. Yo escribo lo que dijo aquí en su teléfono, sin internet y sin mandar su voz a nadie, y le separo los ingredientes y los pasos. La primera vez preparo el oído de la app (unos 80 MB); conviene estar en wifi.","nueva"],["1.5.0","Ahora puede tomarle foto a la receta del cuaderno y yo leo la letra, aquí mismo en su teléfono y sin internet. Toque «Agregar receta» y luego «Foto del cuaderno». También le leo la foto del ticket del súper para sacar los precios. Revise lo que leí antes de guardar: con letra a mano puedo equivocarme.","nueva"],["1.4.0","Las recetas que manda llevan su nombre, y quien las recibe ve quién se las mandó. Si le vuelven a mandar una receta con cambios, se pone al día y la suya queda en «Versiones anteriores». Ahora puede mandar una colección completa en un solo enlace, y cuando haya una versión nueva del recetario se lo aviso para estrenarla con un toque.","nueva"],["1.3.0","El recetario ya puede vivir solo en su teléfono: sin cuenta, sin contraseña y sin internet. Al compartir una receta, el mensaje lleva un enlace; quien lo toca la guarda en su recetario con un toque, con todo y foto. Y con el Respaldo pasa todo su recetario a otro teléfono.","nueva"],["1.2.0","Volvieron las funciones, ahora hechas aquí mismo y sin ninguna IA: las calorías de cada receta, adaptarla (sin gluten, sin carne, para más gente…), leerla de un PDF, Word o texto, separar varias de una vez, el precio de un ticket pegado y preguntas rápidas sobre la receta. Para una foto del cuaderno, copie el texto con el iPhone y péguelo.","nueva"],["1.1.0","Su recetario ya no depende de ninguna suscripción: quité las funciones que la necesitaban. Para agregar una receta, díctela o pegue un mensaje de WhatsApp y separo los ingredientes y los pasos aquí mismo, en su teléfono.","nueva"],["1.0.0","La uno. Revisión completa: la copia del recetario ya guarda también las fotos de los pasos, el presupuesto, las recetas pedidas y las fechas de caducidad. Y ya no se esconden las respuestas guardadas después de poner un precio por kilo.",""],["0.9.9","Todo se lee mejor: revisé el contraste de cada texto en los 4 temas, de día y de noche. Los botones naranjas de Terracota y los textos grises de Jauría quedaron más oscuros.",""],["0.9.8","Más rápido con muchas recetas: el inicio muestra de 60 en 60, y el buscador y «¿Qué cocino hoy?» ya no se traban.",""],["0.9.7", "Esta página: lo nuevo del recetario, con un botón para probar cada cosa.", ""], ["0.9.6", "Notas en los pasos: al cocinar, anote lo suyo en un paso («con la mitad de sal») y le sale la próxima vez.", ""], ["0.9.5", "Va bien con: en cada receta anote con qué la sirve y ábralo con un toque. Le sugiero lo que cocinó el mismo día.", ""], ["0.9.4", "Dificultad: cada receta dice si es fácil, media o difícil; la cambia con un toque. Ordene por «Más fáciles».", ""], ["0.9.3", "Cuando sube de precio: al guardar un precio le digo cuánto subió o bajó desde la vez pasada.", "irsuper"], ["0.9.2", "Caducidad en la despensa: anote la fecha del empaque y le aviso qué usar pronto.", "irdes"], ["0.9.1", "Su marca de cada cosa en la lista del súper, en «Pasillos y marcas».", "irsuper"], ["0.9.0", "Reto del mes: tres platillos que tiene olvidados, y cuántas semanas seguidas lleva cocinando.", "irmes"], ["0.8.9", "Presupuesto del mes: diga cuánto quiere gastar y anote sus compras; se suman solas.", "irpre"], ["0.8.8", "Fotos de los pasos: al cocinar, tome una foto de cómo debe verse un paso.", ""], ["0.8.7", "A quién le gustó: al anotar cómo quedó, marque a quién le gustó; vea lo que le gusta a cada quien.", "irgus"], ["0.8.6", "Etiquetas para el congelador, para imprimir, con la fecha y hasta cuándo usarlo.", "irsob"], ["0.8.5", "Palabras de cocina explicadas: toque «acitronar», «a fuego lento»… en los pasos.", ""], ["0.8.4", "Cambiar de molde: si la receta pide molde de 24 cm y el suyo es de 28, ajusto las cantidades.", ""], ["0.8.3", "Pedir recetas a la familia: haga la lista de las que le faltan y a quién pedírselas.", "irfam"], ["0.8.2", "Loncheras en el menú: marque qué sirve para lonchera y lo que sobre del día anterior.", "irmenu"], ["0.8.1", "Aparatos: cada receta dice qué necesita (horno, licuadora…). Busque «sin horno».", ""], ["0.8.0", "Su año en la cocina: lo que más cocinó, cuánto gastó y más.", "irmes"], ["0.7.9", "Lo que usó de la despensa: al anotar cómo quedó, toque lo que se acabó y pasa a la lista.", ""], ["0.7.8", "Cuánto tarda usted: al cocinar mido el tiempo y le digo cuánto tarda usted, no la receta.", ""], ["0.7.6", "Cocinar doble y congelar la mitad, desde el menú.", "irmenu"], ["0.7.5", "Por probar: aparte recetas para probarlas; salen al armar la semana.", ""], ["0.7.4", "Le aviso un día antes (o dos) lo que hay que dejar listo.", ""], ["0.7.3", "Estrellas: califique cada vez que cocina; ordene por «Las que más gustan».", ""], ["0.7.2", "¿Sí la cocinó ayer? Le pregunto lo del menú de ayer y lo anoto con un toque.", ""], ["0.7.1", "Su mes en la cocina: lo que cocinó, lo que gastó y lo que tiene olvidado.", "irmes"], ["0.7.0", "De temporada: qué frutas y verduras están baratas y buenas este mes.", "irtemp"], ["0.6.9", "Usar primero lo que hay en casa al armar la semana, y día de sobras.", "irmenu"], ["0.6.7", "Calorías por persona en el menú, y orden «Menos calorías».", ""], ["0.6.5", "Imprimir el menú de la semana y la lista del súper en una hoja.", "irmenu"], ["0.6.4", "Imprimir una receta en hoja carta, con letra grande.", ""], ["0.5.9", "Temporizadores que suenan hasta que los apaga, con +1 minuto y pausa.", ""]];
+const NOVS=[["2.3.3","Leo mejor los enlaces: si la página trae varias recetas, usted escoge cuáles guardar. También sigo el pin de Pinterest hasta la receta original.",""],["2.3.3","Si un enlace no se puede leer, le digo la razón: el sitio no lo permite, ya no existe, es un perfil o es solo una foto.",""],["2.3.3","Puede pegar una dirección sin «https», y también el enlace de una receta en PDF.",""],["2.3.3","Quito de los pasos los anuncios, los créditos de foto, los datos de la canción y los comentarios.",""],["2.3.3","Las partes de una receta, como «Para la base» y «Para el relleno», se quedan como títulos.",""],["2.3.3","Al dictar entiendo mejor de quién es la receta, y si se corrige a la mitad, hago caso a lo último.",""],["2.3.3","Las recetas con ingredientes en inglés ya cuentan su nutrición.",""],["2.3.2","La nutrición ya cuenta lo que antes se saltaba: la carne del caldo de res y de las milanesas, la pasta de la lasaña y la sal del consomé en polvo.",""],["2.3.2","Descuento el hueso, la cáscara y el olote, y le digo cuánto supuse.",""],["2.3.2","Si la receta rinde «1 pastel», le doy las calorías por rebanada, no las del pastel entero. Usted cambia cuántas rebanadas salen.",""],["2.3.2","Al ordenar por «Menos sal», las recetas que dicen «sal al gusto» van al final, porque no se sabe cuánta llevan.",""],["2.3.2","Pregunte «¿tiene hierro?» o «¿cuánta sal tiene?» y le digo cuánto por porción y de qué ingrediente viene.",""],["2.3.2","En los datos de cada receta le digo de dónde sale cada número y cuáles son aproximados.",""],["2.3.1","Las alergias avisan más: reconozco nombres en inglés (butter, flour, shrimp), palabras de etiqueta, marcas comunes, y más pescados, panes y pastas.",""],["2.3.1","Si anota una alergia mal escrita o que no conozco, se lo digo y le ofrezco corregirla con un toque. También si ya la tenía anotada.",""],["2.3.1","Quité avisos que sobraban, como los de «leche de coco» o «concha de naranja».",""],["2.3.1","Al preguntar «¿lleva…?» ya no digo «no» si no lo sé: le digo qué revisar en la etiqueta.",""],["2.3.1","Pregunte «¿cómo sé que ya está?», «¿cuánto puede estar fuera?» o «¿cómo lo descongelo?». Las temperaturas y las horas son de CDC y FDA.",""],["2.3.1","Busque «que pueda comer Ana» y le enseño solo recetas sin lo que ella no come.",""],["2.3.1","Al adaptar una receta reviso las alergias de su familia, y los pasos cambian junto con los ingredientes.",""],["2.3.0","Recetaro tiene icono nuevo: una cazuela de barro con el recetario abierto.",""],["2.3.0","Al abrir ya ve sus recetas. Para ver solo postres, una colección o cambiar el orden, toque «Filtrar y ordenar».",""],["2.3.0","Tome foto a una o a varias hojas del cuaderno. Las enderezo, les quito la sombra y, si cierra antes de terminar, ahí siguen.","nueva"],["2.3.0","Pase su cuaderno de 12 en 12 hojas: cada hoja puede quedar como una receta aparte, con su foto.","nueva"],["2.3.0","Si no entiendo la letra, guardo la foto de la hoja y usted me la cuenta o la escribe viéndola.","nueva"],["2.3.0","Las fotos se toman o se escogen con un botón. La del platillo la mueve, acerca o gira con «Acomodar». Tóquelas para verlas en grande.",""],["2.3.0","Mientras cuenta una receta, lo que va diciendo se guarda solo. Si se corta, puede seguir donde iba.","nueva"],["2.3.0","«Pegar lo que copié» reconoce solo si es una receta, un enlace o varias recetas juntas.","nueva"],["2.3.0","El botón «Empezar a cocinar» está siempre a la vista en la receta y le dice en qué paso se quedó.",""],["2.3.0","El menú de la semana abre en el día de hoy.","irmenu"],["2.3.0","En «Más opciones» puede escribir qué busca con sus palabras: copia, letra, imprimir.","irtodo"],["2.2.0","Pegue el enlace de un video de TikTok, Instagram, YouTube o Facebook y yo guardo la receta. Si le falta algo, le digo qué.","nueva"],["2.2.0","El temporizador puede sonar con el teléfono bloqueado, y los números se ven enormes. Pruébelo primero con 1 minuto.","irreloj"],["2.2.0","Ponga su ciudad y sus recetas le dicen más o menos cuánto cuestan, y cuánto por persona, si la receta dice para cuántas personas es. Si falta un precio, se lo digo. También puede comparar ciudades.","ircat"],["2.2.0","Después de comer, abra la receta, toque «Que califiquen todos» y pásense el teléfono. El ranking dice cuál va ganando.","irrank"],["2.2.0","Vea el PDF antes de mandarlo. Quien lo reciba puede guardar la receta en su Recetaro con el botón que trae.",""],["2.2.0","En el súper, «Lo de siempre» agrega lo que compra cada semana, y «Estoy en la tienda» le muestra en grande solo lo que falta.","irsuper"],["2.2.0","Al leer un cuaderno, un dictado o un mensaje, primero le enseño lo que entendí. Toque un renglón para corregirlo.","nueva"],["2.2.0","Busque como habla: «menos de 30 minutos», «barato» o «sin gluten».",""],["2.2.0","Ponga sus fechas y el menú de la semana en el calendario de su teléfono, con aviso. En Android, el aviso depende de su calendario.","irfec"],["2.2.0","«¿Cómo hago para…?» le explica lo más usado en tres pasos. Y con «Inicio sencillo» ve cuatro botones grandes.","ajir"],["2.1.1","Lo que deja a medias ya no se pierde: aunque se cierre la app, al volver le ofrece seguir.",""],["2.1.1","Reconoce mejor las alergias, escritas como usted habla: «intolerante a la lactosa», «celíaca», «vegetariano».","irnoc"],["2.1.1","Los temporizadores entienden «treinta y cinco minutos» y la pantalla no se apaga mientras corren.",""],["2.1.1","Hay un tamaño de letra más grande, y casi todo lo que borra se puede deshacer.","irletra"],["2.1.1","Más fácil de instalar: al abrir la liga sale un botón o una guía con dibujos, según el teléfono.",""],["2.1.0","Las recetas de TikTok, reels y shorts ya se guardan: pegue el texto, elija una captura o deje que la app escuche el video.","nueva"],["2.1.0","Todas las recetas llevan la huellita con los colores de su bandera. Si alguna no es de ahí, ábrala y tóquela para cambiarla.",""],["2.1.0","Los precios dicen de qué mes son, de qué ciudad, estado y país, y cuándo se buscaron por última vez.","ircat"],["2.1.0","El botón «atrás» del teléfono regresa una pantalla en lugar de cerrar la app, y todo abre más rápido.",""],["2.0.0","Ya sabe cuánto cuesta cada receta sin anotar nada: usa precios promedio de su ciudad. Si anota lo que usted paga, gana el suyo.","ircat"],["2.0.0","Le digo cómo gastar menos: la marca más barata o algo parecido, y en qué tienda le sale mejor lo que ya ha comprado.","ircat"],["2.0.0","Los precios se actualizan por internet. Le aviso antes si va a usar datos o wifi.","ircat"],["2.0.0","La nutrición trae azúcares, sodio, grasa saturada, calcio, hierro y vitaminas, con el por ciento de lo que se necesita al día.","nueva"],["1.9.0","Capturar una receta ahora va por partes, con botones para las cantidades y los pasos. Al final le digo qué es lo que la receta no dice, como a cuántos grados va el horno, para que lo complete.","nueva"],["1.9.0","Sus recetas pueden ser de cualquier país, con una huellita de los colores de su bandera. Toque una y ve todas las de ese lugar.","irpais"],["1.9.0","Las recetas se hacen PDF con su propio membrete: su nombre, su frase, sus datos y hasta su logotipo.","irmemb"],["1.9.0","Hay cinco temas de color más: Cielo, Lavanda, Fresa con crema, Limón y hierbabuena, y Mole negro. Cada tipo de platillo tiene también su color.","irtema"],["1.8.0","Escoja sus colores: hay 13 temas, claro u oscuro, y ahora pintan toda la app, también la receta y el modo cocina. Abajo hay una barra para llegar a todo con un toque. La portada le propone una receta cada día, los ingredientes le dicen en qué paso van, y al cocinar ve lo que lleva cada paso y cuánto falta.","irtema"],["1.7.0","Se llama Recetaro y estrena cara: barro y talavera. La portada, la receta y el modo cocina se ven distintos para que sepa en qué parte va. Regresó «Desde una liga de internet»: pegue la liga de una página o de un video y la lleno yo. Las 50 recetas traen foto de referencia. Y quien abre la liga que usted manda por WhatsApp ya la puede usar aunque no tenga Claude.",""],["1.6.0","Ahora puede contar la receta en voz alta: toque «Agregar receta», luego «Contándola en voz alta» y el botón grande. Yo escribo lo que dijo aquí en su teléfono, sin internet y sin mandar su voz a nadie, y le separo los ingredientes y los pasos. La primera vez preparo el oído de la app (unos 80 MB); conviene estar en wifi.","nueva"],["1.5.0","Ahora puede tomarle foto a la receta del cuaderno y yo leo la letra, aquí mismo en su teléfono y sin internet. Toque «Agregar receta» y luego «Foto del cuaderno». También le leo la foto del ticket del súper para sacar los precios. Revise lo que leí antes de guardar: con letra a mano puedo equivocarme.","nueva"],["1.4.0","Las recetas que manda llevan su nombre, y quien las recibe ve quién se las mandó. Si le vuelven a mandar una receta con cambios, se pone al día y la suya queda en «Versiones anteriores». Ahora puede mandar una colección completa en un solo enlace, y cuando haya una versión nueva del recetario se lo aviso para estrenarla con un toque.","nueva"],["1.3.0","El recetario ya puede vivir solo en su teléfono: sin cuenta, sin contraseña y sin internet. Al compartir una receta, el mensaje lleva un enlace; quien lo toca la guarda en su recetario con un toque, con todo y foto. Y con el Respaldo pasa todo su recetario a otro teléfono.","nueva"],["1.2.0","Volvieron las funciones, ahora hechas aquí mismo y sin ninguna IA: las calorías de cada receta, adaptarla (sin gluten, sin carne, para más gente…), leerla de un PDF, Word o texto, separar varias de una vez, el precio de un ticket pegado y preguntas rápidas sobre la receta. Para una foto del cuaderno, copie el texto con el iPhone y péguelo.","nueva"],["1.1.0","Su recetario ya no depende de ninguna suscripción: quité las funciones que la necesitaban. Para agregar una receta, díctela o pegue un mensaje de WhatsApp y separo los ingredientes y los pasos aquí mismo, en su teléfono.","nueva"],["1.0.0","La uno. Revisión completa: la copia del recetario ya guarda también las fotos de los pasos, el presupuesto, las recetas pedidas y las fechas de caducidad. Y ya no se esconden las respuestas guardadas después de poner un precio por kilo.",""],["0.9.9","Todo se lee mejor: revisé el contraste de cada texto en los 4 temas, de día y de noche. Los botones naranjas de Terracota y los textos grises de Jauría quedaron más oscuros.",""],["0.9.8","Más rápido con muchas recetas: el inicio muestra de 60 en 60, y el buscador y «¿Qué cocino hoy?» ya no se traban.",""],["0.9.7", "Esta página: lo nuevo del recetario, con un botón para probar cada cosa.", ""], ["0.9.6", "Notas en los pasos: al cocinar, anote lo suyo en un paso («con la mitad de sal») y le sale la próxima vez.", ""], ["0.9.5", "Va bien con: en cada receta anote con qué la sirve y ábralo con un toque. Le sugiero lo que cocinó el mismo día.", ""], ["0.9.4", "Dificultad: cada receta dice si es fácil, media o difícil; la cambia con un toque. Ordene por «Más fáciles».", ""], ["0.9.3", "Cuando sube de precio: al guardar un precio le digo cuánto subió o bajó desde la vez pasada.", "irsuper"], ["0.9.2", "Caducidad en la despensa: anote la fecha del empaque y le aviso qué usar pronto.", "irdes"], ["0.9.1", "Su marca de cada cosa en la lista del súper, en «Pasillos y marcas».", "irsuper"], ["0.9.0", "Reto del mes: tres platillos que tiene olvidados, y cuántas semanas seguidas lleva cocinando.", "irmes"], ["0.8.9", "Presupuesto del mes: diga cuánto quiere gastar y anote sus compras; se suman solas.", "irpre"], ["0.8.8", "Fotos de los pasos: al cocinar, tome una foto de cómo debe verse un paso.", ""], ["0.8.7", "A quién le gustó: al anotar cómo quedó, marque a quién le gustó; vea lo que le gusta a cada quien.", "irgus"], ["0.8.6", "Etiquetas para el congelador, para imprimir, con la fecha y hasta cuándo usarlo.", "irsob"], ["0.8.5", "Palabras de cocina explicadas: toque «acitronar», «a fuego lento»… en los pasos.", ""], ["0.8.4", "Cambiar de molde: si la receta pide molde de 24 cm y el suyo es de 28, ajusto las cantidades.", ""], ["0.8.3", "Pedir recetas a la familia: haga la lista de las que le faltan y a quién pedírselas.", "irfam"], ["0.8.2", "Loncheras en el menú: marque qué sirve para lonchera y lo que sobre del día anterior.", "irmenu"], ["0.8.1", "Aparatos: cada receta dice qué necesita (horno, licuadora…). Busque «sin horno».", ""], ["0.8.0", "Su año en la cocina: lo que más cocinó, cuánto gastó y más.", "irmes"], ["0.7.9", "Lo que usó de la despensa: al anotar cómo quedó, toque lo que se acabó y pasa a la lista.", ""], ["0.7.8", "Cuánto tarda usted: al cocinar mido el tiempo y le digo cuánto tarda usted, no la receta.", ""], ["0.7.6", "Cocinar doble y congelar la mitad, desde el menú.", "irmenu"], ["0.7.5", "Por probar: aparte recetas para probarlas; salen al armar la semana.", ""], ["0.7.4", "Le aviso un día antes (o dos) lo que hay que dejar listo.", ""], ["0.7.3", "Estrellas: califique cada vez que cocina; ordene por «Las que más gustan».", ""], ["0.7.2", "¿Sí la cocinó ayer? Le pregunto lo del menú de ayer y lo anoto con un toque.", ""], ["0.7.1", "Su mes en la cocina: lo que cocinó, lo que gastó y lo que tiene olvidado.", "irmes"], ["0.7.0", "De temporada: qué frutas y verduras están baratas y buenas este mes.", "irtemp"], ["0.6.9", "Usar primero lo que hay en casa al armar la semana, y día de sobras.", "irmenu"], ["0.6.7", "Calorías por persona en el menú, y orden «Menos calorías».", ""], ["0.6.5", "Imprimir el menú de la semana y la lista del súper en una hoja.", "irmenu"], ["0.6.4", "Imprimir una receta en hoja carta, con letra grande.", ""], ["0.5.9", "Temporizadores que suenan hasta que los apaga, con +1 minuto y pausa.", ""]];
 const novVistas=()=>{const n=mem('novvista');return Number.isInteger(n)&&n>=0?n:0},novNuevas=()=>Math.max(0,NOVS.length-novVistas());
 function pieNov(){const n=novNuevas();$('irnovt').textContent=n?`${n===1?'Una cosa nueva':n+' cosas nuevas'} desde la última vez`:'Todo lo que se ha agregado'}
 const ACC=['irhoy','irjunta','irreloj','irmenu','irsuper','irdes','irfec','irsob','ircon','irnoc','irfalta','irtemp','irmes','irrank'],ACC0=['irhoy','irmenu','irsuper'];
@@ -1967,7 +1968,7 @@ function ordena(l,o){
 }
 const nuDato=(r,o)=>{const x=nuOk(r),y=x&&nuX(r,x);return!x?null:o==='prote'?x.prot:y?.x?cuSal(r)?1/0:y.x[2]:null};
 const DIFS=['','Fácil','Media','Difícil'],TECDIF=/\b(capea|punto de (turron|nieve|liston|hebra|bola)|bano maria|nixtamal|caramel|levadura|masa madre|tamal|hojaldr|temper|flamea|merengue|mole|desglas|emulsion|fermenta)/;
-function difAuto(r){const p=renglones(r.pasos).length,n=renglones(r.ing).length,s=norm(renglones(r.pasos).join(' ')),tec=(s.match(new RegExp(TECDIF.source,'g'))||[]).length,m=(tardaDe(r.tiempo)||0)/60,x=p+n/2+Math.min(3,tec)*3+(m>150?3:m>75?1:0);return x<=9?1:x<=15?2:3}
+function difAuto(r){const p=pasosN(r).length,n=renglones(r.ing).length,s=norm(renglones(r.pasos).join(' ')),tec=(s.match(new RegExp(TECDIF.source,'g'))||[]).length,m=(tardaDe(r.tiempo)||0)/60,x=p+n/2+Math.min(3,tec)*3+(m>150?3:m>75?1:0);return x<=9?1:x<=15?2:3}
 const difDe=r=>[1,2,3].includes(r?.dif)?r.dif:difAuto(r);
 const difs=new Set();
 async function cambiaDif(id){
@@ -2389,7 +2390,7 @@ const PREGI=['¿Cuánto tarda?','¿Para cuántos rinde?','¿Cuánto cuesta?','¿
 const PREGP=['¿Qué sigue?','¿Cuánto falta?','¿Cómo sé que ya está?','¿Con qué cambio la crema?'];
 const NOSE='Eso no lo sé contestar. Pregúnteme cuánto tarda, para cuántos rinde, cuánto cuesta, las calorías, si lleva algo, cuánto lleva de algo, con qué cambiar un ingrediente, si se congela, con qué la sirve, qué adelantar o cómo recalentarla.';
 function responde(r,q,pp){
-  const s=norm(q).replace(/[¿?¡!.]/g,' ').replace(/\b(llev|tien|tra|us)([ae])[e]?n\b/g,(x,a,e)=>x==='traen'?'trae':a+e).replace(/\s+/g,' ').trim(),ing=respRen(r).ing,pas=renglones(r.pasos),tx=norm(r.ing+' '+r.pasos);
+  const s=norm(q).replace(/[¿?¡!.]/g,' ').replace(/\b(llev|tien|tra|us)([ae])[e]?n\b/g,(x,a,e)=>x==='traen'?'trae':a+e).replace(/\s+/g,' ').trim(),ing=respRen(r).ing,pas=pasosN(r),tx=norm(r.ing+' '+r.pasos);
   const enP=cuResp(r,s,q,pp)||respDescong(s)||respCocido(r,s,pas,!!pp)||respReposo(s,pas)||respFuera(r,s)||respSal(r,s);if(enP)return enP;
   const busca=t=>{const w=clave(t).split(' ').filter(x=>x.length>2&&!/^(los|las|una|uno|que|con|por|para)$/.test(x));if(!w.length)return[];return ing.filter(l=>{const c=clave(respEs(l)).split(' ');return w.every(x=>c.some(z=>z===x||x.length>3&&z.startsWith(x)||x.startsWith(z)&&z.length>3))})};
   let m=/(?:con|por) que (?:lo |la |le |los |las )?(?:cambio|sustituyo|reemplazo|remplazo|cambiar|sustituir)(?: (?:el|la|los|las|un|una))? (.+)$/.exec(s)||/si no tengo(?: (?:el|la|los|las|un|una))? (.+)$/.exec(s)||/en (?:vez|lugar) de(?: (?:el|la|los|las))? (.+?)(?: que (?:uso|pongo|le pongo))?$/.exec(s);
@@ -3110,7 +3111,7 @@ const conGlos=h=>{const ya=new Set();return h.split(/(<[^>]+>)/).map(s=>s.starts
 const pasoHtml=x=>conGlos(enG?conGrados(x,true):esc(bonito(x)));
 const hayG=r=>renglones(r.ing).some(x=>equivale(x))||renglones(r.pasos).some(x=>conGrados(x));
 const botonG=nota=>`<button class="btn${enG?' recg':''}" data-gram>${enG?'Ver como venía escrita':'Ver en gramos y °C'}</button>${enG&&nota?'<small>Son aproximadas. Taza de 240 ml, barra de mantequilla de 90 g.</small>':''}`;
-const pintaPasos=r=>renglones(r.pasos).map((x,i)=>`<li><button class="npaso" data-pya="${i}" aria-pressed="${!!pasosYa[r.id]?.has(i)}" aria-label="Paso ${i+1}: marcar como hecho">${i+1}</button><span>${pasoHtml(x.replace(/^([-•*]\s*|\d+\s*[.)-]+\s+)/,''))}</span>${(f=>f?`${ftImg(f,'Foto de este paso','pfo')}`:'')(fotoPaso(r,x))}${pnHtml(notaPaso(r,x))}</li>`).join('');
+const pintaPasos=r=>renglones(r.pasos).map((x,i,l)=>enlEsT(l,i)?`<li class="parte">${pasoHtml(limpiaPaso(x).replace(/:$/,''))}</li>`:`<li><button class="npaso" data-pya="${i}" aria-pressed="${!!pasosYa[r.id]?.has(i)}" aria-label="Paso ${enlNP(l,i)}: marcar como hecho">${enlNP(l,i)}</button><span>${pasoHtml(x.replace(/^([-•*]\s*|\d+\s*[.)-]+\s+)/,''))}</span>${(f=>f?`${ftImg(f,'Foto de este paso','pfo')}`:'')(fotoPaso(r,x))}${pnHtml(notaPaso(r,x))}</li>`).join('');
 function verIng(r){const g=renglones(r.ing).some(x=>equivale(x));$('dingl').innerHTML=listaIng(r);$('dgram').hidden=!g;$('dgram').innerHTML=botonG(true);$('dsusb').hidden=!susRen(r).length}
 function cambiaG(b){
   enG=!enG;mem('gramos',enG);const r=R.find(x=>x.id===actual),z=b.closest('#dgram,#paso,#gram')?.id;if(!r)return;
@@ -3246,14 +3247,14 @@ for(const i of['vozsel','vozvel'])$(i).addEventListener('change',()=>{voz.quien=
 $('dvoz').addEventListener('cancel',calla);
 $('paso').addEventListener('click',e=>{if(voz.si&&e.target.closest('p')&&!String(getSelection()))leePaso()});
 function cocinar(){
-  const r=R.find(x=>x.id===actual);if(!r)return;pasosC=renglones(r.pasos).map(limpiaPaso);
+  const r=R.find(x=>x.id===actual);if(!r)return;pasosC=pasosN(r).map(limpiaPaso);
   {const c=mem('crono')||{},n=Date.now();for(const k in c)if(!(n-c[k]?.ini<12*36e5))delete c[k];if(!c[r.id])c[r.id]={ini:n};mem('crono',c)}
   const g=(mem('cocina')||{})[r.id]||0;np=g<pasosC.length?g:0;ir('cocina');verPaso();pintaVoz();leePaso();pantalla(true);setTimeout(rjMiraLuz,2500);usoDonde(np);
 }
 function verPaso(){
   const x=pasosC[np],k=factor[actual]||1;
   $('avz').style.width=(np+1)/pasosC.length*100+'%';
-  $('paso').innerHTML=`<button class="pnum" id="verpasos" aria-label="Paso ${np+1} de ${pasosC.length}. Ver todos los pasos">Paso ${np+1} de ${pasosC.length} · faltan unos ${dura(faltaMin()*60)}</button>${np===0&&(l=>l.length)(apaDe(R.find(y=>y.id===actual)))?`<p class="apak">Tenga a la mano: ${esc(apaDe(R.find(y=>y.id===actual)).map(k=>APN[k]).join(', ').toLowerCase())}.</p>`:''}<p>${pasoHtml(x)}</p>${ingPaso()}${(f=>f?`${ftImg(f,'Foto de este paso','pfo')}`:'')(fotoPaso(R.find(y=>y.id===actual),x))}${pnHtml(notaPaso(R.find(y=>y.id===actual),x))}${conGrados(x)?`<div class="gram">${botonG().replace('gramos y ','')}</div>`:''}${rjPasoHtml(x)}${np<pasosC.length-1?`<p class="luego"><b>Después:</b> ${esc(corto(bonito(pasosC[np+1]),90))}</p>`:''}<details class="masp"><summary>${hayVoz?'Voz, notas y foto':'Notas y foto'}</summary><div>${hayVoz?'<button class="btn relm" id="vozaj">Cambiar la voz que lee</button>':''}${db?'<button class="btn relm" data-preg="paso">Preguntar sobre este paso</button>':''}${db?`<button class="btn relm" id="pnbtn">${notaPaso(R.find(y=>y.id===actual),x)?'Cambiar su nota':'Anotar algo en este paso'}</button>`:''}${db&&assets?`${ftPasoB(fotoPaso(R.find(y=>y.id===actual),x))}${fotoPaso(R.find(y=>y.id===actual),x)?'<button class="btn relm" data-pqf>Quitar la foto</button>':''}`:''}</div></details>${k!==1&&/\d|[½¼¾⅓⅔]|\b(dos|tres|cuatro|cinco|seis|medi[oa])\b/i.test(x)?'<small>Si este paso dice cantidades, son las de la receta normal. Las ajustadas están en Ingredientes.</small>':''}`;
+  $('paso').innerHTML=`<button class="pnum" id="verpasos" aria-label="Paso ${np+1} de ${pasosC.length}. Ver todos los pasos">Paso ${np+1} de ${pasosC.length} · faltan unos ${dura(faltaMin()*60)}</button>${np===0&&(l=>l.length)(apaDe(R.find(y=>y.id===actual)))?`<p class="apak">Tenga a la mano: ${esc(apaDe(R.find(y=>y.id===actual)).map(k=>APN[k]).join(', ').toLowerCase())}.</p>`:''}${enlTit(R.find(y=>y.id===actual),np)}<p>${pasoHtml(x)}</p>${ingPaso()}${(f=>f?`${ftImg(f,'Foto de este paso','pfo')}`:'')(fotoPaso(R.find(y=>y.id===actual),x))}${pnHtml(notaPaso(R.find(y=>y.id===actual),x))}${conGrados(x)?`<div class="gram">${botonG().replace('gramos y ','')}</div>`:''}${rjPasoHtml(x)}${np<pasosC.length-1?`<p class="luego"><b>Después:</b> ${esc(corto(bonito(pasosC[np+1]),90))}</p>`:''}<details class="masp"><summary>${hayVoz?'Voz, notas y foto':'Notas y foto'}</summary><div>${hayVoz?'<button class="btn relm" id="vozaj">Cambiar la voz que lee</button>':''}${db?'<button class="btn relm" data-preg="paso">Preguntar sobre este paso</button>':''}${db?`<button class="btn relm" id="pnbtn">${notaPaso(R.find(y=>y.id===actual),x)?'Cambiar su nota':'Anotar algo en este paso'}</button>`:''}${db&&assets?`${ftPasoB(fotoPaso(R.find(y=>y.id===actual),x))}${fotoPaso(R.find(y=>y.id===actual),x)?'<button class="btn relm" data-pqf>Quitar la foto</button>':''}`:''}</div></details>${k!==1&&/\d|[½¼¾⅓⅔]|\b(dos|tres|cuatro|cinco|seis|medi[oa])\b/i.test(x)?'<small>Si este paso dice cantidades, son las de la receta normal. Las ajustadas están en Ingredientes.</small>':''}`;
   $('antes').disabled=!np;$('sigue').textContent=np<pasosC.length-1?'Siguiente':'Terminé';
   const c=mem('cocina')||{};c[actual]=np;mem('cocina',c);rjBarra();scrollTo(0,0);
 }
@@ -3841,7 +3842,7 @@ let pap=[],papOcupa=false;const PLAZO=30;
 const sanaPap=s=>{const x=s.data(),r=x?.receta;return r&&typeof r==='object'&&typeof r.nombre==='string'?{id:s.id,borrada:Number.isFinite(x.borrada)?x.borrada:0,r:{...datosTexto(r),id:s.id}}:null};
 const enPap=()=>pap.filter(x=>!R.some(r=>r.id===x.id)).sort((a,b)=>b.borrada-a.borrada);
 const fotosYa=r=>[r.foto,r.original,...vecesDe(r).map(v=>v.foto),...pfDe(r).map(e=>e.f)].filter(Boolean),fotosDe=r=>[...fotosYa(r),...previasDe(r).map(v=>v.foto).filter(Boolean)];
-const enteraHtml=r=>renglones(r.ing).length||renglones(r.pasos).length?`<details><summary>Ver la receta</summary>${renglones(r.ing).length?`<ul>${renglones(r.ing).map(y=>`<li>${esc(y.replace(/^[-•*]\s*/,''))}</li>`).join('')}</ul>`:''}${renglones(r.pasos).length?`<ol>${renglones(r.pasos).map(y=>`<li>${esc(limpiaPaso(y))}</li>`).join('')}</ol>`:''}</details>`:'';
+const enteraHtml=r=>renglones(r.ing).length||renglones(r.pasos).length?`<details><summary>Ver la receta</summary>${renglones(r.ing).length?`<ul>${renglones(r.ing).map(y=>`<li>${esc(y.replace(/^[-•*]\s*/,''))}</li>`).join('')}</ul>`:''}${renglones(r.pasos).length?`<ol>${renglones(r.pasos).map(y=>`<li${ENLLI(y)}>${esc(limpiaPaso(y))}</li>`).join('')}</ol>`:''}</details>`:'';
 const fechaOk=x=>x.borrada>16e11&&x.borrada<=Date.now()+864e5;
 const diasPap=x=>fechaOk(x)?Math.max(0,Math.round((deDia(aDia(new Date()))-deDia(aDia(new Date(x.borrada))))/864e5)):0,vencidas=()=>enPap().filter(x=>fechaOk(x)&&diasPap(x)>=PLAZO),quedan=x=>Math.max(0,PLAZO-diasPap(x));
 const seVa=x=>{const q=quedan(x);return!q?'Se borra sola hoy':q===1?'Se borra sola mañana':`Se borra sola en ${q} días`};
@@ -5587,7 +5588,7 @@ async function ponFotoPaso(blob,id=actual,x=pasosC[np]){
   try{
     const f=blob?(await assets.upload(blob)).id:'',l=[...pfDe(r).filter(e=>e.k!==k),...(f?[{k,f}]:[])].slice(-72);
     await db.doc('recetas/'+r.id).update({pf:l,cambiada:Date.now()});const i=R.findIndex(y=>y.id===r.id);if(i>=0)R[i]={...R[i],pf:l};
-    if(antes)ftBorra(antes);const aqui=vista==='cocina'&&actual===id;if(aqui)verPaso();toast(!f?'Foto quitada':aqui&&pasosC[np]===x?'Foto guardada en este paso':`Foto guardada en el paso ${renglones(r.pasos).map(limpiaPaso).indexOf(x)+1}`);
+    if(antes)ftBorra(antes);const aqui=vista==='cocina'&&actual===id;if(aqui)verPaso();toast(!f?'Foto quitada':aqui&&pasosC[np]===x?'Foto guardada en este paso':`Foto guardada en el paso ${pasosN(r).map(limpiaPaso).indexOf(x)+1}`);
   }catch(e){toast(fallo(e))}finally{pfOcupa=false}
 }
 async function lonchera(id){
@@ -5883,7 +5884,7 @@ function pintaPar(){
   const ig=igualables(a.rinde,b.rinde),f=cmp.par&&ig?ig.f:1,c=pareja(a.ing,b.ing,f),otro=quien(a)!==quien(b),de=r=>otro?quien(r)==='Mía'?'la mía':`la de ${esc(quien(r))}`:`«${esc(r.nombre)}»`;
   const cab=r=>`<button class="una" data-parver="${esc(r.id)}" aria-label="Ver ${esc(r.nombre)}"><b>${esc(r.nombre)}</b><span class="who">${esc(quien(r))}</span><small>${esc([r.tiempo,r.rinde&&'Rinde '+r.rinde].filter(Boolean).join(', ')||'Sin tiempo anotado')}</small></button>`;
   const solo=(l,r)=>l.length?`<h2>Solo en ${de(r)}</h2><ul class="solo">${l.map(g=>`<li>${esc(g.t)}</li>`).join('')}</ul>`:'',hay=renglones(a.ing).length&&renglones(b.ing).length;
-  const pasos=r=>`<section><h3>${esc(otro?quien(r):r.nombre)}</h3>${renglones(r.pasos).length?`<ol>${renglones(r.pasos).map(x=>`<li>${esc(limpiaPaso(x))}</li>`).join('')}</ol>`:'<p>Sin pasos anotados.</p>'}</section>`;
+  const pasos=r=>`<section><h3>${esc(otro?quien(r):r.nombre)}</h3>${renglones(r.pasos).length?`<ol>${renglones(r.pasos).map(x=>`<li${ENLLI(x)}>${esc(limpiaPaso(x))}</li>`).join('')}</ol>`:'<p>Sin pasos anotados.</p>'}</section>`;
   $('parc').innerHTML=`<div class="par">${cab(a)}${cab(b)}</div>${ig&&hay?`<div class="chips" role="group" aria-label="Cantidades"><button data-igual="" aria-pressed="${!cmp.par}">Tal cual</button><button data-igual="1" aria-pressed="${cmp.par}">Las dos para ${ig.n}</button></div>${cmp.par?`<p class="h">Ajusté las cantidades de ${de(b)}. La receta no cambia.</p>`:''}`:''}
 ${!hay?'<p>A una de las dos le faltan los ingredientes, así que no puedo compararlos.</p>':`${c.cambia.length?`<h2>Las dos llevan, pero distinto</h2><div class="par">${c.cambia.map(([g,h])=>`<div class="fi"><span>${esc(g.t)}</span><span>${esc(h.t)}</span></div>`).join('')}</div>`:''}${solo(c.soloA,a)}${solo(c.soloB,b)}${c.igual.length?`<h2>Igual en las dos</h2><ul class="solo">${c.igual.map(g=>`<li>${esc(g.t)}</li>`).join('')}</ul>`:''}${!c.cambia.length&&!c.igual.length?'<p>No llevan ningún ingrediente en común.</p>':''}`}
 <h2>Preparación</h2><div id="parp">${pasos(a)}${pasos(b)}</div>`;
@@ -5924,7 +5925,7 @@ function archivoHtml(rs,fotos,hoy){
   return datosOrden(['<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recetaro, respaldo</title><style>body{margin:0 auto;max-width:720px;padding:20px;background:#f7ecda;color:#3b2114;font:18px/1.5 Georgia,serif}h1,h2,h3{line-height:1.15}a{color:#466a12}article,section{background:#fffaf0;border-radius:12px;padding:20px;margin:24px 0;overflow-wrap:anywhere}img{max-width:100%;border-radius:8px}.q{color:#466a12;font-weight:bold}.h{white-space:pre-wrap;background:#dcebc8;border-radius:8px;padding:14px}@media print{article{break-before:page}}</style></head><body>',
   `<h1>Recetaro</h1><p>Copia del ${fecha(hoy)}, con ${cuantas(rs.length)}. Guarde este archivo. Para recuperarlas en la app: Respaldo, Elegir archivo.</p><ul>${rs.map((x,i)=>`<li><a href="#r${i}">${esc(x.nombre)}</a>, ${esc(quien(x))}</li>`).join('')}</ul>`,
   ...(P.size?[`<section><h2>La familia</h2>${[...P.values()].map(x=>`<h3>${esc(x.nombre)}</h3>${im(x.foto,x.nombre)}${x.texto?`<p>${esc(x.texto).replace(/\n/g,'<br>')}</p>`:''}`).join('')}</section>`]:[]),
-  ...rs.map((x,i)=>`<article id="r${i}"><h2>${esc(x.nombre)}</h2><p><span class="q">${esc(quien(x))}</span><br>${(o=>o&&o!==x?`Variante de ${esc(conDe(o))}<br>`:'')(rs.find(y=>y.id===raizDe(x)))}${esc([x.tipo,x.tiempo,x.rinde&&'Rinde '+x.rinde].filter(Boolean).join(', '))}${colsDe(x).length?'<br>Colecciones: '+esc(colsDe(x).join(', ')):''}</p>${im(x.foto,x.nombre)}${x.historia?`<p class="h">${esc(x.historia)}</p>`:''}<h3>Ingredientes</h3><ul>${li(x.ing,y=>y.replace(/^[-•*]\s*/,''))}</ul><h3>Preparación</h3><ol>${renglones(x.pasos).map(y=>`<li>${esc(limpiaPaso(y))}${(n=>n?`<br><i>Su nota: ${esc(n)}</i>`:'')(notaPaso(x,y))}${(f=>f?im(f,'Foto de este paso'):'')(fotoPaso(x,y))}</li>`).join('')}</ol>${/^https:\/\//i.test(x.link||'')?`<p>${esc(x.link)}</p>`:''}${hjHojas(x).length||x.dictado?`<h3>La receta original</h3>${hjIm(x,im)}${x.dictado?`<p class="h">${esc(x.dictado)}</p>`:''}`:''}${vecesDe(x).length?`<h3>Cada vez que la cociné</h3>${vecesDe(x).map(v=>`<p><b>${fecha(deDia(v.fecha))}</b>${v.nota?'<br>'+esc(v.nota).replace(/\n/g,'<br>'):''}</p>${im(v.foto,'Cómo quedó')}`).join('')}`:''}${(l=>l.length?`<details><summary>Versiones anteriores (${l.length})</summary>${l.map((v,i)=>`<h3>Antes del ${fecha(v.f)}</h3><p>${esc(v.nombre)}, ${esc(quien(v))}</p>${v.foto&&!fotosYa(x).includes(v.foto)&&l.findIndex(y=>y.foto===v.foto)===i?im(v.foto,v.nombre):''}<ul>${li(v.ing,y=>y.replace(/^[-•*]\s*/,''))}</ul><ol>${li(v.pasos,limpiaPaso)}</ol>`).join('')}</details>`:'')(previasDe(x).reverse())}</article>`),
+  ...rs.map((x,i)=>`<article id="r${i}"><h2>${esc(x.nombre)}</h2><p><span class="q">${esc(quien(x))}</span><br>${(o=>o&&o!==x?`Variante de ${esc(conDe(o))}<br>`:'')(rs.find(y=>y.id===raizDe(x)))}${esc([x.tipo,x.tiempo,x.rinde&&'Rinde '+x.rinde].filter(Boolean).join(', '))}${colsDe(x).length?'<br>Colecciones: '+esc(colsDe(x).join(', ')):''}</p>${im(x.foto,x.nombre)}${x.historia?`<p class="h">${esc(x.historia)}</p>`:''}<h3>Ingredientes</h3><ul>${li(x.ing,y=>y.replace(/^[-•*]\s*/,''))}</ul><h3>Preparación</h3><ol>${renglones(x.pasos).map(y=>`<li${ENLLI(y)}>${esc(limpiaPaso(y))}${(n=>n?`<br><i>Su nota: ${esc(n)}</i>`:'')(notaPaso(x,y))}${(f=>f?im(f,'Foto de este paso'):'')(fotoPaso(x,y))}</li>`).join('')}</ol>${/^https:\/\//i.test(x.link||'')?`<p>${esc(x.link)}</p>`:''}${hjHojas(x).length||x.dictado?`<h3>La receta original</h3>${hjIm(x,im)}${x.dictado?`<p class="h">${esc(x.dictado)}</p>`:''}`:''}${vecesDe(x).length?`<h3>Cada vez que la cociné</h3>${vecesDe(x).map(v=>`<p><b>${fecha(deDia(v.fecha))}</b>${v.nota?'<br>'+esc(v.nota).replace(/\n/g,'<br>'):''}</p>${im(v.foto,'Cómo quedó')}`).join('')}`:''}${(l=>l.length?`<details><summary>Versiones anteriores (${l.length})</summary>${l.map((v,i)=>`<h3>Antes del ${fecha(v.f)}</h3><p>${esc(v.nombre)}, ${esc(quien(v))}</p>${v.foto&&!fotosYa(x).includes(v.foto)&&l.findIndex(y=>y.foto===v.foto)===i?im(v.foto,v.nombre):''}<ul>${li(v.ing,y=>y.replace(/^[-•*]\s*/,''))}</ul><ol>${li(v.pasos,limpiaPaso)}</ol>`).join('')}</details>`:'')(previasDe(x).reverse())}</article>`),
   (l=>l.length?`<section><h2>Recuerdos de las fiestas</h2>${l.map(({e,v})=>`<h3>${esc(e.nom)}, ${fecha(deDia(v.k))}</h3>${im(v.foto,e.nom)}${[v.n&&`${v.n===1?'Fue':'Fueron'} ${cuantosFue(v.n)}.`,v.q.length&&`Se cocinó: ${enLista(v.q.map(nomQ))}.`,v.f&&`Faltó: ${v.f}`,v.s&&`Sobró: ${v.s}`,v.t].filter(Boolean).map(x=>`<p>${esc(x).replace(/\n/g,'<br>')}</p>`).join('')}`).join('')}</section>`:'')(todosFue()),lisaMas(),`<script type="application/json" id="datos">${JSON.stringify({app:'recetas-jauria',formato:1,fecha:hoy,recetas:rs,mas:{menu,super:sup,pasillos:pas,precios:pre,despensa:des,gasto:gas,pedidas:ped,sobras:sob,semanas:smn,fechas:fec,nocome:noc,personas:[...P.values()],consejos:CJ.map(c=>({id:c.id,...datoCon(c)})),preguntas:sanoPQ(PQ),nutri:sanoNU(NU),aj:ajDame()}}).replace(/</g,'\\u003c')}<\/script></body></html>`]);
 }
 const todasListas=async()=>{const l=[redMenu,redSuper,redPas,redPre,redDes,redSob,redSmn,redFec,redNoc,redPer,redCon,redPreg,redNu,redGas,redPed];for(let i=0;i<25&&!l.every(x=>x.listo());i++)await espera(160);return l.every(x=>x.listo())};
@@ -6636,7 +6637,7 @@ const palIng=x=>norm(sinBola(x)).split(/,|\(|\bpara\b|\ben\b|\bal gusto\b|\bcomo
 const TI=new Map();
 function ingEnPasos(r){
   const k=r.ing+'\u0001'+r.pasos,y=TI.get(r.id);if(y?.k===k)return y.v;
-  const ps=renglones(r.pasos).map(p=>new Set(norm(limpiaPaso(p)).split(/[^a-zñ]+/).filter(w=>w.length>2).map(raiz)));
+  const ps=pasosN(r).map(p=>new Set(norm(limpiaPaso(p)).split(/[^a-zñ]+/).filter(w=>w.length>2).map(raiz)));
   const v=renglones(r.ing).map(x=>{if(/:$/.test(x))return[];for(const w of palIng(x)){const l=ps.flatMap((s,i)=>s.has(raiz(w))?[i]:[]);if(l.length)return l}return[]});
   TI.set(r.id,{k,v});return v;
 }
@@ -7493,7 +7494,7 @@ let siOk=null;
 const pregSi=(t,p,s)=>new Promise(ok=>{siOk?.(false);siOk=ok;$('dsih').textContent=t;$('dsip').textContent=p;$('dsisi').textContent=s;$('dsi').showModal()});
 $('dsisi').addEventListener('click',()=>{const f=siOk;siOk=null;$('dsi').close();f?.(true)});$('dsino').addEventListener('click',()=>$('dsi').close());$('dsi').addEventListener('close',()=>{const f=siOk;siOk=null;f?.(false)});
 const REDES=[['TikTok',/(^|\.)tiktok\.com$/i,'En TikTok toque «más» para abrir la descripción, deje el dedo sobre el texto y toque «Copiar». Si no lo deja, tómele una captura.'],['Instagram',/(^|\.)(instagram\.com|instagr\.am)$/i,'Instagram casi nunca deja copiar. Toque «más» para abrir la descripción y tómele una o varias capturas.'],['YouTube',/(^|\.)(youtube\.com|youtu\.be)$/i,'Toque el nombre del video o los tres puntos, y luego «Descripción». Deje el dedo sobre el texto para copiarlo, o tómele una captura.'],['Facebook',/(^|\.)(facebook\.com|fb\.watch|fb\.com)$/i,'Toque «Ver más», deje el dedo sobre el texto y toque «Copiar». Si no lo deja, tómele una captura.']];
-const ligaEn=t=>(String(t||'').match(/https?:\/\/[^\s<>"«»]+/i)||[''])[0].replace(/[).,;!?]+$/,'');
+const ligaEn=t=>enlPunta((enlPone(t).match(/https?:\/\/[^\s<>"«»]+/i)||[''])[0]);
 const redDeL=u=>{try{const h=new URL(u).hostname;return REDES.find(x=>x[1].test(h))||null}catch{return null}};
 const puedeVid=()=>PROPIO.casa&&iphSimd()&&!!window.Worker&&!!window.WebAssembly&&!!(window.AudioContext||window.webkitAudioContext)&&!!window.OfflineAudioContext;
 let ligaV={u:'',t:'',a:'',r:null},ligaN=0;
@@ -7502,7 +7503,7 @@ function recetaLd(h){
   const D=new DOMParser().parseFromString(h,'text/html'),tx=v=>{const e=document.createElement('textarea');e.innerHTML=String(v??'').slice(0,20000).replace(/<[^<>]*>/g,' ');return lrLetras(e.value).replace(/\s+/g,' ').trim()};let r=null;const cu=x=>[x?.recipeIngredient||x?.ingredients||[]].flat().length;
   const ve=x=>{if(!x||typeof x!=='object')return;if(Array.isArray(x))return x.forEach(ve);if([x['@type']].flat().includes('Recipe')){if(!r||cu(x)>cu(r))r={...r,...x}}else{ve(x['@graph']);ve(x.mainEntity)}};
   for(const s of D.querySelectorAll('script[type="application/ld+json"]'))try{ve(JSON.parse(s.textContent))}catch{}
-  if(!r)return null;const ps=[],pa=x=>{if(typeof x==='string')ps.push(...x.split('\n').map(tx));else if(Array.isArray(x))x.forEach(pa);else if(x?.itemListElement)pa(x.itemListElement);else if(x?.text||x?.name)ps.push(tx(x.text||x.name))};pa(r.recipeInstructions);
+  if(!r)return null;const ps=[],pa=x=>{if(typeof x==='string')ps.push(...enlPaso(x).split('\n').map(tx));else if(Array.isArray(x))x.forEach(pa);else if(x?.itemListElement)sepSec(ps,tx(x.name||''),()=>pa(x.itemListElement));else if(x?.text||x?.name)ps.push(...enlPaso(String(x.text||x.name).replace(/\s+/g,' ')).split('\n').map(tx))};pa(r.recipeInstructions);
   const m=/^P(?:\d+D)?T(?:(\d+)H)?(?:(\d+)M)?/,mi=x=>{const y=m.exec(x||'')||[];return(+y[1]||0)*60+(+y[2]||0)},min=mi(r.totalTime)||mi(r.prepTime)+mi(r.cookTime),au=[r.author].flat()[0];
   return ldLimpia({nombre:tx(r.name).slice(0,200),ing:[r.recipeIngredient||r.ingredients||[]].flat().flatMap(x=>{const p=String(x??'').split(/<br\s*\/?>|\n\s*(?=[\d½¼¾])/i);return p.length>1&&p.every(y=>/\p{L}{3}/u.test(y))?p:[x]}).map(tx).filter(Boolean).join('\n').slice(0,8000),pasos:ps.filter(Boolean).join('\n').slice(0,12000),tiempo:min?min<60?min+(min===1?' minuto':' minutos'):`${Math.floor(min/60)} h${min%60?` ${min%60} min`:''}`:'',rinde:tx([r.recipeYield].flat()[0]||'').slice(0,60),autor:tx(au?.name||au||'').slice(0,100)});
 }
@@ -7527,15 +7528,15 @@ function pintaLiga(red){
   $('webcomo').textContent=red?red[2]:'En la página, deje el dedo sobre la receta, escoja todo el texto y toque «Copiar».';
 }
 function formLiga(v,tx,nota){
-  const u=ligaV.u,b={...limpio(),rel:'Otra',tipo:'Otro',nombre:v.nombre||'',persona:ligaV.a||v.persona||'',tiempo:v.tiempo||'',rinde:v.rinde||'',ing:v.ing||'',pasos:v.pasos||'',link:u,dictado:tx||'',toco:true};
+  const u=ligaV.u,b={...limpio(),rel:'Otra',tipo:'Otro',nombre:v.nombre||'',persona:ligaV.a||v.persona||'',tiempo:v.tiempo||'',rinde:v.rinde||'',ing:v.ing||'',pasos:v.pasos||'',historia:v.historia||'',link:u,dictado:tx||'',toco:true};
   if(!b.nombre&&ligaV.t)b.nombre=corto(limpiaCap(ligaV.t).split(/\u0001|\n/)[0].trim(),70);txSello(b);
   const f=[['el nombre',b.nombre],['los ingredientes',b.ing],['los pasos',b.pasos]].filter(x=>!x[1]).map(x=>x[0]);
   guardaBorrador(d={...b,nota:nota+(f.length?` Falta${f.length>1?'n':''}: ${enLista(f)}.`:' Revísela antes de guardar.')});$('webl').value=$('webtx').value='';abrirForm(d);
 }
 function armaLiga(tx,voz){
-  const v0=leeVideo(tx)||null,v=v0&&tx.split('\n').some(x=>CAPCHAT.test(x))?cptLee(tx):v0,u=ligaV.u;
-  if(v){if(!v.pasos&&voz)v.pasos=leeVoz(voz).pasos;return formLiga(v,[tx,voz].filter(Boolean).join('\n\n'),voz&&!tx?'Escuché el video y escribí esto; puedo confundir palabras.':'Separé la receta del video.')}
-  if(voz){const o=leeVoz(voz);return formLiga(o,[tx,voz].filter(Boolean).join('\n\n'),'Escuché el video y escribí esto; puedo confundir palabras.')}
+  const v0=sepVid(tx)||null,v=v0&&tx.split('\n').some(x=>CAPCHAT.test(x))?cptLee(tx):v0,u=ligaV.u;
+  if(v){if(!v.pasos&&voz)v.pasos=cptLee(voz).pasos;return formLiga(v,[tx,voz].filter(Boolean).join('\n\n'),voz&&!tx?'Escuché el video y escribí esto; puedo confundir palabras.':'Separé la receta del video.')}
+  if(voz){const o=cptLee(voz);if(!o.ing&&!o.pasos)o.pasos=voz;return formLiga(o,[tx,voz].filter(Boolean).join('\n\n'),'Escuché el video y escribí esto; puedo confundir palabras.')}
   const todo=[limpiaCap(tx).replace(/\u0001/g,' ').trim()].filter(Boolean).join('\n');if(!todo)return false;
   const n=acomodaLocal(todo);if(!n.ing&&!n.pasos)n.pasos=todo;if(ligaV.t&&!tx)n.nombre='';
   formLiga(n,todo,'Acomodé lo que pude.');return true;
@@ -7553,7 +7554,7 @@ async function pegaLiga(){
   if(PROPIO.casa&&enlTodas(t).length)return enlSolo(t);if(vista!=='alta'&&txSola(t))return;if(vista!=='alta'){ir('alta');abreLiga(true)}recibeTexto(t);
 }
 function recibeTexto(t){
-  const u=ligaEn(t),r=t.replace(u,'').trim();if(u)$('webl').value=u;
+  const u=ligaEn(t),r=enlPone(t).replace(u,'').trim();if(u)$('webl').value=u;
   if(cptYaPego(u?r:t));else if(!u||r.length>80||leeVideo(r))$('webtx').value=[$('webtx').value.trim(),u?r:t].filter(Boolean).join('\n').slice(0,30000);
   mirarLiga();if(PROPIO.casa&&enlPriv($('webl').value))enlPinta($('webl').value);if(leeVideo($('webtx').value))$('webarma').scrollIntoView({block:'center'});
 }
@@ -7585,7 +7586,7 @@ $('webvid').addEventListener('change',e=>{const f=e.target.files[0];e.target.val
 const ENLL='https://r.jina.ai/',ENLTT='#__UNIVERSAL_DATA_FOR_REHYDRATION__';
 const ENLB=/^(?:utm_.*|_[a-z]+|igshid|igsh|img_index|si|feature|pp|fbclid|gclid|mibextid|rdid|share_.*|is_.*|sender_.*|web_id|tt_from|u_code|preview_pb|checksum|sec_u.*|user_id|timestamp|ug_btm|link_reversal|social_sharing|(?:access_?|auth_?|reset_?)?token|auth|pwd|pass(?:word|code|wd)?|clave|sig|signature|otp|e?-?mail|correo|session(?:_?id)?|resourcekey|refer|referer.*|app_absent|locale|hl|persist_hl|ab_channel)$/i;
 function enlLimpia(u){
-  try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||!x.hostname.includes('.')||/^[\d.]+$|\.(?:local|lan|test|internal)$/i.test(x.hostname))return'';x.protocol='https:';x.hash='';x.username=x.password='';for(const k of [...x.searchParams.keys()])if(ENLB.test(k)&&!(k==='clave'&&/^\d{1,9}$/.test(x.searchParams.get(k))&&/\.(?:php|aspx?|jsp|cfm)$/i.test(x.pathname)&&[...x.searchParams.keys()].every(y=>ENLB.test(y))))x.searchParams.delete(k);return x.href}catch{return''}
+  try{const x=new URL(u);if(!/^https?:$/.test(x.protocol)||!x.hostname.includes('.')||/^[\d.]+$|\.(?:local|lan|test|internal|corp|home|intranet|private|localdomain)$/i.test(x.hostname))return'';x.protocol='https:';x.hash='';x.username=x.password='';for(const k of [...x.searchParams.keys()])if(ENLB.test(k)&&!(k==='clave'&&/^\d{1,9}$/.test(x.searchParams.get(k))&&/\.(?:php|aspx?|jsp|cfm)$/i.test(x.pathname)&&[...x.searchParams.keys()].every(y=>ENLB.test(y))))x.searchParams.delete(k);return x.href}catch{return''}
 }
 function enlDe(u){
   const l=enlLimpia(u);if(!l)return null;const x=new URL(l),h=x.hostname.replace(/^www\./,''),p=x.pathname,de=(red,id,url)=>({red,id:id||'',url:id?url:l,llave:id?red+id:l.replace(/^https:\/\/(?:www\.|m\.)?/,'').replace(/\/$/,'')});
@@ -7596,7 +7597,7 @@ function enlDe(u){
   return de('',''); 
 }
 const ENLPF=/^https?:\/\/(?:www\.|m\.|web\.)?(?:tiktok|instagram|facebook|youtube)\.com\/(?:(?:c|channel|user)\/)?(?!watch|\w+\.php)[@\w.-]+\/?(?:\?.*)?$/i;
-const enlTodas=t=>[...new Set((String(t||'').replace(/(^|[\s(<"«:])((?:(?:www|vm|vt|m)\.)?(?:tiktok\.com|instagram\.com|youtube\.com|youtu\.be|facebook\.com|fb\.watch)\/)/gi,'$1https://$2').match(/https?:\/\/[^\s<>"«»]+/gi)||[]).map(x=>x.replace(/[).,;:!?*_~]+$/,'')).filter(x=>enlDe(x)&&!enlPriv(x)))].filter((x,i,l)=>!ENLPF.test(x)||l.every(y=>ENLPF.test(y))).slice(0,20);
+const enlTodas=t=>[...new Set((enlPone(t).match(/https?:\/\/[^\s<>"«»]+/gi)||[]).map(enlPunta).filter(x=>enlDe(x)&&!enlPriv(x)))].filter((x,i,l)=>!ENLPF.test(x)||l.every(y=>ENLPF.test(y))).slice(0,20);
 function enlPriv(u){
   let x;try{x=new URL(enlLimpia(u))}catch{return false}const h=x.hostname.replace(/\.$/,'').replace(/^www\./i,''),p=x.pathname;
   return/(?:^|\.)(?:whatsapp\.com|telegram\.(?:org|me|dog)|discord(?:app)?\.com|discord\.gg|teams\.(?:microsoft|live)\.com|zoom\.us|sharepoint\.com|dropbox\.com|icloud\.com|messenger\.com|wetransfer\.com)$|^(?:wa\.me|t\.me|m\.me|ig\.me|db\.tt|we\.tl|1drv\.ms|onedrive\.live\.com|outlook\.(?:live|office|office365)\.com|(?:docs|drive|mail|meet|calendar|photos|keep|accounts|chat|contacts|classroom)\.google\.com|forms\.gle|(?:photos|maps|calendar)\.app\.goo\.gl)$|\.(?:localhost|home\.arpa|internal)$/i.test(h)
@@ -7604,6 +7605,155 @@ function enlPriv(u){
     ||/\/(?:login|log-in|signin|sign-in|iniciar-sesion|magic-?link|oauth2?|invite|verify(?:-?email)?|reset|restablecer|recuperar)(?:\/|$)|(?:reset|forgot|change|cambiar|restablecer|recuperar|olvid\w*)[-_]?(?:(?:your|tu|su|mi|la)[-_])?(?:password|pass(?=[\/_-]|$)|pwd|contrase|clave|cuenta|account)/i.test(p)
     ||['u','q','url'].some(k=>{const y=x.searchParams.get(k);return/^https?:/i.test(y||'')&&enlPriv(y)}); // «l.facebook.com/l.php?u=…» y «google.com/url?q=…» traen otro adentro
 }
+const enlPunta=x=>{for(let y='';y!==x;){y=x;x=x.replace(/[.,;:!?*_~]+$/,'');if(/\)$/.test(x)&&(x.match(/\(/g)||[]).length<(x.match(/\)/g)||[]).length)x=x.slice(0,-1)}return x};
+function enlDentro(u){ // Google, Facebook y otros envuelven la dirección verdadera: se saca la de adentro
+  for(let i=0;i<3;i++){let x;try{x=new URL(u)}catch{return u}const h=x.hostname.replace(/^www\./i,''),p=x.pathname,q=k=>x.searchParams.get(k)||'';let y='';
+    if(/(?:^|\.)google\.[a-z.]{2,6}$/i.test(h)){if(/^\/(?:url|imgres)$/.test(p))y=q('q')||q('url')||q('imgrefurl');else if(/^\/amp\/(?:s\/)?[\w-]+\./.test(p))y='https://'+p.replace(/^\/amp\/(?:s\/)?/,'')+x.search}
+    else if(/^lm?\.(?:facebook|instagram)\.com$/i.test(h)||/(?:^|\.)facebook\.com$/i.test(h)&&p==='/l.php')y=q('u');
+    else if(/(?:^|\.)youtube\.com$/i.test(h)&&p==='/redirect')y=q('q');
+    if(!/^https?:\/\/[^\s/]+\.[^\s/]/i.test(y))return u;u=y.replace(/ /g,'+')}
+  return u;
+}
+const ENLDOM=/(^|[\s(<"«:])((?:www\.)?(?:(?=[a-z0-9-]*[a-z])[a-z0-9][a-z0-9-]*\.)+(?:com|mx|net|org|info|tv|blog|gob|edu|app|io|us|ar|cl|pe|ec|uy|ve|bo|gt|cr|pa|eu|uk|fr|it|br|ca|co|es|cat|site|online|recipes|link|ly))(?![\w.@-])([\/?#][^\s<>"«»]*)?/gi;
+function enlPone(t){ // completa el «https://» que la gente no escribe
+  let s=String(t||'').replace(/(^|[\s(<"«:])((?:(?:www|vm|vt|m)\.)?(?:tiktok\.com|instagram\.com|youtube\.com|youtu\.be|facebook\.com|fb\.watch)\/)/gi,'$1https://$2');
+  if(!/https?:\/\//i.test(s)&&s.length<3000){const r=s.replace(ENLDOM,' ').replace(/[^\p{L}\d]/gu,'').length,l=r<60?[]:s.split('\n').map(y=>y.trim());if(!l.some(y=>LRI.test(y)||LRP.test(y))&&l.filter(y=>LRQ.test(y)).length<2)s=s.replace(ENLDOM,(m,a,b,c)=>r<60&&(c&&c.length>1||!r)||r>=60&&(c&&/^\/[^\s]*[\p{L}\d]{3}/u.test(c)||/^www\./i.test(b))?a+'https://'+b+(c||''):m)}
+  return s.replace(/https?:\/\/[^\s<>"«»]+/gi,enlDentro);
+}
+function enlQue(u){ // canales, perfiles, listas y búsquedas: ahí no hay una receta que leer
+  const e=enlDe(u);if(!e||e.id)return'';const x=new URL(e.url),h=x.hostname.replace(/^www\./,''),p=x.pathname.replace(/\/+$/,'')||'/';
+  if(e.red==='YouTube')return h==='youtu.be'?'':/^\/(?:@[^/]+|(?:channel|c|user)\/)/.test(p)||/^\/(?!(?:watch|shorts|live|embed|v|e|clip|post|playlist|hashtag|feed|results|premium|music|gaming|redirect|attribution_link|signin|about|account|kids|tv|movies|oembed|source|ads|trending|t)(?:\/|$))[\w.-]+(?:\/(?:videos|shorts|streams|playlists|featured|community|about))?$/.test(p)?'canal':/^\/(?:playlist|hashtag|feed)/.test(p)?'lista':/^\/results/.test(p)?'busca':p==='/'||p==='/shorts'?'portada':'';
+  if(e.red==='TikTok')return/^(?:vm|vt)\./.test(h)?'':/^\/@[^/]+$/.test(p)?'perfil':/^\/(?:discover|tag|music|channel|@[^/]+\/(?:playlist|collection))\//.test(p)?'lista':/^\/search/.test(p)?'busca':/^\/(?:foryou|explore)?$/.test(p)?'portada':'';
+  if(e.red==='Instagram')return p==='/'?'portada':/^\/explore(?:\/|$)/.test(p)?'lista':/^\/(?!(?:share|reels?|p|tv|stories|accounts|s)(?:\/|$))[\w.]+(?:\/(?:reels|tagged))?$/.test(p)?'perfil':'';
+  if(e.red==='Facebook')return h==='fb.watch'?'':p==='/'?'portada':/^\/(?:profile\.php|people\/|pages\/)/.test(p)&&!x.searchParams.get('story_fbid')||/^\/(?!(?:watch|reels?|share|photos?|story|permalink|login|groups|marketplace|events|gaming|hashtag|media|video)(?:\/|\.php|$))[^/]+(?:\/(?:videos|reels|photos|about|posts))?$/.test(p)&&!/\.php$/.test(p)?'perfil':'';
+  if(/(?:^|\.)pinterest\.[a-z.]{2,6}$/i.test(h))return p==='/'?'portada':/^\/search/.test(p)?'busca':/^\/pin\//.test(p)?'':'lista';
+  return/(?:^|\.)(?:google\.[a-z.]{2,6}|bing\.com|duckduckgo\.com)$/i.test(h)&&(/^\/search/.test(p)||x.searchParams.has('q'))?'busca':'';
+}
+const enlFotoU=u=>{const e=enlDe(u);return e?.red==='Facebook'&&/\/photos?(?:\.php|\/|$)/.test(new URL(e.url).pathname)};
+const enlNR=s=>renglones(s).filter(x=>!/:$/.test(x)).length,enlSirve=x=>{const r=enlReceta({...x,web:1});return enlNR(r?.ing)>1&&enlNR(r?.pasos)>0};
+function enlMira(d,x,u){ // lo que contestó la página: ¿trae algo, ya no existe o no se deja leer?
+  const st=+d?.httpStatus||200,t=norm(d?.title||'').trim();if(x?.ld)return x;
+  if(st===404||st===410||/^\W*(?:error\s*)?404(?!\d)|^\W*(?:(?:lo sentimos|ups|oops)\W+)?(?:esta |la )?(?:pagina|receta|articulo|contenido) no (?:se ha |fue |se )?(?:encontr|existe|disponible)|^\W*(?:page )?not found|^\W*se ha producido un error/.test(t))throw{borrado:1,queda:1,noesta:1};
+  if(x&&enlSirve(x))return x;
+  if([401,403,405,406,429,451].includes(st)||/captcha/i.test(d?.warning||'')||(x?.t||'').length<600&&/bloquead[oa]\W+acceso|acceso (?:automatizado|denegado)|access denied|just a moment|un momento\W*$|verif\w+ (?:que|you are|usted|if you)|are you (?:a )?(?:human|robot)|unusual traffic/.test(t+' '+norm(String(x?.t||d?.html||'').slice(0,3000).replace(/<[^>]*>/g,' '))))throw{nodeja:1};
+  if(st>=500)throw{caido:1};
+  try{const a=new URL(u),b=new URL(d.finalUrl||u);if(a.pathname.length>1&&b.pathname==='/'&&!b.search)throw{borrado:1,queda:1,noesta:1}}catch(e){if(e?.noesta)throw e}
+  return x;
+}
+function enlJunta(h){ // un renglón cortado dentro de la misma frase, en el código de la página, es un espacio
+  const l=String(h||'').split(/\r?\n/),o=[];
+  for(const x of l){const p=o.length?o[o.length-1]:'',a=p.slice(-400).split('>').pop().trim(),y=x.trimStart();
+    if(a&&y&&y[0]!=='<'&&!/[.:;!?]$/.test(a)&&(/^(?:\p{Ll}|&[a-z]acute;)/u.test(y)||a.length>=35||/^[·•]$/.test(a)))o[o.length-1]=p.trimEnd()+' '+y;else o.push(x)}
+  return o.join('\n');
+}
+function enlCuerpo(D){ // deja la publicación: fuera menús, recomendadas, barras de al lado y créditos de foto
+  D.querySelectorAll('script,style,noscript,svg').forEach(y=>y.remove());D.querySelectorAll('nav,header,footer,aside,form,iframe,button,select,[class*="comment"],[id*="comment"]').forEach(y=>y.remove());
+  const tot=(D.body?.textContent||'').length;for(const y of D.querySelectorAll('div[class],section[class],ul[class],div[id],section[id]'))if(/(?:^|[-_\s])(?:related|recommend(?:ed|ations?)?|recomendad[oa]s|relacionad[oa]s|sidebar)(?:[-_\s]|$)/i.test((y.getAttribute('class')||'')+' '+(y.getAttribute('id')||''))&&!y.querySelector('article,main,h1,[itemtype*="Recipe"]')&&y.textContent.length<tot*.5&&!/ingredientes/i.test(y.textContent))y.remove();
+  const pal=z=>[...new Set(norm(z).split(/[^a-z0-9]+/).filter(w=>w.length>3))];D.querySelectorAll('figcaption,.wp-caption-text').forEach(y=>{const t=y.textContent.trim().replace(/\s*\/\s*(?:imagen|foto)\W*$/iu,'');if(t.length<220&&!/ingredientes|preparaci[oó]n/i.test(t)&&(!lrVerbo(t)||/receta|en casa/i.test(t)||(q=>[...D.querySelectorAll('p,li')].some(z=>!z.querySelector('figcaption,.wp-caption-text')&&!z.closest('figcaption,.wp-caption-text')&&(w=>q.filter(v=>w.includes(v)).length>=q.length*.75)(pal(z.textContent))))(pal(t))))y.remove();else{if(t.length<220)y.textContent=t;y.prepend('\n');y.append('\n')}});
+  const a=[...D.querySelectorAll('article')].filter(y=>/ingredient/i.test(y.textContent)),b=[...D.querySelectorAll('.post-body,.entry-content')];
+  let c=D.querySelector('[itemtype*="Recipe"]')||(a.length===1&&a[0].textContent.length>400?a[0]:null)||D.querySelector('article,main')||(b.length===1?b[0]:null)||D.body;
+  if(c.textContent.length<1000&&!/ingredient/i.test(c.textContent)&&/ingredient|necesitar[aá]s|preparaci[oó]n|procedimiento/i.test(D.body.textContent))c=D.body;
+  if(c.tagName==='BODY'){const q=[...D.querySelectorAll('section')].filter(y=>y.textContent.length>600&&/ingredient/i.test(y.textContent)&&enlRen(y).split('\n').filter(z=>lrVerbo(z.trim())).length>2).sort((x,y)=>x.textContent.length-y.textContent.length)[0];if(q)c=q}
+  c.querySelectorAll('p,div,span').forEach(y=>{const t=y.textContent;if(t.length<30&&/^\W*(?:publicidad|anuncio|advertisement)\W*$/i.test(t))y.remove()});
+  c.querySelectorAll('h1,h2,h3,h4,h5,h6').forEach(y=>{if(/\p{L}/u.test(y.textContent))y.prepend('\u0002')});
+  c.querySelectorAll('p').forEach(y=>{const t=y.textContent.trim(),s=y.querySelector('strong,b');if(s&&t.length>2&&t.length<90&&s.textContent.trim()===t&&!y.querySelector('h1,h2,h3,h4'))y.prepend('\u0002')});
+  return c;
+}
+const enlK=y=>norm(y).replace(/^\W*(?:paso\s*)?(?:\d{1,2}\s*[.)\-:]+)?\s*/,'').replace(/[^a-z0-9]+/g,' ').trim();
+const enlTits=m=>String(m||'').split('\n').filter(y=>/\u0002/.test(y)||/\p{L}.*:\s*$/u.test(y)&&y.trim().length<71).map(enlK).filter(Boolean);
+function enlVarias(x){ // una página con varias recetas: cada título con sus ingredientes y sus pasos
+  if(x.ld)return null;let v=null;
+  if(x.pdf){v=cptDos(x.t);if(v){const n=v.l.map(y=>enlK(y.nombre));if(n.filter((y,i)=>n.indexOf(y)===i&&LRD.test(v.l[i].nombre)&&!/\d/.test(y)).length<n.length*.8)v=null}}else if(x.m){
+    const L=enlSolo1(x).split('\n'),li=y=>y.replace(/\u0002/g,''),es=y=>/^\W*(?:ingredientes?(?!\p{L}).{0,60}|(?:necesitar[aá]s|vas a necesitar|necesitas)(?!\p{L}).{0,60}:\s*)$/iu.test(li(y)),
+      part=/^\W*(?:para|ingredientes?|preparaci|procedim|elabora|modo|paso|c[oó]mo|relleno|masa|base|salsa\W*$|bet[uú]n|cobertura|glaseado|jarabe|decoraci|mont|tips?|consejo|nota|fotos?|receta(?:s)?(?: de sopas)?$|[¿¡])/iu,pre=/^\W*(?:preparaci|procedimiento|elaboraci|modo de|instrucciones|pasos)/iu,
+      lista=i=>{const h=L.slice(i+1).map(y=>y.trim()).filter(Boolean).slice(0,3);return h.length>2&&h.filter(y=>LRQ.test(y)).length>1&&LRQ.test(h[0])&&h.every(y=>!lrVerbo(y)&&y.length<90&&(LRQ.test(y)||lrComida(y)))},tit=(y,j)=>y.includes('\u0002')&&!part.test(li(y))&&li(y).trim().length<90,ini=[];
+    let ant=-1;L.forEach((y,i)=>{if(!es(y)){if(tit(y)&&lista(i)){ini.push(i);ant=i}return}let k=-1;for(let j=i-1;j>ant;j--)if(tit(L[j])){k=j;break}
+      if(k<0){let j=i-1;while(j>ant&&!L[j].trim())j--;const z=j>ant?L[j].trim():'';if(z&&z.length<70&&/^\p{Lu}/u.test(z)&&!/[.:;,!?]$/.test(z)&&!part.test(z)&&!lrCant(z)&&!lrVerbo(z)&&(LRD.test(z)||lrComida(z)))k=j}
+      if(k>=0)ini.push(k);ant=i});
+    if(ini.length<2)return null;
+    const sob=L.slice(0,ini[0]).filter(y=>/necesitar[aá]s|en tod[oa]s/i.test(y)).map(li),pla=/(?:recetas?|formas|maneras)\s+(?:f[aá]ciles\s+)?(?:de|para)\s+(\p{L}{4,})/iu.exec(x.tit||'')?.[1],nom=y=>{const z=lrTit(li(y).trim().replace(/^\d{1,2}\s*[.)\-–:]+\s*/,'').replace(/[\s:]+$/,'')).replace(/,\s*receta(?!\p{L}).*$/iu,'').trim().slice(0,200);return pla&&/^en\s/i.test(z)?lrPri(pla)+' '+z.toLowerCase():z};
+    let b=enlUne(ini.map((i,k)=>({nombre:nom(L[i]),num:/^\W*\d/.test(li(L[i])),q:L.slice(i,ini[k+1]??L.length)})),x);if(b.length<2)return null;
+    b=b.map((o,n)=>{let q=o.q,p=q.findIndex(y=>pre.test(li(y))),h=q.findIndex(es);if(h>0&&!/ingredient/i.test(q[h]))q=[...q.slice(0,h),'Ingredientes:',...q.slice(h+1)];if(h<0){q=[q[0],'Ingredientes:',...q.slice(1)];if(p>0)p++}
+      if(p<0){p=q.findIndex((y,j)=>j>3&&y.length>40&&(lrVerbo(li(y).trim())||LRSE.test(y))&&!LRQ.test(y.trim()));if(p>0)q=[...q.slice(0,p),'Preparación:',...q.slice(p)]}
+      if(p>0&&!o.mas){const f=q.findIndex((y,j)=>j>p+1&&y.includes('\u0002')&&!lrVerbo(li(y).trim())&&!/^\W*(?:presentaci|montaje|para servir|emplatad|decoraci|tips?|consejos?|notas?|sugerencia)/iu.test(li(y)));if(f>0){sob.push(q.slice(f).map(li).join('\n').trim());q=q.slice(0,f)}}
+      const nm=o.nombre||'Receta '+(n+1);const hi=q.findIndex(es),in0=hi>1?q.slice(1,hi).map(li).filter(y=>y.trim()):[];if(in0.length&&in0.every(y=>y.length>60&&!LRQ.test(y.trim())&&!lrVerbo(y.trim()))){q=[q[0],...q.slice(hi)];sob.push(nm+': '+in0.join('\n'))}return{nombre:nm,de:'',src:[nm,...q.slice(1).map(li)].join('\n').replace(/\n{3,}/g,'\n\n').trim()}});
+    const l=b.filter(y=>{const o=cptLee(y.src);return enlNR(o.ing)>1&&enlNR(o.pasos)>0});
+    if(l.length>1)v={l,fuera:[...b.filter(y=>!l.includes(y)).map(y=>y.src),...sob].filter(Boolean).join('\n\n')}}
+  return v&&v.l.length>1?v:null;
+}
+function enlUne(b,x){ // la salsa, la masa o el relleno de un platillo no es otra receta
+  const C=/^(?:(?:la|el)\s+)?(salsa|masa|relleno|caldillo|adobo|aderezo|marinada|recaudo|bet[uú]n|glaseado|cobertura|jarabe|alm[ií]bar|crema pastelera)(?!\p{L})/iu,c=o=>norm(C.exec(o.nombre)?.[1]||''),tx=o=>norm(o.q.slice(1).join('\n')).replace(/\u0002/g,''),
+    pal=o=>norm(o.nombre).replace(/^(?:receta|como hacer|como preparar)\s+(?:del?\s+)?/,'').split(/[^a-z]+/).filter(z=>z.length>3)[0],liga=(m,s)=>new RegExp('\\b(?:la|el|con|de|su|esta|misma)\\s+'+c(s)+'\\b').test(tx(m))||pal(m)&&new RegExp('\\b'+pal(m).replace(/s$/,'')).test(tx(s));
+  if(enlVariasT(x)||b.some(o=>o.num))return b;const o=[];let an=null;
+  for(const y of b){const m=o[o.length-1];if(m&&(c(y)&&!c(m)&&liga(m,y)||enlK(m.nombre)===enlK(y.nombre))){m.q=[...m.q,...y.q];m.mas=1}else if(!c(y)&&m&&m===an&&c(m)&&liga(y,m)){o[o.length-1]={...y,q:[y.q[0],...m.q,...y.q.slice(1)],mas:1}}else{o.push(y);an=o.length===1?y:null}}
+  return o;
+}
+const enlVariasT=x=>/(?:^|\s)(?:[2-9]|\d\d|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez)\s+(?:\p{L}+\s+){0,2}?(?:recetas|salsas|sopas|caldos|postres|platillos|cenas|desayunos|ensaladas|bebidas|guisos|botanas|panes|(?:formas|maneras)\s+de)(?!\p{L})|^\W*(?:las\s+)?(?:mejores\s+)?recetas\s/iu.test(String(x.tit||'').split(/\s[|–—-]\s/)[0]);
+const ENLSI=/^\W*(?:en portada|(?:lo )?m[aá]s (?:recientes?|le[ií]d[oa]s?|vist[oa]s?|noticias)|[uú]ltimas? (?:noticias|hora)|minuto (?:por|a) minuto|otras notas|(?:notas|noticias|art[ií]culos) relacionad[oa]s|videos? recomendados?|(?:tambi[eé]n )?te (?:puede|podr[ií]a) interesar|(?:unirme|[uú]nete|s[ií]guenos|suscr[ií]bete)\s(?:al?|en)\s.{0,40}|en el siguiente enlace\s.{0,60}noticias.{0,30}|temas)\W*$/iu,
+  ENLHO=/^\W*\d{1,2}:\d{2}(?:\s*(?:[ap]\.?\s?m\.?|hrs?\.?))?\s+(?=\p{L}.{14})/iu;
+function enlSolo1(x){ // de la página leída, solo la receta: sin pies de foto ni las noticias que siguen
+  const li=y=>y.replace(/\u0002/g,'').trim(),tk=enlK(String(x.tit||'').split(/\s[|–—]\s/)[0]);let L=String(x.m||'').split('\n');
+  const rep=tk&&L.filter(y=>enlK(li(y))===tk).length>1;let v=0;
+  L=L.filter(y=>{const z=li(y);if(/^\W*una publicaci[oó]n compartida (?:de|por)\s/iu.test(z)||/^\W*fotos?\s*:/iu.test(z)&&z.length<120&&!lrVerbo(z.replace(/^\W*fotos?\s*:\s*/iu,'')))return false;if(LRI.test(z))v=1;return!(rep&&enlK(z)===tk&&v++)});
+  const ru=y=>ENLSI.test(li(y))||ENLHO.test(li(y))&&!lrVerbo(li(y).replace(ENLHO,'')),a=L.findIndex(y=>LRI.test(li(y).replace(/^[^\p{L}]+/u,''))||LRQ.test(li(y))&&lrComida(li(y))),
+    re=y=>{const z=li(y);return LRI.test(z)||LRP.test(z)||z.length>25&&/[.)]$/.test(z)&&lrVerbo(z)&&(lrComida(z)||LRUT.test(z)||LRTT.test(z))||LRQ.test(z)&&!ENLHO.test(z)&&new RegExp('^\\W*[\\d\\/½¼¾ ]+(?:'+LRCU+')(?!\\p{L})','iu').test(z)};
+  let hecho=false;for(let i=Math.max(0,a);a>=0&&i<L.length;i++){if(!hecho&&i>a+2&&lrVerbo(li(L[i])))hecho=true;
+    if(!hecho||!ru(L[i])||L.slice(i+1).some(y=>!ru(y)&&re(y)))continue;
+    let f=i;for(let j=i-1;j>a+3;j--){const z=li(L[j]);if(!z||ru(L[j])){f=j;continue}if(z.length<60&&!/[.:;!?)]$/.test(z)&&LRD.test(z)&&!lrGuiso(z)&&!lrCant(z)&&!LRTT.test(z))f=j;else break}
+    L=L.slice(0,f);break}
+  return L.filter((y,i)=>i<=a||!hecho||!ru(y)).join('\n');
+}
+function enlPaso(t){return String(t||'').split('\n').map(x=>{const re=/(^|[\s.:;(>])(paso\s*(\d{1,2})\s*[.:)\-–])/gi,m=[...x.matchAll(re)];return m.length>1&&m.every((y,i)=>+y[3]===i+1)?x.replace(re,'$1\n$2').replace(/^\n/,''):x}).join('\n')}
+function enlCorta(t){ // en la descripción de un video, la lista de otros videos no es parte de la receta
+  let l=String(t||'').split('\n').filter(y=>!/^\s{2,}[•\/]\s.*\s{2,}$/.test(y));
+  const f=l.findIndex((y,i)=>i>2&&y.length<110&&/^\W*(?:(?:aqu[ií]|ac[aá]|abajo|tambi[eé]n)\s+)?(?:(?:te|les|os)\s+(?:dejo|comparto)\s+)?(?:(?:mira|ve|vea|checa|prueba)\s+)?(?:(?:nuestr|mis|est|algun|un)\p{L}*\s+)?(?:(?:otr[oa]s|m[aá]s)\s+(?:de mis\s+)?(?:recetas|v[ií]deos)|(?:te|les)\s+(?:puede|podr[ií]a)n?\s+(?:interesar|gustar)|listas? de reproducci[oó]n)(?!\p{L})/iu.test(y)&&l.slice(0,i).filter(z=>LRQ.test(z.trim())).length>1);
+  if(f>0&&!l.slice(f+1).some(y=>LRI.test(y.trim())||LRP.test(y.trim())||y.length>40&&lrVerbo(y.trim())&&lrComida(y)))l=l.slice(0,f);
+  return l.join('\n');
+}
+function enlFin(x){ // en una página, la historia y las recomendadas de después de los pasos no son receta
+  let t=x.t;if(!x.m||x.ld)return t;const m=enlSolo1(x);if(m!==x.m)t=m.replace(/\u0002/g,'').slice(0,30000);const L=m.split('\n'),li=y=>y.replace(/\u0002/g,''),a=L.findIndex(y=>LRI.test(li(y).replace(/^[^\p{L}]+/u,''))),
+    f=a<0?-1:L.findIndex((y,i)=>i>a+4&&y.includes('\u0002')&&/^\W*(?:herencia|historia|or[ií]gen|beneficios|propiedades|curiosidades|te recomend|te puede|tambi[eé]n te|lee tambi|m[aá]s recetas|art[ií]culos|sobre (?:el|la) autor|preguntas frecuentes)/iu.test(li(y)));
+  if(f>0&&L.slice(a,f).some(y=>lrVerbo(li(y).trim()))&&!L.slice(f).some(y=>LRI.test(li(y).trim())||LRP.test(li(y).trim())))t=li(L.slice(0,f).join('\n')).slice(0,30000);return t;
+}
+const ENLCR=/(?:^|[\s\/|.,(©])(?:foto(?:graf[ií]a)?s?\s*:|cr[eé]ditos?\s*:|©)|(?:shutterstock|freepik|pinterest|istock(?:photo)?|getty(?: images)?|pexels|unsplash|pixabay|adobe stock|canva|cuartoscuro)\W*$/iu,
+  ENLVE=/(?:hacer|haz|haga|realiza) (?:tu|su) (?:pedido|compra)|(?:da|dar|dando|haz|hacer) clic|en nuestra tienda|c[oó]mpral[oa]s? (?:aqu[ií]|en)|agr[eé]gal[oa]s? al carrito/iu,
+  ENLPM=/^\W*(?:(?:el|los)\s+(?:mejor(?:es)?\s+)?(?:secretos?|trucos?)\s+(?:para|de|del)\s|c[oó]mo\s+(?!(?:primer|segund|[uú]ltim))\p{L}+[aei]r(?:l[oa]s?|se)?(?!\p{L})|(?:mis\s+|los\s+mejores\s+)?(?:trucos|tips|consejos|ideas|errores)\s+(?:para|de|que|al)\s)/iu;
+const enlCoc=y=>{const z=y.replace(/^\W*(?:tips?|notas?|consejos?)\s*:\s*/iu,'');return lrVerbo(z)||LRSE.test(z)||LRTT.test(z)||lrGuiso(z)&&z.length<160||/(?:^|\s)(?:antes de|al)\s+(?:servir|hornear|cocinar|hervir|fre[ií]r)(?!\p{L})/iu.test(z)||/(?:puedes?|debes?|hay que|conviene)\s+\p{L}+[aei]r(?:l[oa]s?|se)?\s/iu.test(z)&&lrComida(z)};
+const enlDato=y=>/^\W*(?:se|el|l[ao]s?|en|un[ao]?|este|es[ao])\s/iu.test(y)&&!LRTT.test(y)&&/(?:^|\s)(?:se trata|consiste|empresas?|productos?|artesanalmente|mercados?|tradici\p{L}*|mundo|pa[ií]s(?:es)?|historia|origen|la receta de|decidi[oó]|pregunt[oó]|transmit\p{L}*|comparte|festeja|distingue)(?!\p{L})/iu.test(y); // cuenta algo; no dice qué hacer
+function enlTras(L,t,T){ // si los pasos venían numerados, la plática que sigue al último no es un paso
+  let n=0,u='';for(const y of String(t||'').split('\n')){const m=/^\s*(\d{1,2})\s*[.)]\s*[-–]?\s*(\p{L}.*)/u.exec(y);if(m&&+m[1]===n+1){if(T.has(enlK(m[2])))return L;n++;u=m[2]}else if(m&&n>3)break}
+  if(n<4)return L;const k=enlK(u).slice(0,40),i=L.findIndex(y=>enlK(y).slice(0,40)===k);if(i<3)return L;
+  return L.filter((y,j)=>j<=i||/:$/.test(y)||enlCoc(y)&&!enlDato(y));
+}
+const ENLMC=/[\s,;|\/(\[–-]*(?:(?:im[aá]gen(?:es)?|fotos?)\s+(?:de\s+)?)?(?:shutterstock|freepik|pinterest|istock(?:photo)?|getty(?: images)?|pexels|unsplash|pixabay|adobe stock|canva|cuartoscuro)\W*$/iu,
+  ENLCM=/^\W*(?:compr|adqui|consig|hacer|haz|haga|reali[zc]|d(?:a|ar|ando|[eé])\s+clic|agr[eé]g\p{L}*\s+al\s+carrito|visit|encuentr|busc|pid[ea]|orden[ae]|s[oó]lo|entr[ae])/iu,
+  enlVenta=w=>ENLVE.test(w)&&!w.split(/[,;:]\s+|\s[ye]\s+/).some(q=>lrVerbo(q.trim())&&!ENLCM.test(q)); // vende y no dice qué hacer
+function enlPasosL(p,x){ // títulos con su «:»; fuera créditos de foto, ventas y promesas del video
+  const T=new Set([...enlTits(x.m),...enlTits(x.t)]);let L=renglones(p);if(x.web&&!x.ld)L=enlTras(L,x.t,T);const  es=y=>!!y&&y.length<90&&T.has(enlK(y));let o=[];
+  L.forEach((y,i)=>{if(es(y)){if(L[i+1]&&!es(L[i+1]))return o.push(y.replace(/[\s:.]+$/,'')+':');if(!lrVerbo(y))return}
+    if(ENLCR.test(y)&&y.length<160){let z=y.replace(/[\s,;|\/(\[–-]*(?:foto(?:graf[ií]a)?s?\s*:|cr[eé]ditos?\s*:|©).*$/iu,'');if(z===y)z=y.replace(ENLMC,'');z=z.trim();if(z&&!ENLCR.test(z)&&!/compartir (?:en|con)\s/i.test(z)&&(lrVerbo(z)||LRSE.test(z)||LRTT.test(z)))o.push(z);else{z=y.replace(/[^.!?]*$/,'').trim();if(z&&!ENLCR.test(z)&&lrVerbo(z))o.push(z)}return}
+    if(ENLVE.test(y)){const z=y.replace(/\s*(?=¡)/g,'\n').replace(/([.!?])\s+/g,'$1\n').split('\n').filter(w=>!enlVenta(w)).join(' ').trim(),w=z.replace(/^\W*(?:tip|nota)s?\s*:\s*/iu,'');if(w&&(lrVerbo(w)||LRSE.test(w)||w===z&&lrGuiso(z)||/(?:puedes?|debes?|hay que)\s+\p{L}+[aei]r/iu.test(w)))o.push(z);return}
+    if(ENLPM.test(y)&&y.length<90&&!/[,:;]|\.\s/.test(y)&&!/\s(?:es|son|est[aá])\s/i.test(y))return;
+    o.push(y)});
+  while(o.length&&/:$/.test(o[o.length-1])&&!lrVerbo(o[o.length-1]))o.pop();
+  return o.join('\n');
+}
+async function enlPin(e,s,visto){ // el pin dice de qué publicación salió: la receta se lee ahí
+  const d=await enlIntenta([()=>enlPide(e.url,{'X-Engine':'direct','X-Locale':'es-MX'},18000,s),()=>enlPide(e.url,{'X-Locale':'es-MX'},25000,s)],s),D=enlDoc(d.html),u=enlTodas(enlOg(D,'see_also'))[0],o=u&&!enlQue(u)?enlDe(u):null;
+  const de=enlOg(D,'description').replace(/^[\d.,KM]+\s*(?:likes|me gusta)[^"“]{0,120}:\s*["“]/i,'').replace(/^[^"“\n]{2,60} (?:on|en) Instagram:\s*["“]/i,''),pin={e,x:{t:de,tit:enlOg(D,'title'),a:'',f:[enlOg(D,'image')],id:''}};
+  if(!o||/(?:^|\.)pinterest\./i.test(new URL(o.url).hostname))return de||pin.x.tit?pin:null;
+  const ya=visto(o);if(ya)return{ya};
+  let x=null;try{x=await ENLX[o.red](o,s)}catch(y){if(y?.parado)throw y}
+  if(!x)return{e:o,x:pin.x};if(!o.red)x.web=1;const r=enlReceta(x),p=enlReceta(pin.x);if(!r.ing&&!r.pasos&&p.ing&&!x.varias){x.t=de;x.ld=null}
+  x.f=[...(x.f||[]),enlOg(D,'image')];return{e:o,x};
+}
+const enlTP=x=>/:$/.test(x)&&x.length<91;
+function enlEsT(l,i){return enlTP(l[i])&&l.slice(i+1).some(y=>!enlTP(y))}
+function enlNP(l,i){return l.slice(0,i+1).filter((_,k)=>!enlEsT(l,k)).length}
+function pasosN(r){return renglones(r?.pasos).filter((x,i,l)=>!enlEsT(l,i))}
+function enlTit(r,n){const l=renglones(r?.pasos);let t='',k=-1;for(let i=0;i<l.length&&k<n;i++)if(enlEsT(l,i))t=l[i];else k++;return t?`<p class="apak"><b>${esc(bonito(limpiaPaso(t).replace(/:$/,'')))}</b></p>`:''}
+const ENLLI=y=>enlTP(y)?' style="list-style:none;counter-increment:list-item 0;font-weight:700"':'';
+function enlQd(m){const q=m.filter(x=>x[1]?.queda).map(x=>x[0]);if(q.length)iphDeja([...q,...iphQueda().filter(x=>!q.includes(x))]);return q.length>0} // lo que no era receta no se guarda: el enlace queda a la mano en el inicio
 const enlPara=s=>{if(s?.aborted)throw{parado:1}};
 async function enlPide(u,h,ms,s){
   const c=new AbortController(),t=setTimeout(()=>c.abort(),ms),q=()=>c.abort();s?.addEventListener('abort',q,{once:true});
@@ -7622,7 +7772,7 @@ function enlTT(h){
   return{t:l||String(x.desc||''),a:String(x.author?.nickname||x.author?.uniqueId||''),f:[x.video?.cover,x.video?.originCover,x.imagePost?.cover?.imageURL?.urlList?.[0],x.imagePost?.images?.[0]?.imageURL?.urlList?.[0]],id:String(x.id||''),url:/^\d+$/.test(x.id||'')?`https://www.tiktok.com/@${String(x.author?.uniqueId||'').replace(/[^\w.]/g,'')}/video/${x.id}`:''};
 }
 const ENLX={
-  TikTok:(e,s)=>{const f=(h,m)=>()=>enlPide(e.url,{'X-Target-Selector':ENLTT,...h},m,s).then(d=>enlTT(d.html));return enlIntenta([f({'X-Engine':'direct'},15000),f({'X-Engine':'direct','X-No-Cache':'true'},15000),f({},20000)],s)},
+  TikTok:(e,s)=>{const f=(h,m)=>()=>enlPide(e.url,{'X-Target-Selector':ENLTT,...h},m,s).then(d=>{const x=enlTT(d.html);if(!x&&!e.id&&d.finalUrl){const q=enlQue(d.finalUrl);if(q==='portada')throw{borrado:1,queda:1,corto:1};if(q)throw{borrado:1,queda:1,que:q}}return x});return enlIntenta([f({'X-Engine':'direct'},15000),f({'X-Engine':'direct','X-No-Cache':'true'},15000),f({},20000)],s)},
   YouTube:async(e,s)=>{
     const o=conTope('https://www.youtube.com/oembed?format=json&url='+encodeURIComponent(e.url),8000,s).then(r=>r.status===404||r.status===400?{borrado:1}:r.ok?r.json():null).catch(()=>null);
     const lee=(h,m)=>()=>enlPide(e.url+(e.url.includes('?')?'&':'?')+'hl=es',{'X-Locale':'es-MX',...h},m,s).then(d=>{const t=enlCad(d.html,/"attributedDescription(?:BodyText)?":\{"content":"((?:[^"\\]|\\.)*)"/)||enlCad(d.html,/"shortDescription":"((?:[^"\\]|\\.)*)"/)||enlRen(enlDoc(d.html).querySelector('ytd-structured-description-content-renderer #inline-expander,ytd-structured-description-content-renderer'));return t||/ytInitialData|ytd-/.test(d.html||'')?{t,tit:String(d.title||'').replace(/\s*-\s*YouTube$/,'')}:null});
@@ -7641,10 +7791,13 @@ const ENLX={
     return enlIntenta([lee(e.url,{'X-Locale':'es-MX'},22000),lee(e.url,{'X-Engine':'direct','X-Locale':'es-MX'},15000)],s);
   },
   '':(e,s)=>{
-    const de=h=>{const D=enlDoc(h),ld=recetaLd(h);let f='';try{for(const y of D.querySelectorAll('script[type="application/ld+json"]')){const m=/"image"\s*:\s*(?:\[\s*)?(?:\{[^}]*?"url"\s*:\s*)?"(https:[^"]+)"/.exec(y.textContent);if(m){f=m[1].replace(/\\\//g,'/');break}}}catch{}
-      D.querySelectorAll('nav,header,footer,aside,form,iframe,button,select,[class*="comment"],[id*="comment"]').forEach(y=>y.remove());const c=D.querySelector('[itemtype*="Recipe"],article,main')||D.body,t=enlRen(c).slice(0,30000);
-      if(!ld?.ing&&!ld?.pasos&&t.length<80)return null;return{t,ld:ld?.ing||ld?.pasos?ld:null,tit:(enlOg(D,'title')||D.title||'').replace(/\s+[|·•–—-]\s+[^|·•–—-]{2,40}$/,''),a:ld?.autor||enlOg(D,'site_name'),f:[enlOg(D,'image'),f],id:''}};
-    return enlIntenta([()=>conTope(e.url,7000,s).then(async r=>{if(!r.ok)return null;const x=de((await r.text()).slice(0,3e6));return x?.ld?x:null}).catch(()=>null),()=>enlPide(e.url,{'X-Engine':'direct','X-Locale':'es-MX'},18000,s).then(d=>de(String(d.html||'').slice(0,3e6))),()=>enlPide(e.url,{'X-Locale':'es-MX'},25000,s).then(d=>de(String(d.html||'').slice(0,3e6)))],s);
+    const de=h=>{const D=enlDoc(enlJunta(h)),ld=recetaLd(h);let f='';try{for(const y of D.querySelectorAll('script[type="application/ld+json"]')){const m=/"image"\s*:\s*(?:\[\s*)?(?:\{[^}]*?"url"\s*:\s*)?"(https:[^"]+)"/.exec(y.textContent);if(m){f=m[1].replace(/\\\//g,'/');break}}}catch{}
+      const m=enlRen(enlCuerpo(D)).replace(/\u0002\s+/g,'\u0002').replace(/\n+:(?=\n)/g,':'),t=m.replace(/\u0002/g,'').slice(0,30000);
+      if(!ld?.ing&&!ld?.pasos&&t.length<80)return null;return{t,m:m.slice(0,9e4),ld:ld?.ing||ld?.pasos?ld:null,tit:(enlOg(D,'title')||D.title||'').replace(/\s+[|·•–—-]\s+[^|·•–—-]{2,40}$/,''),a:ld?.autor||enlOg(D,'site_name'),f:[enlOg(D,'image'),f],id:''}};
+    let y0=null;const pdf=()=>enlPide(e.url,{'X-Return-Format':'text'},30000,s).then(d=>{const x={t:String(d.text||d.content||''),pdf:1,tit:String(d.title||''),a:'',f:[],id:''};if(!enlVarias(x)&&(x.t.length>12000||!enlSirve(x)))throw{nada:1,queda:1,pdf:1};return x}).catch(y=>{throw y?.parado||y?.mucho||y?.puerta?y:{nada:1,queda:1,pdf:1}}),
+     lee=(h,ms)=>()=>enlPide(e.url,{...h,'X-Locale':'es-MX'},ms,s).then(d=>d.metadata?.PDFFormatVersion?{espdf:1}:enlMira(d,de(String(d.html||'').slice(0,3e6)),e.url));
+    if(/\.pdf$/i.test(new URL(e.url).pathname))return pdf();
+    return enlIntenta([()=>conTope(e.url,7000,s).then(async r=>{if(!r.ok||/pdf/i.test(r.headers.get('content-type')||''))return null;const x=de((await r.text()).slice(0,3e6));if(x?.ld||x&&(enlVarias(x)||enlSirve(x)))return x;y0=x&&enlNR(enlReceta({...x,web:1})?.ing)>1?x:null;return null}).catch(()=>null),lee({'X-Engine':'direct'},18000),lee({},25000)],s).then(x=>x?.espdf?pdf():x||y0,y=>{if(y0&&!y?.parado)return y0;throw y});
   }
 };
 async function enlFoto(l,s){for(const u of(l||[]).filter(x=>/^https:\/\//.test(x||'')))try{enlPara(s);const r=await conTope(u,9000,s);if(!r.ok)continue;const b=await r.blob();if(b.size<2500||!/^image\//.test(b.type))continue;return await achicar(b)}catch(e){if(e?.parado)throw e}return null}
@@ -7665,10 +7818,11 @@ function lrPagina(t,tit){
   return l.join('\n');
 }
 function enlReceta(x){
-  const r=enlReceta0({...x});if(!r)return r;const m=y=>norm(y).split(/[^a-z0-9]+/).filter(z=>z.length>3&&z!=='para'&&z!=='hacer'&&z!=='preparar');
+  const r=enlReceta0({...x,t:enlPaso(x.web||x.ld?enlFin(x):enlCorta(x.t))});if(!r)return r;const m=y=>norm(y).split(/[^a-z0-9]+/).filter(z=>z.length>3&&z!=='para'&&z!=='hacer'&&z!=='preparar');
   r.nombre=String(r.nombre||'').replace(/["“”«»]/g,'').replace(/^(\p{Lu})(\p{Lu}{2,})(?=\s+\p{Ll}{4}|$)/u,(a,b,c)=>a==='BBQ'?a:b+c.toLowerCase()).replace(/\s+o\s+(?:m[aá]s\s+|mejor\s+|tambi[eé]n\s+)?conocid[oa]s?\s+como.*$/iu,'').replace(/\s+/g,' ').trim();const n=m(r.nombre);
   if(r.pasos){if(x.web)r.pasos=renglones(r.pasos).filter(y=>lrK(y)!==lrK(r.nombre)&&!/^(?:tiempo[^\d:.]{0,25}:?\s*(?:\d+\s*(?:min|h)\p{L}*\s*(?:y\s+)?)*|dificultad(?!\p{L}).{0,20}|(?:porciones|raciones)\W*\d*\W*)$/iu.test(y)).join('\n');
     r.pasos=lrLargo(r.pasos).replace(/^Para ([^:\n]{3,40}): (\p{L})/u,(a,b,c)=>n.length&&n.every(z=>m(b).includes(z))?c.toUpperCase():a)}
+  if(r.pasos)r.pasos=enlPasosL(r.pasos,x);
   if(r.ing){let l=renglones(r.ing).filter(y=>!/^\W*(?:y\s+)?(?:much[oa]\s+|(?:un[oa]?\s+)?(?:pizca|toque|poco|chorrito)s?\s+de\s+|todo\s+el\s+)*(?:amor|cari[ñn]o)\W*$/iu.test(y)).flatMap(y=>/^[^,\d(:]{3,30}, (?:[½¼¾⅓⅔]|\d+(?:\/\d+)?\s)[^,]*$/u.test(y)&&!/\bo\b/.test(y)&&lrComida(y.slice(y.indexOf(',')+1))&&!new RegExp('^[\\d\\/½¼¾⅓⅔\\s]+(?:'+LRCU+')(?!\\p{L})','iu').test(y.slice(y.indexOf(',')+1).trim())?[y.slice(0,y.indexOf(',')),y.slice(y.indexOf(',')+1).trim()]:[y]);
     if(/^para\s.*:$/i.test(l[0]||'')&&l.filter(y=>/:$/.test(y)).length===1&&m(l[0]).some(z=>n.includes(z)))l=l.slice(1);r.ing=l.join('\n')}
   return r}
@@ -7688,26 +7842,27 @@ async function enlGuarda(e,x,s){
   const v=enlReceta(x),url=x.url||e.url,a=corto(limpiaCap(String(x.a||'').split(/\s*[|•]\s*/)[0]||x.a||'').replace(/\u0001/g,' ').replace(/\s+/g,' ').trim(),60),red=e.red||(u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch{return''}})(url);
   if(!v.nombre)v.nombre=`${e.red?'Video':'Receta'} de ${a||red||'internet'}`;let foto='';const b=await enlFoto(x.f,s);enlPara(s);
   if(b&&assets)foto=(await datosSube(b))?.id||'';
-  const n=Date.now(),o={rel:'Otra',foto,original:'',dictado:String(x.t||'').slice(0,30000),fav:false,creada:n,cambiada:n,nombre:v.nombre,persona:a,tipo:enlTipo(v.nombre),tiempo:v.tiempo||'',rinde:v.rinde||'',ing:v.ing||'',pasos:v.pasos||'',historia:'',link:url,pais:'',region:''};
+  const n=Date.now(),o={rel:'Otra',foto,original:'',dictado:String(x.t||'').slice(0,30000),fav:false,creada:n,cambiada:n,nombre:v.nombre,persona:a,tipo:enlTipo(v.nombre),tiempo:v.tiempo||'',rinde:v.rinde||'',ing:v.ing||'',pasos:v.pasos||'',historia:v.historia||'',link:url,pais:'',region:''};
   const ref=db.collection('recetas').doc();await ref.set(o);const r={...o,id:ref.id};R.unshift(r);lista();return r;
 }
 const enlFaltan=r=>[!renglones(r.ing).length&&'los ingredientes',!renglones(r.pasos).length&&'los pasos'].filter(Boolean);
 async function enlUna(u,s,tx,pon=()=>{}){
-  const e=enlDe(u);if(!e)throw{};const ya=enlYa(e);if(ya)return{r:ya,ya:1};
+  let e=enlDe(u);if(!e)throw{};const ya=enlYa(e);if(ya)return{r:ya,ya:1};
   pon(e.red?`Abriendo el video de ${e.red}…`:'Abriendo la página…','Unos segundos. No tiene que hacer nada más.');
-  let x=null;try{x=await ENLX[e.red](e,s)}catch(y){if(y?.parado||!tx)throw y}
+  let x=null;try{const q=enlQue(u);if(q)throw{nada:1,queda:1,que:q};if(/(?:^|\.)pinterest\.[a-z.]{2,6}$|^pin\.it$/i.test(new URL(e.url).hostname)){const p=await enlPin(e,s,enlYa);if(p?.ya)return{r:p.ya,ya:1};if(p){e=p.e;x=p.x}}else x=await ENLX[e.red](e,s)}catch(y){if(y?.parado||!tx)throw y}
   if(!x&&!tx)throw{nada:1};x=x||{t:'',f:[]};if(!e.red)x.web=1;
   if(tx){const a=leeVideo(tx),b=enlReceta(x);if(a?.ing&&(!b.ing||a.pasos&&!b.pasos)){x.t=tx;x.ld=null}} // el mensaje ya traía la receta escrita
   if(!e.id&&x.id){const y=R.find(r=>r.link&&enlDe(r.link)?.llave===e.red+x.id);if(y)return{r:y,ya:1};if(!x.url)x.url={Instagram:`https://www.instagram.com/reel/${x.id}/`}[e.red]||e.url}
-  pon('Separando los ingredientes y los pasos…','Ya casi queda.');return{r:await enlGuarda(e,x,s)};
+  pon('Separando los ingredientes y los pasos…','Ya casi queda.');{const v=e.red||tx?null:enlVarias(x);if(v)return{varias:v,link:x.url||e.url};if(!e.red&&!tx&&!x.ld&&enlVariasT(x))return{r:await enlGuarda(e,x,s),mz:1}}return{r:await enlGuarda(e,x,s)};
 }
 let enlOcupa=false;
 const enlPend=()=>(l=>Array.isArray(l)?l.filter(x=>typeof x==='string'&&enlDe(x)).slice(0,20):[])(mem('enlpend'));
 const enlEspera=()=>new Promise(ok=>{let k=0;const t=setInterval(()=>{if(cargado&&db||++k>80){clearInterval(t);ok(cargado&&db)}},100)});
-const enlMal=(e,u)=>{const n=enlDe(u)?.red||'esa página';return e?.borrado?`Ese video ya no está en ${n}, o es privado.`:e?.mucho?'Leí muchos enlaces seguidos y me pidieron una pausa. Intente otra vez en un minuto.':e?.puerta?'Por esta conexión a internet no me dejan leer enlaces. Si está en wifi, pruebe con los datos del teléfono.':!navigator.onLine?'Se fue el internet a la mitad. Intente otra vez.':n==='Facebook'?'Facebook pide entrar con cuenta para ver ese video, así que no lo pude leer.':`No pude abrir ese enlace de ${n}. Puede ser privado, o la conexión anda lenta.`};
+const enlMal=(e,u)=>{const n=enlDe(u)?.red||'esa página',q=e?.que,v=n==='esa página'?'esa cuenta':n;return q==='canal'?'Ese enlace es de un canal de YouTube, no de un video. Abra el video que le gustó, toque «Compartir» y luego «Copiar enlace».':q==='perfil'?`Ese enlace es del perfil de una cuenta de ${v}, no de una receta. Abra la publicación que le gustó, toque «Compartir» y luego «Copiar enlace».`:q==='lista'?'Ese enlace lleva a una lista con varias publicaciones, no a una sola. Abra la que le gustó y copie ese enlace.':q==='busca'?'Ese enlace es de una búsqueda, no de una receta. Abra la receta que le gustó y copie ese enlace.':q==='portada'?'Ese enlace lleva a la página de inicio, no a una receta. Abra la que le gustó y copie ese enlace.':e?.corto?'Ese enlace corto de TikTok ya no lleva a ningún video. Abra el video en TikTok, toque «Compartir» y copie el enlace otra vez.':e?.noesta?'Esa página ya no existe o cambió de dirección. No guardé nada. Búsquela otra vez y copie el enlace nuevo.':e?.pdf?'Ese enlace es de un PDF y no pude sacar la receta. Ábralo, guárdelo en su teléfono y elíjalo en «Desde un archivo».':e?.borrado?`Ese video ya no está en ${n}, o es privado.`:e?.mucho?'Leí muchos enlaces seguidos y me pidieron una pausa. Intente otra vez en un minuto.':e?.puerta?'Por esta conexión a internet no me dejan leer enlaces. Si está en wifi, pruebe con los datos del teléfono.':!navigator.onLine?'Se fue el internet a la mitad. Intente otra vez.':n==='Facebook'?enlFotoU(u)?'Es una publicación con foto, y Facebook pide entrar con cuenta para verla. Copie su texto y péguelo aquí abajo, o tómele una captura.':'Facebook pide entrar con cuenta para ver esa publicación, así que no la pude leer.':e?.nodeja||e?.st===403||e?.st===451?'Ese sitio no permite que otras apps lean sus páginas. Abra la página, copie la receta y péguela aquí abajo.':e?.caido||e?.st>=500?'Esa página no está contestando en este momento. Intente más tarde.':e?.name==='AbortError'?'Esa página tardó demasiado en contestar. Intente otra vez.':e?.name==='TypeError'?'No pude conectarme para leer ese enlace. Revise su internet e intente otra vez.':n==='esa página'?'No encontré una receta en esa página. Revise que el enlace esté completo.':`No pude leer ese enlace de ${n}. Puede ser privado.`};
+const enlAbre=u=>{const l=enlLimpia(u);return l?` <a class="btn" id="enlabre" style="display:block;margin-top:12px" href="${esc(l)}" target="_blank" rel="noopener noreferrer">${enlDe(u)?.red?'Abrir la publicación':'Abrir la página'}</a>`:''};
 async function enlSolo(t){
   const co=codigoEn(t);if(co){recibe(co);return true}let l=enlTodas(t);if(!l.length)return false;if(enlOcupa){toast('Estoy leyendo otro enlace. Espere un momento y péguelo otra vez.');return true}$('aerr').textContent='';$('enlmal').hidden=true;
-  const resto=cptChat(l.reduce((a,u)=>a.replace(u,''),String(t))),trae=resto.length>40&&!!leeVideo(resto)?.ing;if(trae&&l.length>1){const k=l.filter(u=>enlDe(u)?.red);if(k.length<2)l=[k[0]||l[0]]}const pri=l.find(y=>enlDe(y)?.red)||l[0];
+  const resto=cptChat(l.reduce((a,u)=>a.replace(u,''),enlPone(t))),trae=resto.length>40&&!!leeVideo(resto)?.ing;if(trae&&l.length>1){const k=l.filter(u=>enlDe(u)?.red);if(k.length<2)l=[k[0]||l[0]]}const pri=l.find(y=>enlDe(y)?.red)||l[0];
   if(!navigator.onLine){if(trae){if(l.length>1)mem('enlpend',[...new Set([...enlPend(),...l.filter(y=>y!==pri)])].slice(-20));if(vista!=='alta')ir('alta');abreLiga(true);$('webl').value=pri;$('webtx').value=resto;ligaAqui();return true}const p=[...new Set([...enlPend(),...l])].slice(-20);mem('enlpend',p);if(!l.every(x=>enlPend().includes(x)))return iphNoCupo(l);$('webl').value=$('webtx').value='';ir('home');lista();toast(`No hay internet. Guardé ${l.length===1?'el enlace':'los enlaces'} y ${l.length===1?'lo':'los'} leo solo cuando vuelva.`);return true}
   enlOcupa=true;iphDeja([...new Set([...l,...iphQueda()])].slice(0,20));const mio=ctl=new AbortController(),s=mio.signal,hechas=[],malas=[];
   if(vista!=='alta')ir('alta');paso('espera');ponEspera('Abriendo el enlace…','Unos segundos. No tiene que hacer nada más.');pantalla(true);
@@ -7716,15 +7871,16 @@ async function enlSolo(t){
     for(const[i,u]of l.entries())try{hechas.push(await enlUna(u,s,trae&&u===pri?resto:'',(a,b)=>ponEspera(l.length>1?`${i+1} de ${l.length}. ${a}`:a,b)))}catch(e){if(e?.parado)throw e;malas.push([u,e])}
   }catch(e){if(e?.parado){if(vista==='alta'&&!$('espera').hidden){paso('web');$('webl').value=l[0]}return true}malas.push([l[0],e])}
   finally{enlOcupa=false;if(ctl===mio)ctl=null;if(vista!=='cocina')pantalla(false)}
-  if(!hechas.length){if(vista!=='alta')ir('alta');abreLiga(true);$('webl').value=l[0];if(trae)$('webtx').value=resto;$('enlotras').open=true;$('enlmal').textContent=malas[0][1]?.db?'Todavía no abren sus recetas. Cierre la app por completo y vuelva a abrirla.':malas[0][1]?.code?fallo(malas[0][1]):enlMal(malas[0][1],l[0])+' Toque «Guardar solo el enlace» para que no se le pierda, o vea las otras formas.';$('enlmal').hidden=false;enlPinta(l[0]);scrollTo(0,0);return true}
-  const iphQ=await iphSolos(malas,l);$('webl').value=$('webtx').value='';const nv=hechas.filter(x=>!x.ya);
-  if(hechas.length===1&&!malas.length){actual=hechas[0].r.id;desde='home';detalle();ir('ver');if(!nv.length)toast('Esa receta ya la tenía guardada');else{const f=enlFaltan(nv[0].r);toast(f.length===2?(enlDe(l[0])?.red?'Guardé el video':'Guardé la página'):f.length?`Guardada. ${enlDe(l[0])?.red?'El video':'La página'} no trae ${f[0]}`:'¡Listo! Receta guardada','Deshacer',nv[0].r.id,'enlu')}}
+  if(!hechas.length){if(vista!=='alta')ir('alta');abreLiga(true);$('webl').value=l[0];if(trae)$('webtx').value=resto;$('enlotras').open=true;$('enlmal').textContent=malas[0][1]?.db?'Todavía no abren sus recetas. Cierre la app por completo y vuelva a abrirla.':malas[0][1]?.code?fallo(malas[0][1]):enlMal(malas[0][1],l[0])+(malas[0][1]?.queda||malas[0][1]?.nodeja||enlFotoU(l[0])?'':' Toque «Guardar solo el enlace» para que no se le pierda, o vea las otras formas.');if(!malas[0][1]?.db&&!malas[0][1]?.code&&!malas[0][1]?.noesta&&!malas[0][1]?.corto)$('enlmal').insertAdjacentHTML('beforeend',enlAbre(l[0]));$('enlmal').hidden=false;{const y=malas[0][1];if(y?.noesta||y?.corto||y?.que)iphDeja(iphQueda().filter(x=>!l.includes(x)))}enlPinta(l[0]);scrollTo(0,0);return true}
+  const va=hechas.filter(x=>x.varias);if(va.length){for(const x of va)hechas.splice(hechas.indexOf(x),1);const q=malas.filter(x=>!x[1]?.queda);await iphSolos(q,l);enlQd(malas);const k=va.reduce((a,x)=>a+x.varias.l.length,0);let ok=0;for(const x of va)if(txALista(x.varias,{link:x.link}))ok++;if(ok===va.length){$('webl').value=$('webtx').value='';toast(`${va.length>1?'Esas páginas traen':'Esa página trae'} ${k} recetas. Deje marcadas las que quiera guardar.${hechas.length?` Además guardé ${cuantas(hechas.length)}.`:''}${malas.length?` ${malas.length} no se ${malas.length===1?'pudo':'pudieron'} leer.`:''}`);return true}iphDeja([...va.map(x=>x.link),...iphQueda()]);ir('home');lista();return true}
+  const iphQ=await iphSolos(malas.filter(x=>!x[1]?.queda),l)&&!enlQd(malas);$('webl').value=$('webtx').value='';const nv=hechas.filter(x=>!x.ya);
+  if(hechas.length===1&&!malas.length){actual=hechas[0].r.id;desde='home';detalle();ir('ver');if(!nv.length)toast('Esa receta ya la tenía guardada');else{const f=enlFaltan(nv[0].r);toast(f.length===2?(enlDe(nv[0].r.link||l[0])?.red?'Guardé el video':'Guardé la página'):f.length?`Guardada. ${enlDe(nv[0].r.link||l[0])?.red?'El video':'La página'} no trae ${f[0]}`:hechas[0].mz?'Guardada. La página trae varias recetas y pueden venir mezcladas. Revísela.':'¡Listo! Receta guardada','Deshacer',nv[0].r.id,'enlu')}}
   else{ir('home');lista();toast(`${nv.length?`Guardé ${cuantas(nv.length)}`:'No agregué ninguna'}${hechas.length>nv.length?`; ${hechas.length-nv.length===1?'1 ya la tenía':hechas.length-nv.length+' ya las tenía'}`:''}${malas.length?`. ${malas.length} no se ${malas.length===1?'pudo':'pudieron'} leer${iphQ?`: guardé ${malas.length===1?'su enlace':'sus enlaces'}`:''}`:''}`)}
   return true;
 }
 async function enlCola(){
   if(enlOcupa||!navigator.onLine||!enlPend().length||!await enlEspera()||enlOcupa)return;enlOcupa=true;let n=0,iphS=0;
-  try{for(const u of enlPend()){try{if(!(await enlUna(u,null,'')).ya)n++}catch(e){if(!await iphCola(u,e))break;iphS++}mem('enlpend',enlPend().filter(x=>x!==u))}}finally{enlOcupa=false}
+  try{for(const u of enlPend()){try{const x=await enlUna(u,null,'');if(x.varias)iphDeja([u,...iphQueda()]);else if(!x.ya)n++}catch(e){if(e?.queda)iphDeja([u,...iphQueda()]);else{if(!await iphCola(u,e))break;iphS++}}mem('enlpend',enlPend().filter(x=>x!==u))}}finally{enlOcupa=false}
   if(n||iphS){if(vista==='home')lista();toast(iphColaT(n,iphS))}
 }
 const ENLPT='Ese enlace es de un documento, un grupo o una cuenta. Para cuidar su privacidad no lo mando a leer. Abra la página, copie la receta y péguela aquí abajo.';
@@ -8018,7 +8174,7 @@ function cocinaSigue(){
   const a=mem('cocina')||{},c=mem('crono')||{},n=Date.now(),id=Object.keys(a).filter(k=>(a[k]>0||relojes.some(x=>x.rec===k&&x.np>=0))&&n-c[k]?.ini<12*36e5&&R.some(r=>r.id===k)).sort((x,y)=>c[y].ini-c[x].ini)[0],r=R.find(x=>x.id===id);
   let e=$('cocinasig');if(!r||$('q').value.trim()){if(e)e.hidden=true;return}
   if(!e){e=document.createElement('div');e.id='cocinasig';$('avs').before(e)}
-  const t=renglones(r.pasos).length;if(a[id]>=t){e.hidden=true;return}
+  const t=pasosN(r).length;if(a[id]>=t){e.hidden=true;return}
   e.hidden=false;e.innerHTML=`<button class="resp ojo" data-cocsig="${esc(id)}"><b>Siga cocinando</b>${esc(r.nombre)}, paso ${a[id]+1} de ${t}</button><button class="btn" data-cocno="${esc(id)}" aria-label="Quitar este aviso: ya no estoy cocinando ${esc(r.nombre)}">Ya no</button>`;
 }
 document.addEventListener('click',ev=>{
@@ -9011,7 +9167,7 @@ function cptPrevio(t){
   if(!l.some(x=>CPTB.test(x)||LRP.test(x.trim())&&!/^c[oó]mo\s/i.test(x.trim()))){const i=l.findIndex((x,i)=>/^\W*c[oó]mo\s+(?:hacer|preparar)\s+(?!(?:el|l[ao]s?)\s)[^.,:;?!]{3,60}$/i.test(x)&&l.slice(0,i).filter(y=>CPQN.test(y)).length>1);if(i>0)l[i]='Preparación:'}
   return l.join('\n');
 }
-function cptLee(tx){const r=cptLee0(tx);if(r&&r.pasos)r.pasos=cptTroza(r.pasos,tx,r.nombre);if(r&&r.pasos)r.pasos=lrLargo(r.pasos);return r}
+function cptLee(tx){const r=cptLee0(enlPaso(tx));if(r&&r.pasos)r.pasos=cptTroza(r.pasos,tx,r.nombre);if(r&&r.pasos)r.pasos=lrLargo(r.pasos);return r}
 function cptTroza(t,tx,nom){
   const S=/[.,;:!?](?:\s|$)/,z=S.test(String(tx||'').trim())||renglones(tx).length>3;if(z&&!String(t||'').split('\n').some(p=>p.length>129&&!S.test(p)))return t;
   return String(t||'').split('\n').flatMap(p=>{if(p.length<(z?130:90)||z&&S.test(p))return[p];
@@ -9044,6 +9200,342 @@ function cptFuera(tx,o){
     if(w.length&&(w.filter(x=>!H.has(x)).length>w.length*.5||w.length>1&&t.length<60&&!/,/.test(t)&&LRQ.test(t)&&!LS.some(y=>w.every(x=>y.includes(x))||y.every(x=>w.includes(x)))))l.push(t)}
   return[...new Set(l)].slice(0,60);
 }
+const SEPREL='abuelit[ao]|abuel[ao]|bisabuel[ao]|mam[aá]|mami|pap[aá]|t[ií][ao]|prim[ao]|herman[ao]|suegr[ao]|comadre|compadre|madrina|padrino|nuera|yerno|cu[ñn]ad[ao]|vecin[ao]|amig[ao]|espos[ao]|hij[ao]|nan[ao]|jef[ae]|patrona',SEPTIT='do[ñn]a|don|chef|sra?\\.?|se[ñn]ora?|maestr[ao]|sor|padre|madre';
+const SEPNOM=new Set('ana maria jose juan luis carlos carmen rosa guadalupe lupe lupita teresa tere martha marta mary mari silvia laura patricia paty leticia lety veronica vero alejandra ale claudia gabriela gaby monica adriana sandra elena irma norma alicia gloria yolanda blanca margarita josefina pepa francisca paquita juana isabel chabela rocio beatriz bety lucia sofia fernanda daniela andrea karla karina diana jessica jennifer brenda cecilia ceci elizabeth ely esther ester socorro coco concepcion concha conchita consuelo chelo dolores lola esperanza graciela chela hilda ines jacinta julia julieta lourdes lulu luz magdalena malena mercedes meche miriam natalia olga pilar raquel rebeca refugio cuca rosario chayo ruth sara susana susy victoria virginia vicky ximena antonio tono manuel miguel pedro francisco paco jorge roberto ricardo fernando alberto alejandro arturo daniel eduardo enrique ernesto felipe gerardo guillermo memo gustavo hector hugo ignacio nacho ivan jaime javier jesus chucho joaquin julio leonardo marco marcos mario martin oscar pablo rafael ramon raul rodolfo rogelio ruben salvador chava samuel santiago sergio tomas victor vicente xavier'.split(' '));
+const sepMayus=s=>s.toLowerCase().replace(/(^|\s)(\p{L})/gu,(m,a,b)=>a+b.toUpperCase()),sepL='(?!(?:lleva[ns]?|con|para|se|que|y|e|en|hace[ns]?|es|son|necesit|ocup|a|al|del?|lo|la|muy)(?!\\p{L}))\\p{L}[\\p{L}.]*';
+const SEPSIT=/^(?:an[oó]nim[oa]|desconocid[oa]|varios|(?:la\s+|el\s+)?(?:internet|web|red(?:es)?|google|face(?:book)?|instagram|insta|tik\s?tok|you\s?tube|pinterest|whats\s?app|twitter|telegram|threads|wikipedia|kiwi\s?lim[oó]n|cookpad|allrecipes|directo al paladar|cocina f[aá]cil|cocina delirante|recetas?\s.*|cocina\s.*|blog.*|p[aá]gina.*|sitio.*|canal.*|revista.*|libro.*|peri[oó]dico.*|televisi[oó]n|tele|nestl[eé]|chat\s?gpt|elaboraci[oó]n propia|propia|m[ií]a))$/iu,
+sepPropio=x=>{const m=/^(?:padre|madre|sor|herman[ao])\s+(\p{L}+)/iu.exec(x);return!m||SEPNOM.has(norm(m[1]))||/^herman|^sor/i.test(x)};
+function sepGente(x,firme){
+  x=String(x||'').trim().replace(/^(?:mi|la|el|su|nuestra?|tu)\s+/iu,'').replace(/[\s.,;:)]+$/,'');if(!x||x.length>45||/\d|https?:|www\.|@|\.com/i.test(x)||SEPSIT.test(x)||!sepPropio(x))return'';
+  if(new RegExp(`^(?:${SEPREL}|${SEPTIT})(?:\\s+${sepL}){0,3}$`,'iu').test(x))return new RegExp(`^(?:${SEPTIT})$`,'iu').test(x)?'':/\p{Lu}.*\p{Ll}/u.test(x)&&!/^\p{Ll}/u.test(x)?x:sepMayus(x);
+  if(!/^\p{Lu}\p{L}*\.?(?:\s+(?:de|del|la|las|los|y|\p{Lu}[\p{L}.]*)){0,4}$/u.test(x)||LRD.test(x)||lrComida(x))return'';
+  return firme||SEPNOM.has(norm(x).split(' ')[0])?x:'';
+}
+const SEPFIR=/^[^\p{L}\d]*(?:(?:la\s+|una\s+)?(receta)\s+(?:original\s+)?(?:es\s+)?(?:del?|por)|(por|autora?|cortes[ií]a\s+del?|fuente|escrita\s+por|(?:recipe\s+)?by|cr[eé]ditos?(?:\s+a)?)(?=\s*:|\s)|(de)\s*:?)\s*:?\s+(.{2,50}?)[^\p{L}).]*$/iu;
+const SEPTELN='\\+?(?:52[\\s.-]*)?(?:1[\\s.-]+)?\\(?\\d{2,3}\\)?[\\s.-]?\\d{3,4}[\\s.-]?\\d{4}',SEPTEL=new RegExp(`(^|[^\\d\\/=._\\p{L}-])((?:[\\s,;:(–-]*(?:(?:informes|pedidos|llam[ae]\\p{L}*|marque|mensajes?)\\s*(?:al?)?\\s*:?\\s*)?(?:(?:al?\\s+)?(?:mi\\s+)?(?:tel(?:[eé]fono)?|cel(?:ular)?|whats\\s?app|whats|wasap|m[oó]vil)\\b\\.?\\s*(?:al?|es)?\\s*:?\\s*)?)${SEPTELN})(?![\\d\\/])\\)?`,'giu');
+const sepTel=x=>{if(!/\d{4}/.test(x))return x;const h=CAPCHAT.exec(x)?.[0]||'',r=x.slice(h.length),y=r.replace(SEPTEL,(m,a,b)=>/\d{10}/.test(m.replace(/[^\d]/g,''))&&(/\p{L}/u.test(m)||!/^\d+\s\d+\s\d+$/.test(b.trim())||/\d{4}$/.test(b))?(/[\s(]/.test(a)?'':a):m);return y===r?x:/\p{L}{2}/u.test(y)&&!/^\W*(?:informes|pedidos|llam\p{L}+|al?)\W*$/iu.test(y)?h+y.replace(/[\s,;(–-]+$/,''):h};
+const sepNoCan=x=>{const y=x.replace(/^[^\p{L}\d]+/u,'').replace(/^(?:canci[oó]n|song|track|soundtrack)\s*[:–-]\s*/iu,'');return lrCant(y)||/^(?:consejos?|tips?|notas?|ojo|importante|recuerd\p{L}*|trucos?)(?!\p{L})/iu.test(y)||(lrVerbo(y)||LRV.test(y))&&!(/\s[-–·|]\s*\p{L}/u.test(y)&&!lrComida(y)&&!LRTT.test(y)&&!LRUT.test(y))};
+function sepCancion(l){
+  const art=l.map(x=>/^[^\p{L}\d]*(?:artistas?|artist|cantante|int[eé]rprete)\s*[:–-]\s*\S/iu.test(x)),hay=i=>[i-2,i-1,i+1,i+2].some(j=>art[j]);
+  return l.filter((x,i)=>!(art[i]||/^[^\p{L}\d]*(?:canci[oó]n|song|track|soundtrack)\s*[:–-]\s*\S|^\W*(?:sonido|audio)\s+original(?!\p{L})|^\W*original\s+(?:sound|audio)\b|^\s*[🎵🎶♪♫]/iu.test(x)&&!sepNoCan(x)||/^\W*(?:title|t[ií]tulo|[aá]lbum|music|m[uú]sica)\s*[:–-]\s*\S/iu.test(x)&&hay(i)));
+}
+const SEPES=[/^[^\p{L}\d]*ingredientes?(?!\p{L}).{0,40}$/iu,/^[^\p{L}\d]*(?:modo de )?(?:preparaci[oó]n|procedimiento|elaboraci[oó]n|instrucciones|pasos)(?!\p{L}).{0,30}$/iu],SEPEN=[/^[^\p{L}\d]*ingredients(?!\p{L}).{0,30}$/iu,/^[^\p{L}\d]*(?:instructions?|directions?|method|preparation|steps|how to make(?: it)?)(?!\p{L}).{0,30}$/iu];
+function sepIdiomas(l){
+  if(l.some(x=>/^\W*ingredientes\s*[\/|]\s*ingredients\W*$/i.test(x)))l=l.map(x=>{const p=x.split(/\s+[\/|]\s+/);return p.length===2&&p.every(y=>/\p{L}{3}/u.test(y))?p[0]:x});
+  const q=x=>{for(const k of[0,1]){if(SEPES[k].test(x))return'e'+k;if(SEPEN[k].test(x))return'i'+k}return''},m=l.map(q);if(!m.includes('i0')&&!m.includes('i1')||!m.includes('e0')&&!m.includes('e1'))return l;
+  const B=[];l.forEach((x,i)=>{if(m[i]||!B.length)B.push({k:m[i],l:[]});B.at(-1).l.push(x)});const hay=x=>/\p{L}{2}/u.test(x),FIN=/^\s*[-–—_=*]{3,}\s*$|^\W*(?:rinde|tiempo|porciones|nota|tip|consejo)(?!\p{L})|#\p{L}/iu;
+  B.forEach((b,i)=>{const k=b.k[1],es=B.find(z=>z.k==='e'+k);if(b.k[0]!=='i'||!es||/\sfor\s+(?!\d)/i.test(b.l[0]))return;const fin=q=>q.l.findIndex((x,g)=>g>1&&FIN.test(x)),u=fin(b),ue=fin(es),cu=u>0?b.l.slice(1,u):b.l.slice(1),R=cu.filter(hay),E=(ue>0?es.l.slice(1,ue):es.l.slice(1)).filter(hay);if(!R.length||!E.length||R.some(x=>/:\s*$/.test(x)&&!E.some(y=>/:\s*$/.test(y))))return;
+    const so=k==='0'?sepIguales(R,E):R.filter(x=>!sepPasoYa(x,E,B)&&!/^\W*(?:enjoy|bon app)/i.test(x));if(so.length===R.length)return;
+    b.no=1;b.queda=u>0?b.l.slice(u):[];const p=B[i-1];if(p&&p.k[0]==='e'){let j=p.l.length-1;while(j>0&&!p.l[j].trim())j--;const y=p.l[j].trim();if(j>1&&y.length<50&&!/[.!;]$/.test(y)&&!lrVerbo(y)&&!lrCant(y)&&(/[🇺🇸🇬🇧]|\b(?:english|with|and|the|recipe|water|soup|cake|bread|sauce|mexican|style)\b/iu.test(y)))p.l.splice(j)}
+    if(so.length){let j=fin(es);if(j<0)j=es.l.length;while(j>1&&!es.l[j-1].trim())j--;es.l.splice(j,0,...so)}});
+  return B.flatMap(b=>b.no?b.queda:b.l);
+}
+const sepRaiz=w=>norm(w).replace(/s$/,'').replace(/[aeo]$/,'').replace(/z$/,'c'),SEPSIN={tomat:'jitomat',calabac:'calabacit',frijol:'frijol',crem:'crem'},sepPal=x=>norm(x).split(/[^a-z0-9ñ]+/).filter(w=>w.length>2&&!/^(?:del?|para|con|los|las|una?|batir|gusto)$/.test(w)).map(sepRaiz).map(w=>SEPSIN[w]||w);
+function sepDato(x){
+  x=String(x).replace(/^[^\p{L}\d½¼¾⅓⅔]+/u,'').trim();const m=/^((?:\d+\s+)?\d+\s*\/\s*\d+|\d+\s*[½¼¾⅓⅔]|\d+(?:[.,]\d+)?|[½¼¾⅓⅔]|(?:an?|one|half|un[ao]?|medi[ao])(?=\s))\s*(?:(\p{L}+)\.?(?=\s|$))?/iu.exec(x);if(!m)return{n:0,u:'',f:x};
+  const q=norm(m[1]),n=/^(?:an?|one|una?|uno)$/.test(q)?1:/^(?:half|medi[ao])$/.test(q)?.5:aNum(m[1]),w=norm(m[2]||''),c=[SEPIU[w]].flat()[0]||(new RegExp(`^(?:${CUNI})$`,'i').test(w)?w:''),u=sepRaiz(c).replace(/^(?:gram|gr)$/,'g').replace(/^kil$/,'kg').replace(/^(?:cda)$/,'cucharad').replace(/^cdit$/,'cucharadit').replace(/^(?:lb)$/,'libr');
+  return{n:+(+n).toFixed(2),u,f:x.slice((c?m[0]:m[1]).length).trim().replace(/^(?:of|de)\s+/i,'')};
+}
+const sepSinPo=(f,x)=>f&&!/chicken/i.test(x)?f.replace(/^caldo de pollo$/,'caldo'):f;
+function sepIguales(R,E){
+  const e=E.map(sepDato),r=R.map(sepDato),nu=(a,b)=>a.n===b.n&&a.u===b.u,us=new Set();
+  const al=(a,b)=>{const f=a.f.split(/\s+and\s+/i).map(z=>sepSinPo(sepComidaIn(z)?.[0],z));if(f.some(z=>!z))return sepPal(a.f).join()===sepPal(b.f).join()&&!!a.f?1:0;const p=sepPal(b.f);return f.every(z=>sepPal(z).every(w=>p.includes(w)))?1:-1};
+  const M=r.map(a=>{const j=e.findIndex((b,j)=>!us.has(j)&&nu(a,b)&&al(a,b)===1);if(j>=0)us.add(j);return j});
+  if(r.length===e.length&&r.every((a,i)=>nu(a,e[i])&&al(a,e[i])>=0)&&M.filter(j=>j>=0).length>=r.length*.6)return[];
+  return R.filter((x,i)=>M[i]<0);
+}
+const SEPVB=[['chop|dice|cut|slice|mince','pi[cqk]|cort|reban|troce'],['cook|boil|simmer','coc|cue[czs]|herv|hier|guis|sofr'],['mix|combine|stir|whisk|blend|beat|fold|toss','mezcl|revolv|revuel|integr|incorpor|bat|lic[uú]|muel|mol|junt'],['bake|roast','horn|as[ae]'],['fry|saute|brown|sear','fr[ei]|dor|sofr'],['add|pour|place|put|top|sprinkle|season','agreg|a[ñn]ad|ech|pon|viert|vaci|col[oó]|incorpor|espolv|sazon|cubr'],['serve|garnish','s[ei]rv|adorn|acompa'],['heat|preheat|melt|warm','cal[ei]|derr|prec|entib'],['peel','pel'],['wash|rinse|clean|drain|soak','lav|enjuag|limpi|escurr|remoj'],['mash|crush|grind','machac|aplast|muel|mol|tritur'],['cool|chill|rest|refrigerate|freeze|let|leave','enfr|repos|refri|congel|dej'],['cover','tap|cubr'],['remove|discard','retir|quit|sa[cq]|desech'],['knead|roll|shape','amas|extiend|form|enroll'],['grate|shred','rall|deshebr|desmenu'],['strain','col|cuel'],['flip|turn','volt'],['fill|stuff','rellen']].map(([a,b])=>[new RegExp(`(?:^|[^a-z])(?:${a})(?![a-z])`),new RegExp(`(?:^|[^a-zñ])(?:${b})`)]);
+function sepPasoYa(x,E){
+  const y=norm(x),V=SEPVB.filter(v=>v[0].test(y));if(!V.length)return false;const nu=z=>(z.match(/\d+/g)||[]),w=y.replace(/[^a-z\s-]/g,' ').split(/\s+/).filter(Boolean),F=[];for(let i=0;i<w.length;i++)for(const n of[2,1]){const f=SEPIA.get(w.slice(i,i+n).join(' '));if(f&&i+n<=w.length){F.push(sepPal(sepSinPo(f,y)));i+=n-1;break}}
+  const G=[...E,E.length>1?E.join(' '):''];return G.some((z,i)=>{const q=norm(z),p=sepPal(z),N=nu(q);return z&&V.every(v=>v[1].test(q))&&F.every(f=>f.every(a=>p.includes(a)))&&nu(y).every(a=>N.includes(a))&&(i<E.length||V.length>1||!!F.length||!!nu(y).length)});
+}
+const SEPDU='\\d+(?:\\s*(?:-|–|to|a)\\s*\\d+)?\\s*(?:hours?|horas?|hrs?|h|minutes?|minutos?|mins?|m)(?!\\p{L})\\.?(?:\\s*(?:and\\s+|y\\s+)?\\d+\\s*(?:minutes?|minutos?|mins?|m)(?!\\p{L})\\.?)?',SEPTI=new RegExp(`^(prep(?:aration)?|cook(?:ing)?|bak(?:e|ing)|chill(?:ing)?|rest(?:ing)?|marinat(?:e|ing)|freez(?:e|ing)|active|total|ready in)((?:\\s+time)?)\\s*(:?)\\s*(${SEPDU})`,'iu'),SEPSI=/^(serves|servings?|yields?|makes|feeds|serving size)\s*:?\s*(?:about\s+|approx\.?\s+|up to\s+)?(\d+(?:\s*(?:-|–|to)\s*\d+)?)(?:\s+(?!(?:prep|cook|bake|total|chill|rest)(?:ing|\s|:))((?:\p{L}+\s+)?\p{L}+))?(?=$|[\s,;|·•.(])/iu;
+const SEPUD={servings:'porciones',serving:'porciones',portions:'porciones',people:'personas',persons:'personas',cookies:'galletas',pieces:'piezas',slices:'rebanadas',muffins:'panquecitos',cupcakes:'cupcakes',tacos:'tacos',pancakes:'hot cakes',loaf:'pan',loaves:'panes',cups:'tazas',cup:'taza',rolls:'rollos',brownies:'brownies',tortillas:'tortillas',tamales:'tamales',dozen:'docenas',enchiladas:'enchiladas'};
+const sepMin=s=>{const m=/(\d+)(?:\s*(?:-|–|to|a)\s*\d+)?\s*(h)?/i.exec(s),b=/^\D*\d+(?:\D+?\d+)??\s*h\p{L}*\.?\s*(?:and\s+|y\s+)?(\d+)\s*m/iu.exec(s);return m?m[2]?+m[1]*60+(b?+b[1]:0):+m[1]:0};
+const sepRelo=x=>{const y=String(x||'').replace(/^[^\p{L}\d]+/u,'').trim();return!!y&&(SEPTI.test(y)||SEPSI.test(y))&&y.length<60};
+function sepReloj(l,o){
+  const ih=l.findIndex(x=>SEPES[0].test(x)||SEPEN[0].test(x)),i1=l.findIndex(x=>lrCant(x.trim())&&!sepRelo(x)),T=[],T2=[];let tot=0;
+  const r=l.filter((x,i)=>{
+    let y=x.replace(/^[^\p{L}\d]+/u,'').trim();if(!y||y.length>140||!/\b(?:prep|cook|bak|total|chill|rest|marinat|freez|active|ready|serv|yield|makes|feeds)/i.test(y))return true;
+    const t=[];let s='',m,fir=false;while(y){if(m=SEPTI.exec(y)){t.push([m[1].toLowerCase(),sepMin(m[4])]);fir||=!!(m[2]||m[3])}else if(m=SEPSI.exec(y)){s=m[2].replace(/\s*(?:-|–|to)\s*/i,' a ')+' '+(m[3]?SEPUD[norm(m[3]).split(' ').at(-1)]||(/^serv/i.test(m[1])?'porciones':'piezas'):/^makes/i.test(m[1])?'piezas':'porciones');fir=true}else if(!(m=/^(?:easy|medium|hard|difficulty\s*:?\s*\p{L}+|level\s*:?\s*\p{L}+)/iu.exec(y)))return true;y=y.slice(m[0].length).replace(/^[\s,;|·•\/.)(–-]+/,'')}
+    if(!t.length&&!s||ih>=0&&i>ih&&!fir)return true;
+    const arriba=ih>=0?i<ih:i<i1,junto=arriba&&(t.length+(s?1:0)>1||sepRelo(l[i-1])||sepRelo(l[i+1])||i>0&&!l.slice(0,i).some(z=>SEPES[1].test(z)||SEPEN[1].test(z)||lrVerbo(z.trim())));if(t.length&&!fir&&!junto||t.length&&s&&!arriba&&!/time|:/i.test(x)){if(s)o.rinde||=s;for(const[k,n]of t)if(k!=='active')T2.push(n);return true}
+    for(const[k,n]of t)if(/^(?:total|ready)/.test(k))tot=n;else if(k!=='active')T.push(n);if(s)o.rinde||=s;return false});
+  const ip=l.findIndex(x=>SEPEN[1].test(x));if(ip>=0)o.por||=l.slice(ip+1).filter(x=>/^\W*(?:\d+\W+)?(?:add|bake|beat|blend|boil|broil|chill|chop|combine|cook|cool|cover|drain|flip|fold|fry|garnish|grill|heat|knead|let|mash|melt|mix|place|pour|preheat|refrigerate|remove|rest|roast|roll|season|serve|simmer|slice|sprinkle|steam|stir|strain|toast|top|toss|whisk)\s/i.test(x));
+  const n=tot||(T.length?T:T2).reduce((a,b)=>a+b,0);if(n)o.tiempo||=dura(n*60);return r;
+}
+function sepPortu(l,o){
+  return l.map((x,i)=>{let m;
+    if(m=/^([^\p{L}\d]*)(?:(?:modo|forma|maneira|jeito)\s+de\s+(?:preparo|fazer|prepara[cç][aã]o)|como\s+fazer|preparo)\s*(?::\s*(.*)|[^\p{L}\d]*)$/iu.exec(x)){o.por=l.slice(i+1);return/prepara[cç]i/i.test(x)?x:m[1]+'Preparación:'+(m[2]?' '+m[2]:'')}
+    if(m=/^\W*(?:rendimento|rende|por[cç][oõ]es)\s*:?\s*(\d+(?:\s*(?:a|-)\s*\d+)?)\s*(\p{L}+)?\W*$/iu.exec(x)){o.rinde||=m[1]+' '+(/^pess/i.test(m[2]||'')?'personas':/^unid/i.test(m[2]||'')?'piezas':/^fati/i.test(m[2]||'')?'rebanadas':'porciones');return null}
+    if(m=new RegExp(`^\\W*tempo(?:\\s+(?:de\\s+\\p{L}+|total))?\\s*:?\\s*(${SEPDU})\\W*$`,'iu').exec(x)){o.tiempo||=dura(sepMin(m[1])*60);return null}
+    return x}).filter(x=>x!==null);
+}
+const SEPCO=new RegExp(`[\\s,.;…]+(?:(?:ay|ah|uy|no)[\\s,]+)*(?:perd[oó]n(?:e|en|a|ame)?|digo|mejor\\s+dicho|me\\s+equivoqu[eé]|corrijo|no[\\s,]+esp[eé]r[ea]n?(?:me)?|no\\s*,\\s*(?:son|eran?|es))(?:[\\s,:;.]+(?:son|es|eran?|ser[ií]an?|no|que))*[\\s,:;.]+(?=\\S)`,'giu'),SEPUM=`(?:${LRCU}|minutos?|min|horas?|hrs?|grados|veces|d[ií]as)`,SEPQU=new RegExp(`(^|\\s)(${LRCN})(?!\\p{L})(?:\\s*(${CUNI}|minutos?|min|horas?|hrs?|grados|d[ií]as)(?!\\p{L}))?`,'giu');
+function sepCorrige(t){
+  SEPCO.lastIndex=SEPQU.lastIndex=0;for(let v=0,m;v<20&&(m=SEPCO.exec(t));v++){
+    const an=t.slice(0,m.index),de=t.slice(m.index+m[0].length),k=Math.max(...[...an.matchAll(/[,.;:\n](?!\d)|\s+y(?=\s)|(?:^|\s)(?:lleva[ns]?|necesit\p{L}+|ocupa[ns]?)(?=\s)/giu)].map(z=>z.index+z[0].length),0),A=an.slice(k),B=(/^(?:[^,.;\n]|[.,](?=\d))*?(?=\s+y\s|[,.;\n]|$)/iu.exec(de)||[''])[0],Q=(SEPQU.lastIndex=0,[...A.matchAll(SEPQU)]),b=(SEPQU.lastIndex=0,[...B.matchAll(SEPQU)].find(z=>!z.index&&!z[1]));let r=null;
+    if(b&&Q.length){const u=z=>norm(z||'').replace(/s$/,''),q=Q.find(z=>b[3]&&u(z[3])===u(b[3]))||Q[0],i=q.index+q[1].length,fin=q.index+q[0].length,cola=B.slice(b[0].length).trim();r=A.slice(0,i)+B+(cola?'':b[3]&&q[3]||!q[3]?A.slice(fin):A.slice(i+q[2].length))}
+    else if(Q.length&&/^de\s/i.test(B)&&(SEPQU.lastIndex=0,B.slice(2).search(SEPQU)===0)){const q=Q.at(-1);if(!/\sde$/i.test(A.slice(0,q.index)))continue;r=A.slice(0,q.index).replace(/\sde$/i,'')+' '+B}
+    else if(Q.length&&/^de\s/i.test(B))r=A.slice(0,Q[0].index+Q[0][0].length)+' '+B;
+    else if(!b&&B&&B.length<30&&!lrVerbo(B)&&lrComida(B)&&A.trim().length<50&&(Q.length||lrComida(A))&&!lrVerbo(A.trim()))r=Q.length?A.slice(0,Q[0].index+Q[0][0].length)+(Q[0][3]?' de ':' ')+B:/^\s*/.exec(A)[0]+B;
+    if(r===null||lrComida(A)&&!lrComida(r)&&!lrVerbo(A.trim()))continue;if(!A.slice(0,1).trim()&&k&&!/^\s/.test(r))r=' '+r;t=an.slice(0,k)+r+de.slice(B.length);SEPCO.lastIndex=0}
+  return t;
+}
+const SEPOLV=/^\W*(?:(?:ah|ay|uy|oye|oiga|y|perd[oó]n|bueno|mija?|hij[ao])[\s,!.]+)*(?:se\s+me\s+(?:estaba\s+)?olvid(?:[oó]|aron|aba[n]?|ando)(?!\p{L})|me\s+falt(?:[oó]|aron|aba[n]?)(?!\p{L})|falt[oó](?!\p{L})|olvid[eé](?!\p{L})|(?=(?:tambi[eé]n|adem[aá]s)\s+lleva[ns]?\s))((?:\s*(?:decir|poner|anotar|escribir|mencionar|agregar|apuntar)(?:le|te|les|lo|la)?)?(?:[\s,]*(?:que|tambi[eé]n|adem[aá]s|lleva[ns]?|le\s+pon(?:e|en|es|go)|ponle|va[n]?))*)[\s,:;.…-]+(?:(?:el|la|los|las)\s+)?(\S.*)$/iu;
+const SEPNEC=new RegExp(`^\\W*(?:para\\s+(?:el|la|l[oa]s)\\s+\\p{L}+,?\\s+)?(?:(?:tambi[eé]n|adem[aá]s|aqu[ií]|solo|y)\\s+)*(?:n[ei][csz][ei][csz]it\\p{L}*|ocup(?:o|a[ns]?|amos|aremos|ar[aá][ns]?)|us(?:amos|aremos|ar[aá][ns]?)|(?:vamos|vas|van|va)\\s+a\\s+(?:n[ei][csz][ei][csz]itar|ocupar|usar)|se\\s+(?:n[ei][csz][ei][csz]itan?|ocupan?|usan?))\\s+(?:(?:un[oa]s|como|aproximadamente|de)\\s+)*((?:${LRCN})\\s*\\p{L}[^,.;:\\n]{2,50}?)[.!\\s]*$`,'iu');
+const sepCosa=x=>x.length<50&&!lrVerbo(x)&&!LRV.test(x)&&!LRTT.test(x)&&!/\s(?:que|cuando|hasta|mientras)\s/i.test(x)&&lrComida(x);
+const sepSolo=x=>sinBola(String(x)).trim().replace(new RegExp(`^(?:${LRCN})(?!\\p{L})\\s*(?:(?:${CUNI})(?!\\p{L})\\.?\\s*)?(?:del?\\s+(?:l[ao]s?\\s+)?)?`,'iu'),'').split(/,|\(|\s(?:para|y|al|en|picad|primero)(?!\p{L})/iu)[0],sepYa=(y,L)=>{const a=sepPal(sepSolo(y));return!!a.length&&L.some(z=>{const b=sepPal(sepSolo(z));return!!b.length&&!/:$/.test(z)&&(a[0]===b[0]||a.every(w=>b.includes(w)))})};
+const sepNec=x=>{const m=SEPNEC.exec(x);if(!m||/\s(?:y|para)\s+\p{L}+(?:amos|emos|imos|ar|er|ir|alo|ala|e|a)(?!\p{L})/iu.test(m[1])&&!sepCosa(m[1]))return'';return sepCosa(m[1])?lrPri(m[1].trim()):''};
+function sepOlvido(x){
+  const m=SEPOLV.exec(x);if(!m||/\s(?:a veces|siempre|la mano)(?!\p{L})/iu.test(x))return null;const c=new RegExp(`^(\\p{L}[^,.]{2,30}),\\s*((?:${LRCN})\\s+(?:${LRCU}))$`,'iu').exec(m[2].replace(/[\s.!…]+$/,''));if(c&&lrComida(c[1]))return[lrPri(c[2]+' de '+c[1])];const l=capturaParte(m[2].replace(/[\s.!…]+$/,'')).map(y=>y.replace(/^(?:el|la|los|las)\s+/i,'').trim()).filter(Boolean);
+  return l.length&&l.every(sepCosa)?l.map(lrPri):null;
+}
+const SEPDE=new RegExp(`^(.{3,60}?)[\\s,(–-]+(?:(?:una\\s+)?receta\\s+)?(?:de|por|que\\s+(?:hace|hac[ií]a|prepara|preparaba))\\s+(?:(?:(mi|nuestra?|tu|su)|(la|el))\\s+)?((?:${SEPREL}|${SEPTIT})(?!\\p{L})\\.?(?:\\s+${sepL}){0,2})\\)?$`,'iu');
+function sepDe(x){const m=SEPDE.exec(x);if(!m)return null;const tit=new RegExp(`^(?:${SEPTIT})(?!\\p{L})`,'iu').test(m[4]),con=/\s/.test(m[4].trim());if(tit?!con:!m[2]&&!con)return null;if(!sepPropio(m[4].trim()))return null;if(!/\p{L}{3}/u.test(m[1])||lrVerbo(m[1]))return null;return[m[1].replace(/[\s,]+$/,''),sepMayus(m[4].trim())]}
+const sepEsPla=n=>{const w=String(n).trim().replace(/^(?:el|la|l[oa]s|un[ao]?s?|mis?|tus?|sus?|ric[oa]s?|delicios[oa]s?)\s+/iu,'').split(/\s+/);return!/\s(?:que|porque|como)\s/i.test(n)&&(LRD.test(w.slice(0,2).join(' '))||lrComida(w[0]||'')||w.length<5&&LRD.test(w.join(' '))&&!/^(?:sabor|v[ií]deo|secreto|toque|truco|abrazo|beso)/iu.test(w[0]))};
+const sepNomLim=n=>{const x=n.replace(/^(?:un[ao]s?\s+)?(?:(?:muy\s+)?(?:ric|delicios|exquisit|riqu[ií]sim)[oa]s?\s+)+(?=\p{L}{3})|^un[ao]s?\s+(?=\p{L}{3})/iu,'').replace(/[\s,–-]*\(?\s*paso\s+a\s+paso\s*\)?/giu,' ').replace(/\s+/g,' ').replace(/[\s!¡.,;:]+$/,'').trim();return cptNom(x)||cptMay(x)};
+function sepDicho(t,o,enl){
+  const k=/\S/.exec(t);if(!k)return t;const i0=k.index,h=CAPCHAT.exec(t.slice(i0))?.[0]||'',i=i0+h.length,r=t.slice(i),f=(/^[^.:;\n]{4,110}?(?=[.:;\n]|,?\s+(?:lleva[ns]?|necesitan?|ocupan?)\s|$)/iu.exec(r)||[''])[0];if(!f||lrCant(f.trim()))return t;
+  const m=/^(\W*(?:(?:hola|buenas|mij[oa]s?|hij[oa]s?|bueno|pues|mir[ae]|oig?[ae]|buen[oa]s\s+\p{L}+)[\s,]+)*)(?:(?:[eé]st[aeo]s?\s+)?(?:es|son)\s+(?:(?:la|una)\s+receta\s+(?:del?|para)\s+)?(?:(?:el|la|l[oa]s|un[ao]?s?)\s+)|se\s+llaman?\s+(?:(?:el|la|l[oa]s)\s+)?|(?:aqu[ií]\s+)?(?:te|les?)\s+(?:van?|paso|mando|dejo|comparto|cuento|voy\s+a\s+(?:contar|compartir|dar|pasar|decir))\s+(?:(?:la|una|mi)\s+receta\s+(?:del?|para)\s+)?(?:(?:el|la|l[oa]s)\s+)?)(\p{L}.{2,80})$/iu.exec(f);let n=m?m[2]:f;
+  if(m&&(/^(?:receta|primera|[uú]ltima|que|mejor|favorit)/i.test(n)||lrVerbo(n)))return t;const d=enl?null:sepDe(n.trim());if(!d&&!m)return t;
+  if(!sepEsPla(d?d[0]:n))return t;{const s=(/^[\s.:;!¡,]*([^\n.:;,!]{4,60})/u.exec(r.slice(f.length))||['',''])[1].trim(),y=s.replace(CAPCHAT,'');if(m&&!d&&y&&LRD.test(y.split(/\s+/).slice(0,2).join(' '))&&!lrCant(y)&&!lrVerbo(y)&&!/^(?:lleva|necesit|ocup|ingred|se\s|para\s)/i.test(y)&&!CPTA.test(y)&&!CPTB.test(y))return t}
+  if(d){n=d[0];o.persona||=d[1]}
+  if(n.split(/\s+/).length>8)return d?t.slice(0,i)+n+r.slice(f.length):t;o.dicho=sepNomLim(n.trim());return t.slice(0,i)+o.dicho+r.slice(f.length);
+}
+function sepLleva(t){
+  if(renglones(t).length>3||/ingredientes?\s*:/i.test(t))return t;const m=/^([^]*?(?:^|[.:;,]\s+|\n\s*|\s))(?:(?:y\s+)?(?:lleva[ns]?|se\s+(?:necesita|ocupa)n?|necesita[ns]?|ocupa[ns]?)|los\s+ingredientes\s+son)\s*:?\s+([^.;\n]{8,600})(?:[.;]\s+|\n|\.?\s*$)([^]*)$/iu.exec(t);if(!m||!m[1].trim()||m[1].trim().length>140||lrVerbo(m[1].trim()))return t;
+  const l=capturaParte(m[2]).map(x=>x.trim());if(l.length<2||l.some(x=>x.length>60||lrVerbo(x)||ACVR.test(x)||/\sse\s/i.test(x))||l.filter(x=>LRQ.test(x)).length<l.length*.5||!l.every(x=>LRQ.test(x)||lrComida(x)))return t;
+  const c=m[1].trim(),z=/^((?:[^.:;!\n]|[.:](?=\d))+)[.:;!\n]+\s*([^]*)$/u.exec(c),nom=(z?z[1]:c).trim().replace(/^(?:[eé]st[aeo]s?\s+)?(?:es|son)\s+(?=\p{L}{3})/iu,''),an=(z?z[2]:'').trim().replace(/[,:;]+$/,''),cm=/^([^,]{3,60}),\s+(.+)$/su.exec(nom);if(!sepEsPla(nom)||!an&&cm&&lrVerbo(cm[2]))return t;
+  const pa=[an&&!/[.!?]$/.test(an)?an+'.':an,m[3].trim()].filter(Boolean).join('\n');
+  return nom.replace(/[.,:;]+$/,'')+'\nIngredientes:\n'+l.map(lrPri).join('\n')+(pa?'\nPreparación:\n'+pa.replace(/([.!?])\s+(?=[\p{Lu}¡¿])/gu,'$1\n'):'');
+}
+function sepAntes(tx,web,enl){
+  const o={mas:[],pri:[]};let t=String(tx??'').replace(/\r/g,'');if(!t.trim())return{t:String(tx??''),...o};
+  let l=t.split('\n').map(x=>x.length>4000?x:sepTel(x));l=sepCancion(l);l=sepIdiomas(l);l=sepPortu(l,o);l=sepReloj(l,o);
+  l=l.map(x=>x.replace(/^([^\p{L}\d]*)ingredientes?\s+(para\s+(?:el|la|l[ao]s)\s+\d+\s+\p{L}+)\s*:?\s*$/iu,(m,a,b)=>a+lrPri(b)+':'));
+  if(!web){
+    const vis=l.map((x,i)=>x.trim()?i:-1).filter(i=>i>=0),cerca=new Set([...vis.slice(0,5),...vis.slice(-3)]);
+    l=l.filter((x,i)=>{if(enl||o.persona||!cerca.has(i)||x.length>75)return true;const m=SEPFIR.exec(x);if(!m)return true;const p=sepGente(m[4],!!m[2]&&!/^(?:fuente|cr[eé]ditos?|cortes[ií]a)/iu.test(m[2]));if(!p||m[3]&&!/^\W*de\s*:/i.test(x)&&!new RegExp(`^(?:${SEPREL}|${SEPTIT})(?!\\p{L})`,'iu').test(p))return true;o.persona=p;if(m[1])o.firma=lrPri(x.trim());return false});
+    let iI=-1,iP=-1;l.forEach((x,i)=>{if(iI<0&&(SEPES[0].test(x)||CPTA.test(x.trim())))iI=i;if(iP<0&&i>iI&&(SEPES[1].test(x)||CPTB.test(x.trim())))iP=i});
+    const lis=l.filter((x,i)=>iI>=0?i>iI&&(iP<0||i<iP):lrCant(x.replace(CAPCHAT,'').trim())&&!lrVerbo(x.replace(CAPCHAT,'').trim())).map(x=>x.replace(CAPCHAT,''));
+    l=l.flatMap((x,i)=>{const h=CAPCHAT.exec(x)?.[0]||'',y=x.slice(h.length);if(y.length>400)return[x];
+      const s=y.split(/([.!;]\s+)/),u=s.at(-1),q=sepOlvido(u);if(q&&(i>0||s.length>1)&&!q.some(z=>sepYa(z,lis.filter(w=>w!==y)))){o.mas.push(...q);const z=s.slice(0,-1).join('').trim();return z?[h+z]:[]}
+      const n=sepNec(y);if(!n)return[x];if(iI>=0&&i>iI&&(iP<0||i<iP))return[h+n];if(sepYa(n,[...lis,...o.mas,...o.pri])){o.deja=[...o.deja||[],[y.trim(),(l[i-1]||'').replace(CAPCHAT,'').trim()]];return[x]}(iI>=0&&i<iI?o.pri:o.mas).push(n);return[]});
+  }
+  t=l.join('\n');if(!web){t=sepCorrige(t);t=sepDicho(t,o,enl);t=sepLleva(t)}return{t,...o};
+}
+const SEPSING=/^(\p{L}{3,})\((e?s)\)(?=\s|$)/u;
+function sepCant(x){
+  let y=x.replace(/(\d)\s+\/\s+(\d)/g,'$1/$2').replace(/^([\d½¼¾⅓⅔][\d\s\/.,½¼¾⅓⅔]*?)\s*(?:counts?|each|ea\.?)\s+(?:of\s+|de\s+)?(?=\p{L})/iu,'$1 ').replace(/^((?:\d+\s+)?\d+\/\d+|\d+(?:[.,]\d+)?|[½¼¾⅓⅔])\s*(?:unidad|unit|pieza|pza)\((?:es|s)\)\.?\s*(?:de\s+)?(?=\p{L})/iu,(m,a)=>(/^\d+\/\d+$/.test(a)?{'1/2':'½','1/4':'¼','3/4':'¾','1/3':'⅓','2/3':'⅔'}[a]||a:a)+(/pieza|pza/i.test(m)?+a.replace(',','.')>1?' piezas de ':' pieza de ':' '));
+  y=y.replace(/^((?:\d+\s+)?\d+\/\d+|\d+(?:[.,]\d+)?|[½¼¾⅓⅔])\s*(\p{L}{3,})\((e?s)\)(?=\s|$)/u,(m,a,b,c)=>{const n=aNum(a);return a+' '+(n>1?b+c:b)});
+  if(/^\d*[.,]\d+\s*(?!(?:kg|g|gr|grs|gramos?|ml|kilos?|kgs|mg|oz|cm|l|lts?|litros?|libras?|lbs?)(?!\p{L}))\p{L}/iu.test(y))y=y.replace(/^(\d*)[.,](\d+)\s*/,(m,a,b)=>{const f=+('0.'+b),k=[['½',.5],['¼',.25],['¾',.75],['⅓',1/3],['⅔',2/3]].find(z=>Math.abs(z[1]-f)<.012);return k?(+a?a+' ':'')+k[0]+' ':m});
+  y=y.replace(new RegExp(`^((?:\\d+\\s+)?\\d+\\/\\d+|\\d+(?:[.,]\\d+)?|[½¼¾⅓⅔])(?=(?:${CUNI}|tza?s?|cc)\\.?(?:\\s|$))`,'iu'),'$1 ').replace(/^([\d\s\/.,½¼¾⅓⅔]+)tz(s?)\.?(?=\s)/iu,(m,a)=>a+(aNum(a.trim())>1?'tazas':'taza'));
+  return y;
+}
+const SEPMASA=/^(?:caldo|aceite|agua|sal|leche|crema|queso|manteca|mantequilla|az[uú]car|harina|arroz|vinagre|consom[eé]|salsa|mayonesa|vainilla|canela|masa|mostaza|miel|vino|cerveza|hielo|pan|jugo|tortillas|catsup|perejil|cilantro|or[eé]gano|comino|laurel)(?!\p{L})/iu,SEPQI=new RegExp(`^(?:${LRCN})(?!\\p{L})`,'iu');
+const SEPPLA=/^(?:tamal(?:es|it[oa]s)?|empanad\p{L}+|tortas?|tortitas?|pizzas?|s[aá]ndwich\p{L}*|emparedados?|sopas?|caldos?|cremas?|aderezos?|salsas?|quesadillas?|gorditas?|tac(?:os?|uitos?)|burr\p{L}+|enchiladas?|enfrijoladas?|sopes?|tostadas?|ensaladas?|croquetas?|crepas?|pay(?:es)?|pasteles|pastel(?:itos?)?|volovanes|volov[aá]n|hojaldres?|rollos?|rollitos?|flautas?|chalupas?|hamburguesas?|sincronizadas?|baguettes?|wraps?|paninis?|molletes?|pambazos?|panuchos?|salbutes?|tlacoyos?|huaraches?|memelas?|arepas?|pupusas?|bu[ñn]uelos?|galletas?|gelatinas?|jugos?|licuados?|aguas?|helados?|paletas?|mermeladas?|lasa[ñn]as?|guis(?:o|ado)s?|brochetas?|alamb\p{L}+|alb[oó]ndigas?|chiles?\s+rellenos?|dips?|pastas?|raviol(?:es|i)|canelones|bocadillos?|omelet\p{L}*|tortillas?|hot\s?cakes|quiches?|calzones?|bolit[ao]s?|pan(?:es|ecillos?)?|ates?|conservas?|vinagretas?|marinad[oa]s?|adobos?|rellenos?|mezclas?|platos?|pur[eé]s?)(?!\p{L})(?:\s+(?!del?\s)\p{L}+){0,2}\s+del?\s/iu;
+function sepMide(a,b,q){ // «1 taza de leche y 1 de agua» → «1 taza de agua»; sin medida clara, se queda junto
+  const m=new RegExp(`^(${LRCN})\\s+de\\s+(?=\\p{L}{3})`,'iu').exec(b);if(!m)return b;let u=q[3];if(!u||/^diente|^hoja|^ram|^cabeza/i.test(u))return'';const n=/^un[ao]?$/i.test(m[1])?1:/^medi/i.test(m[1])?.5:aNum(m[1])||2,cor=/^(?:kgs?|g|grs?|ml|lt?s?|oz|lbs?)$/i.test(u);
+  if(!cor)u=n>1?/s$/i.test(u)?u:u+(/[aeiou]$/i.test(u)?'s':'es'):u.replace(/s$/i,'');return m[1]+' '+u+' de '+b.slice(m[0].length);
+}
+function sepDos(x){
+  if(x.length>90||/:$|\(|,|\s(?:o|con|para|sin|en)\s.*\sy\s|\sy\s.*\s(?:para|con|sin)\s/i.test(x))return[x];const p=x.split(/\s+y\s+/i);if(p.length!==2)return[x];const[a,b]=p.map(y=>y.trim()),m=SEPQU.exec((SEPQU.lastIndex=0,a));if(!m||m.index||m[1]||!b)return[x];
+  const r=a.slice(m[0].length).replace(/^\s*(?:de\s+)?/i,'');if(r.length<3||!lrComida(r)||!lrComida(b)||/^(?:medi[oa]|cuarto|tres cuartos)(?:$|\s+(?:de|taza|kilo|litro))/i.test(b)&&!r||/^(?:mezcla|jugo|pur[eé]|ralladura|relleno|surtido|mix)/i.test(r)||lrVerbo(b)||/^(?:sal|pimienta)$/i.test(r)&&/^(?:.*\s)?(?:pimienta|sal)(?:\s+(?:negra|blanca|molida|al gusto))*$/i.test(b)||/^(?:pierna|muslo|pechuga|ala|encuentro)s?$/i.test(r))return[x];
+  if(SEPQI.test(b)&&/\p{L}{3}/u.test(b.replace(SEPQI,''))){const c=sepMide(a,b,m);return c?[a,lrPri(c)]:[x]}if(SEPPLA.test(r))return[x];
+  const u=norm(m[3]||'').replace(/s$/,'');if(u==='diente'&&!/^(?:ajo|cebollin)/i.test(b)||!u&&SEPMASA.test(b)&&!SEPMASA.test(r)&&!/^(?:quesos|chiles|yemas|claras)/i.test(r)||/^(?:hoja|rama|ramita|cabeza)$/.test(u)&&/^(?:caldo|aceite|agua|sal|leche|crema|queso|manteca|mantequilla)(?!\p{L})/iu.test(b))return[a,lrPri(b)];
+  return[x];
+}
+const sepLimpio=s=>String(s||'').replace(/\([*_]+\s+/g,'(').replace(/\\([*_#])/g,'$1').replace(/\*{2,}/g,'').replace(/(^|[\s(¡¿"«])\*(?=[^\s*])/gm,'$1').replace(/([^\s*])\*(?=$|[\s.,;:!?)"»])/gm,'$1').replace(/(^|\s)__(?=\S)|(\S)__(?=$|[\s.,;:!?])/gm,'$1$2');
+const SEPUR='personas?|pers\\.?|pax|porci[oó]n(?:es)?|raci[oó]n(?:es)?|comensales|piezas?|pzas?|unidades|servings?|people|portions?|cookies|pieces|slices|loaf|loaves';
+function sepRinde(r){
+  r=sepLimpio(r).replace(/\s+/g,' ').replace(/[\s.:;,]+$/,'').trim();if(!r)return['',''];
+  if(/\bmoldes?\b|\d\s*(?:cm|cent[ií]metros)\b|\brefractario\b/i.test(r)&&!new RegExp(`\\d\\s*(?:${SEPUR})(?!\\p{L})`,'iu').test(r))return['','Es para '+r.replace(/^(?:para|en)\s+/i,'').replace(/^aprox(?:imadamente|\.)?\s+(?=\d)/i,'cerca de ').replace(/^(?=molde\s|refractario)/i,'un ').replace(/^(?=\d+(?:[.,]\d+)?\s*(?:cm|cent|x|×|\/|-|por)(?!\p{L}))/iu,'un molde de ').replace(/^Un/,'un').replace(/(\d)(?=cm)/gi,'$1 ')+'.'];
+  let m=/^(?:(?:para|como|unas?|unos|serves|makes|yields?|servings?|about|aprox\.?|aproximadamente|de)\s*:?\s+)*(\d+(?:[.,]\d+)?(?:\s*(?:a|-|–|to|o|y)\s*\d+)?|½|\d+\s*[½¼¾])\s*$/i.exec(r);if(m){const n=m[1].replace(/\s*to\s*/i,' a ');return[n+' '+(n==='1'?'porción':'porciones'),'']}
+  r=r.replace(/^(?:serves|makes|yields?|para)\s+/i,'').replace(/(\d)\s+to\s+(?=\d)/i,'$1 a ').replace(/^([\d\s.,a-]+?)\s*(\p{L}+)$/iu,(z,a,b)=>SEPUD[norm(b)]&&!/^(tacos|tortillas|tamales|enchiladas)$/i.test(b)?a+' '+SEPUD[norm(b)]:z).replace(/^1\s+(porcion|racion|persona|pieza)e?s$/i,(z,a)=>'1 '+({porcion:'porción',racion:'ración'}[a.toLowerCase()]||a));
+  if(!/\d|½/.test(r)&&!/(?:^|\s)(?:una?|dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|doce|quince|veinte|media|docena)(?!\p{L})/iu.test(r)||/^(?:el|la|los|las)\s/i.test(r)||!/\p{L}{3}/u.test(r)&&!/\d\s*(?:l|kg|g|ml)$/i.test(r))return['',''];
+  return[r,''];
+}
+function sepLuego(v,o={mas:[],pri:[]},web){
+  if(!v)return v;const r={...v};for(const c of['nombre','ing','pasos','tiempo','rinde'])if(r[c]&&/[*_\\]/.test(r[c]))r[c]=sepLimpio(r[c]);
+  let I=renglones(r.ing),P=renglones(r.pasos);const H=[]; // medidas del molde: van como nota, no como paso
+  if(P.length){const n=[];P=P.filter((x,i)=>{const y=sepNec(x);if(y&&!sepYa(y,[...I,...n])){n.push(y);return false}if(i===P.length-1&&i>0){const q=sepOlvido(x);if(q&&!q.some(z=>sepYa(z,I))){n.push(...q);return false}}
+    if(/^lleva[ns]?\s/i.test(x)){const l=capturaParte(x.replace(/^lleva[ns]?\s+/i,'')).map(lrK),z=I.map(lrK);if(l.length>1&&l.every(y=>z.some(w=>w.includes(y)||y.includes(w)&&w.length>3)))return false}return true});for(const y of n)if(!I.some(z=>lrK(z)===lrK(y)))I.push(y)}
+  for(const[x,an]of o.deja||[]){const y=lrK(x);if(!y||[...P,...I].some(z=>lrK(z).includes(y)))continue;const k=P.findIndex(z=>lrK(z)===lrK(limpiaPaso(an)));P.splice(k<0?P.length:k+1,0,lrPri(x));if(r.rinde&&y.includes(lrK(r.rinde)))r.rinde=''}
+  if(o.por&&P.length){const l=o.por.map(x=>x.trim()).filter(x=>x&&!/[#@]|https?:|^\W*(?:rend|por[cç][oõ]es|tempo\s)/i.test(x)),u=lrK(P.at(-1)),k=l.findIndex(x=>u.endsWith(lrK(x))||lrK(x).endsWith(u));if(k>=0)P.push(...l.slice(k+1).filter(x=>x.split(/\s+/).length>2&&x.length<300).slice(0,4))}
+  I=I.filter(x=>{if(!/^(?:\d+\s+)?(?:sart[eé]n|moldes?|refractario|charola|cacerola|olla|flanera|aro)\s.*\d\s*cm(?!\p{L})/iu.test(x))return true;H.push(x.replace(/[\s_.]+$/,'')+'.');return false});
+  I=I.map(x=>/:$/.test(x)?x:sepCant(x)).flatMap(sepDos);
+  const ya=y=>I.some(z=>lrK(z)===lrK(y));I.unshift(...o.pri.filter(y=>!ya(y)));I.push(...o.mas.filter(y=>!ya(y)));
+  if(o.tiempo&&!(web&&r.tiempo))r.tiempo=o.tiempo;if(o.rinde&&!(web&&r.rinde))r.rinde=o.rinde;
+  const[ri,mo]=sepRinde(r.rinde);r.rinde=ri;if(mo&&(I.length||P.length))H.push(mo);if(H.length)r.historia=[r.historia,...H].filter(Boolean).join(' ');r.ing=I.join('\n');r.pasos=P.join('\n');
+  if(!web){if(o.dicho&&(I.length||P.length))r.nombre=o.dicho;if(o.persona)r.persona=o.persona;if(!r.nombre&&o.firma)r.nombre=o.firma;const d=sepDe(r.nombre||'');if(d&&(!r.persona||norm(r.persona)===norm(d[1]))){r.nombre=lrPri(d[0]);r.persona=d[1]}}
+  if(/\d{4}/.test(r.nombre||''))r.nombre=sepTel(r.nombre).trim();return r;
+}
+{const v=cptLee;cptLee=function(tx){const o=sepAntes(tx);return sepLuego(v(o.t),o)}}
+{const v=enlReceta;enlReceta=function(x){const o=x.ld?{t:x.t,mas:[],pri:[]}:sepAntes(x.t,!!x.web,true);return sepLuego(v({...x,t:o.t}),o,true)}}
+{const v=ldLimpia;ldLimpia=function(x){return sepLuego(v({...x,ing:sepLimpio(x.ing),pasos:sepLimpio(x.pasos)}),undefined,true)}}
+const sepVid=tx=>{const de=!!ligaV?.a,o=sepAntes(tx,false,de);return sepLuego(leeVideo(o.t),o,de)};
+function sepSec(ps,n,f){const i=ps.length;f();n=n.replace(/[\s:.]+$/,'');if(ps.length>i&&n&&n.length<50&&/\p{L}{3}/u.test(n)&&!CPTB.test(n)&&!SEPES[1].test(n)&&!SEPEN[1].test(n)&&!/^(?:paso|step)\s*\d|^receta(?!\p{L})/iu.test(n))ps[i]=n+': '+ps[i].replace(/^\p{Lu}(?=\p{Ll})/u,c=>c.toLowerCase())}
+const SEPTD=/\btortas?\b.*\b(?:(?:tres|3|cuatro|4) leches|chocolate|vainilla|fresas?|zanahoria|naranja|limon|manzanas?|platanos?|pina|coco|nuez|nueces|durazno|merengue|dulce de leche|cajeta|almendras?|red velvet|selva negra|helada|invertida|mil ?hojas|arandanos?|frutas?|mango|moka|oreo|nutella|yogurt?|caramelo|cumpleanos|bodas?|bizcocho|betun)\b/,SEPTS=/\b(?:jamon|milanesa|pierna|pollo|pavo|res|cerdo|puerco|carne|atun|bistec|chorizo|salchicha|huevo|ahogadas?|tamal|cubana|camaron(?:es)?|pescado|papas?|frijol(?:es)?)\b/,SEPTM=/\bcoct(?:el|eles|ail)\b.*\b(?:camaron(?:es)?|mariscos?|pulpo|ostion(?:es)?|pescado|almejas?|jaiba|callos?|surimi|abulon|caracol|atun)\b/;
+const SEPIU={cup:'taza',cups:'taza',c:'taza',tablespoon:'cucharada',tablespoons:'cucharada',tbsp:'cucharada',tbsps:'cucharada',tbs:'cucharada',teaspoon:'cucharadita',teaspoons:'cucharadita',tsp:'cucharadita',tsps:'cucharadita',ounce:'onza',ounces:'onza',oz:'onza',pound:'libra',pounds:'libra',lb:'libra',lbs:'libra',clove:'diente',cloves:'diente',can:'lata',cans:'lata',pinch:'pizca',pinches:'pizca',dash:'pizca',dashes:'pizca',slice:'rebanada',slices:'rebanada',package:'paquete',packages:'paquete',pkg:'paquete',packet:'sobre',packets:'sobre',envelope:'sobre',envelopes:'sobre',bunch:'manojo',bunches:'manojo',sprig:'ramita',sprigs:'ramita',leaf:'hoja',leaves:'hoja',head:'cabeza',heads:'cabeza',handful:'puñado',handfuls:'puñado',liter:'litro',liters:'litro',litre:'litro',litres:'litro',gram:'g',grams:'g',g:'g',kg:'kg',ml:'ml',milliliters:'ml',dozen:'docena',piece:'pieza',pieces:'pieza',stalk:'rama',stalks:'rama',rib:'rama',ribs:'rama',quart:['litro',.946],quarts:['litro',.946],pint:['litro',.473],pints:['litro',.473],gallon:['litro',3.785],gallons:['litro',3.785]};
+const SEPIA=new Map();for(const r of `harina:all-purpose flour,plain flour,flour,bread flour,self-rising flour,cake flour
+harina integral:whole wheat flour
+harina de maíz:corn flour,cornmeal
+masa harina:masa harina
+maicena:cornstarch,corn starch
+azúcar:sugar,granulated sugar,white sugar,caster sugar,cane sugar
+azúcar morena:brown sugar,light brown sugar,dark brown sugar
+azúcar glass:powdered sugar,confectioners sugar,icing sugar
+miel:honey,maple syrup
+huevo:egg,eggs
+yema:egg yolk,egg yolks,yolks
+clara:egg white,egg whites
+mantequilla:butter,unsalted butter,salted butter
+margarina:margarine
+manteca:lard,shortening
+leche:milk,whole milk
+leche descremada:skim milk,nonfat milk
+leche condensada:condensed milk,sweetened condensed milk
+leche evaporada:evaporated milk
+leche de coco:coconut milk
+crema para batir:heavy cream,whipping cream,heavy whipping cream,cream
+crema ácida:sour cream
+media crema:half and half
+queso crema:cream cheese
+queso parmesano:parmesan,parmesan cheese
+queso mozzarella:mozzarella,mozzarella cheese
+queso cotija:cotija cheese,cotija
+queso fresco:fresh cheese
+queso manchego:cheddar,cheddar cheese,monterey jack,monterey jack cheese,jack cheese
+queso:cheese
+yogur:yogurt,plain yogurt,greek yogurt
+aceite:oil,vegetable oil,canola oil,corn oil,cooking oil,sunflower oil
+aceite de oliva:olive oil,extra virgin olive oil,extra-virgin olive oil
+sal:salt,kosher salt,sea salt,table salt
+pimienta negra:pepper,black pepper
+agua:water,warm water,cold water,hot water,boiling water
+arroz:rice,white rice,long grain rice,long-grain rice
+arroz integral:brown rice
+avena:oats,rolled oats,old-fashioned oats,oatmeal
+pasta:pasta,spaghetti,macaroni,noodles,penne
+pan:bread,white bread
+pan molido:breadcrumbs,bread crumbs,panko
+tortilla de maíz:corn tortilla,corn tortillas
+tortilla de harina:flour tortilla,flour tortillas
+frijol negro:black beans
+frijol:beans,pinto beans,kidney beans
+garbanzo:chickpeas,garbanzo beans
+lenteja:lentils
+papa:potato,potatoes
+camote:sweet potato,sweet potatoes
+jitomate:tomato,tomatoes,roma tomatoes,cherry tomatoes,plum tomatoes
+tomate verde:tomatillo,tomatillos
+puré de tomate:tomato sauce,tomato puree,tomato paste
+cebolla:onion,onions,yellow onion,white onion,red onion,green onion,green onions,scallions
+ajo:garlic
+zanahoria:carrot,carrots
+apio:celery
+calabacita:zucchini,zucchinis,squash
+elote:corn,corn on the cob
+grano de elote:corn kernels,sweet corn
+pepino:cucumber,cucumbers
+lechuga:lettuce
+col:cabbage
+brócoli:broccoli
+coliflor:cauliflower
+espinaca:spinach,baby spinach
+champiñón:mushroom,mushrooms
+chícharo:peas,green peas
+ejote:green beans
+pimiento:bell pepper,bell peppers,red bell pepper,green bell pepper,yellow bell pepper
+chile jalapeño:jalapeño,jalapeños,jalapeno,jalapenos,jalapeño pepper,jalapeno pepper
+chile serrano:serrano pepper,serrano peppers
+chile poblano:poblano pepper,poblano peppers
+aguacate:avocado,avocados
+cilantro:cilantro,coriander
+perejil:parsley
+albahaca:basil
+limón:lime,limes,lemon,lemons
+jugo de limón:lime juice,lemon juice
+naranja:orange,oranges
+jugo de naranja:orange juice
+plátano:banana,bananas
+manzana:apple,apples
+pera:pear,pears
+durazno:peach,peaches
+fresa:strawberry,strawberries
+piña:pineapple
+uva:grapes
+pasa:raisins
+coco rallado:shredded coconut,coconut flakes
+nuez:walnuts,pecans,walnut,pecan
+almendra:almonds,almond
+cacahuate:peanuts
+ajonjolí:sesame seeds
+chispa de chocolate:chocolate chips,semisweet chocolate chips,semi-sweet chocolate chips
+chocolate:chocolate
+chocolate amargo:dark chocolate,semisweet chocolate,bittersweet chocolate
+cocoa:cocoa,cocoa powder,unsweetened cocoa powder
+vainilla:vanilla,vanilla extract,pure vanilla extract
+polvo para hornear:baking powder
+bicarbonato:baking soda
+levadura:yeast,active dry yeast,instant yeast,dry yeast
+grenetina:gelatin,unflavored gelatin
+canela molida:cinnamon,ground cinnamon
+comino:cumin,ground cumin
+orégano:oregano,dried oregano
+nuez moscada:nutmeg
+pimentón:paprika
+ajo en polvo:garlic powder
+cebolla en polvo:onion powder
+caldo de pollo:chicken broth,chicken stock,broth,stock,vegetable broth
+caldo de res:beef broth,beef stock
+salsa de soya:soy sauce
+salsa inglesa:worcestershire sauce
+catsup:ketchup
+mostaza:mustard,dijon mustard
+mayonesa:mayonnaise,mayo
+vinagre:vinegar,white vinegar,apple cider vinegar
+pollo:chicken,whole chicken
+pechuga de pollo:chicken breast,chicken breasts
+muslo de pollo:chicken thigh,chicken thighs
+carne molida de res:ground beef
+carne de res:beef,beef chuck,stew beef
+carne de cerdo:pork,pork shoulder
+lomo de cerdo:pork loin
+tocino:bacon
+jamón:ham
+bistec:steak,steaks,beef steak,flank steak,skirt steak
+salchicha:hot dogs
+pavo:turkey
+salmón:salmon
+atún:tuna
+camarón:shrimp,prawns`.split('\n')){const[a,b]=r.split(':');for(const y of b.split(','))SEPIA.set(norm(y).replace(/-/g,' '),a)}
+const SEPIAD=/^(?:chopped|diced|minced|sliced|grated|shredded|crushed|ground|fresh|freshly|large|medium|small|extra|big|ripe|raw|cooked|boneless|skinless|melted|softened|packed|heaping|level|dried|frozen|peeled|seeded|cubed|toasted|roasted|sifted|beaten|lukewarm|warm|cold|cooled|room temperature|organic|unsalted|salted|low sodium|low fat|finely|roughly|thinly|coarsely|lightly|firmly|very|cut|halved|quartered|mashed|canned|drained|rinsed|uncooked|whole|good quality|thick|thin|bone in|lean)\s+/,SEPIYA=new Map();
+function sepIn(t0){
+  t0=String(t0??'');let y=SEPIYA.get(t0);if(y!==undefined)return y;y=sepIn0(t0);if(SEPIYA.size>4000)SEPIYA.clear();SEPIYA.set(t0,y);return y;
+}
+function sepComidaIn(s){
+  let x=' '+norm(s).replace(/\([^)]*\)/g,' ').split(/,|;|\s+(?:for|to|or|plus|at|cut|if|until|such|about)\s/)[0].replace(/[^a-z\s-]/g,' ').replace(/-/g,' ').replace(/\s+/g,' ').trim()+' ';x=x.trim();
+  for(let k=0;k<6&&x;k++){if(SEPIA.has(x))return[SEPIA.get(x),/\bcooked\b/.test(norm(s))&&!/uncooked/i.test(s)?' cocido':''];const z=x.replace(SEPIAD,'').replace(/\s+(?:chopped|diced|minced|sliced|grated|shredded|melted|softened|beaten|divided|optional|drained|crushed)$/,'');if(z===x)break;x=z}
+  return null;
+}
+function sepIn0(t){
+  if(!/[a-z]{2}/i.test(t))return t;const x=t.replace(/^[-•*\s]+/,'').replace(/^an?\s+(?=[a-z])/i,'1 ').replace(/^one\s/i,'1 ').replace(/^half an?\s/i,'½ ').replace(/^two\s/i,'2 ').replace(/^three\s/i,'3 ').replace(/^four\s/i,'4 ');
+  let m=/^((?:\d+\s+)?\d+\s*\/\s*\d+|\d+\s*[½¼¾⅓⅔]|\d+(?:[.,]\d+)?(?:\s*(?:-|–|to)\s*\d+(?:[.,]\d+)?)?|[½¼¾⅓⅔])\s*(?:\((\d+(?:[.,]\d+)?)[\s-]*(ounces?|oz|g|grams|ml)\.?\)\s*)?(.+)$/i.exec(x);
+  if(!m){const f=sepComidaIn(x);return f&&!lrComida(x)?f[0]:t}
+  let n=m[1].replace(/\s*(?:to|–)\s*/i,'-'),r=m[4].trim(),w=/^(fl(?:uid)?\.?\s+(?:oz|ounces?)|[a-z]+)\.?(?=\s|$)\s*/i.exec(r),u='',tam=m[2]?[m[2],m[3]]:null,k=1;
+  if(w){const c=norm(w[1]);if(/^fl/.test(c)&&/oz|ounce/.test(c)){u='ml';k=29.6}else if(/^sticks?$/.test(c)){const c2=r.slice(w[0].length).replace(/^\([^)]*\)\s*/,'').replace(/^(?:of|de)\s+/i,'');if(/butter|margarin|mantequilla/i.test(c2))return`${Math.round(aNum(n)*113)} g de ${/margarin/i.test(c2)?'margarina':'mantequilla'}`;return t}else{const q=SEPIU[c];if(q&&!(c==='c'&&!sepComidaIn(r.slice(w[0].length)))){u=[q].flat()[0];k=[q].flat()[1]||1}}if(u)r=r.slice(w[0].length)}
+  if(u){const p=/^\(\s*(?:about\s+)?(\d+(?:[.,]\d+)?)[\s-]*(ounces?|oz|g|grams|ml)\.?\s*\)\s*/i.exec(r);if(p){tam||=[p[1],p[2]];r=r.slice(p[0].length)}r=r.replace(/^(?:of|de)\s+/i,'')}
+  let f=sepComidaIn(r);if(!f&&!u){const z=/^(.+?)\s+(cloves?|leaves|leaf|slices?|sprigs?|stalks?)$/i.exec(r.split(',')[0]);if(z&&(f=sepComidaIn(z[1])))u=SEPIU[z[2].toLowerCase()]}
+  const es=!f&&u&&w&&!/^(?:g|kg|ml|oz|lbs?)$/i.test(w[1])&&lrComida(r)?r:'';if(!f&&!es)return t;
+  if(k!==1){const v=aNum(n)*k;if(!(v>0))return t;n=String(+v.toFixed(3))}
+  if(tam&&/^(lata|paquete|sobre|)$/.test(u))tam=` (${tam[0].replace(',','.')} ${/^o/i.test(tam[1])?'oz':/^m/i.test(tam[1])?'ml':'g'})`;else tam='';
+  if(!u&&/^(?:harina|azúcar|leche|aceite)/.test(f?.[0]||''))return t;return`${n} ${u?u+' de ':''}${f?f[0]+f[1]:es}${tam}`;
+}
+{const v=desarma;desarma=function(l){const s=sinBola(String(l)),y=sepIn(s);return v(y===s?l:y)}}
+{const v=cuentasLee;cuentasLee=function(t){return v(sepIn(t))}}
+{const v=tabRen;tabRen=function(t){return v(sepIn(t))}}
 function cptParte(rs,v){
   const tx=rs.join('\n'),b=(/\n\s*\n/.test(tx)?tx.split(/\n\s*\n+/):tx.split('\n')).map(x=>x.trim()).filter(Boolean);if(b.length<2||b.length>300)return v;
   const o=b.map(x=>{if(x.length<80)return null;const r=leeVideo(x);return r&&renglones(r.ing).length>1&&renglones(r.pasos).length?r:null}),k=o.filter(Boolean).length;if(k<2||k<=v.l.length)return v;
@@ -9172,12 +9664,12 @@ function cptCompleta(id){
 const cptMas=t=>{const e=$('cptcomt'),s=x=>x.replace(/\s+/g,' ');if(s(e.value).includes(s(t).trim())){$('cptcome').textContent='Eso ya lo había pegado.';return}e.value=[e.value.trim(),t.trim()].filter(Boolean).join('\n');$('cptcome').textContent=''};
 async function cptLlena(){
   const r=R.find(x=>x.id===cptC),tx=$('cptcomt').value.trim();if(!r)return $('cptcom').close();if(!tx){$('cptcome').textContent='Primero pegue el texto de la receta.';return}
-  const l=PROPIO.casa?enlTodas(tx):[];if(l.length&&tx.replace(l[0],'').trim().length<15){$('cptcome').textContent='Eso es un enlace. Aquí hace falta el texto: los ingredientes o los pasos.';return}
+  const l=PROPIO.casa?enlTodas(tx):[];if(l.length&&enlPone(tx).replace(l[0],'').trim().length<15){$('cptcome').textContent='Eso es un enlace. Aquí hace falta el texto: los ingredientes o los pasos.';return}
   const v=cptLee(tx),n={...r},hi=!renglones(r.ing).length,hp=!renglones(r.pasos).length;
   if(hi&&v.ing)n.ing=v.ing;if(hp&&v.pasos)n.pasos=v.pasos;
   if(hp&&!hi&&!v.pasos)n.pasos=v.ing||tx;if(hi&&!hp&&!v.ing)n.ing=v.pasos||tx;
   if(renglones(n.ing).length===renglones(r.ing).length&&renglones(n.pasos).length===renglones(r.pasos).length){$('cptcome').textContent='No encontré ahí ingredientes ni pasos. Revise el texto, o toque «Escribirlo yo».';return}
-  if(!n.tiempo&&v.tiempo)n.tiempo=v.tiempo;if(!n.rinde&&v.rinde)n.rinde=v.rinde;if(/^video de /i.test(r.nombre)&&v.nombre)n.nombre=v.nombre;
+  if(!n.tiempo&&v.tiempo)n.tiempo=v.tiempo;if(!n.rinde&&v.rinde)n.rinde=v.rinde;if(!n.historia&&v.historia)n.historia=v.historia;if(/^video de /i.test(r.nombre)&&v.nombre)n.nombre=v.nombre;
   const f=enlFaltan(n);$('cptcom').close();abrirForm({...limpio(),...n,dictado:[r.dictado,tx].filter(Boolean).join('\n\n').slice(0,30000),toco:true,cptr:1,nota:`Llené lo que faltaba. Revíselo y guarde.${f.length?` Todavía le faltan ${enLista(f)}.`:''}`});
 }
 $('cptcomt').addEventListener('input',()=>$('cptcome').textContent='');
@@ -9442,7 +9934,7 @@ function rjGranPinta(abre){
 function rjIr(id){
   const x=relojes.find(y=>String(y.id)===id);if(!x)return;if(x.j)return['form','vez','recued','peredi'].includes(vista)?toast('Primero guarde lo que está escribiendo.'):verJunta();
   if(!x.rec||!R.some(r=>r.id===x.rec)||['form','vez','alta','tanda','recued','peredi'].includes(vista))return rjGran(id);if($('rjgran').open)$('rjgran').close();
-  const pasos=x.np>=0&&renglones(R.find(r=>r.id===x.rec).pasos).length;
+  const pasos=x.np>=0&&pasosN(R.find(r=>r.id===x.rec)).length;
   if(vista==='cocina'&&actual===x.rec){if(x.np!==np&&x.np>=0&&x.np<pasosC.length){np=x.np;verPaso();leePaso()}return}
   actual=x.rec;desde=lJ().some(y=>y.id===actual&&y.ini&&!y.listo)?'junta':'home';detalle();if(!(pasos>x.np))return ir('ver');
   const c=mem('cocina')||{};c[actual]=x.np;mem('cocina',c);cocinar();
@@ -9599,7 +10091,7 @@ function pdfReceta(r,o,q){
     cp.forEach((s0,i)=>{
       const l=pdfCorta(bonito(limpiaPaso(s0)),wp,E),n=l.length,N=o.notas?notaPaso(r,s0):'';
       if(!i){P.cabe(24*u+Math.min(n<4?n:2,4)*al);pdfTitulos(P,q,'Preparación',x,G)}
-      P.cabe(Math.max(R*2,(n<4?n:2)*al));const Y=P.y;P.di(D=>D.bola(x+R,Y+E.t*.62,R,q.casillas?C.a:null,q.casillas?null:C.a));P.tx(String(i+1),x+R,Y+E.t*.62+3.9*u,{t:11.5*u,k:'b',c:q.casillas?C.at:C.a,a:'c'});
+      P.cabe(Math.max(R*2,(n<4?n:2)*al));const Y=P.y;if(!enlEsT(cp,i))P.di(D=>D.bola(x+R,Y+E.t*.62,R,q.casillas?C.a:null,q.casillas?null:C.a));enlEsT(cp,i)||P.tx(String(enlNP(cp,i)),x+R,Y+E.t*.62+3.9*u,{t:11.5*u,k:'b',c:q.casillas?C.at:C.a,a:'c'});
       l.forEach((z,j)=>{P.cabe(n-j===2&&n>3?al*2:al);P.tx(z,xx,P.y+E.t*.93,E);P.y+=al});
       if(N){const m=pdfRen('Nota: '+N,wp-11,en),a=en.t*1.3;P.cabe(Math.min(m.length,4)*a+2);P.y+=2;for(const z of m){P.cabe(a);const y=P.y;P.di(D=>D.lleno(xx,y+1,2,a+.3,C.a));P.tx(z,xx+10,y+en.t*.95,en);P.y+=a}}
       P.y=Math.max(P.y,Y<=P.y?Y+R*2:0)+6.5*u;
@@ -9800,7 +10292,7 @@ function pdfTexto(r0){
   const r=pdfComo(r0),i=renglones(r.ing),p=renglones(r.pasos),de=pdfDeQuien(r0),l=[`*${r.nombre}*`],m=[r.tiempo,r.rinde&&'Rinde '+r.rinde].filter(Boolean).join(', ');if(de)l.push('De: '+de);if(m)l.push(m);
   if(r.pdfk&&r0.rinde)l.push(`Cantidades ${pdfPara(r0,r.pdfk)}. La receta original: ${r0.rinde}.`);
   if(i.length){l.push('','*Ingredientes*');i.forEach((x,n)=>{x=sinBola(x);if(/:$/.test(x)){if(n)l.push('');l.push(`*${x}*`)}else l.push('• '+x)})}
-  if(p.length)l.push('','*Preparación*',...p.map((x,n)=>`${n+1}. ${limpiaPaso(x)}`));if(r.historia)l.push('',r.historia);return l.join('\n');
+  if(p.length)l.push('','*Preparación*',...p.map((x,n)=>enlEsT(p,n)?`*${limpiaPaso(x)}*`:`${enlNP(p,n)}. ${limpiaPaso(x)}`));if(r.historia)l.push('',r.historia);return l.join('\n');
 }
 const texto=r=>pdfTexto(r);
 const pdfMsj=async r=>{const u=await pdfLigaDe(r);return u?`${r.nombre}\n\nPara guardarla en su recetario, toque este enlace:\n${u}`:r.nombre};
@@ -9818,7 +10310,7 @@ async function hazFicha(r0){
   if(ing.length){sec('Ingredientes');ing.forEach((x,n)=>{if(/:$/.test(x)){const l=mide(F(700,T),x,CW),a=n?18:0;B.push({h:l.length*A+14+a,sec:1,d:(g,y)=>l.forEach((z,i)=>txt(g,z,P,y+a+46+i*A,F(700,T),who))});return}
     const l=mide(F(400,T),x,CW-44);B.push({h:l.length*A+16,d:(g,y)=>{g.fillStyle=tox;g.beginPath();g.arc(P+11,y+32,9,0,7);g.fill();l.forEach((z,i)=>txt(g,z,P+44,y+46+i*A,F(400,T),ink))}})})}
   if(pas.length){sec('Preparación');pas.forEach((x,n)=>{const l=mide(F(400,T),x,CW-84);
-    for(let i=0;i<l.length;i+=6){let fin=i+6;if(l.length-fin===1)fin++;const z=l.slice(i,fin),ult=fin>=l.length;B.push({h:Math.max(i?0:62,z.length*A)+(ult?24:0),d:(g,y)=>{if(!i){g.fillStyle=tox;g.beginPath();g.arc(P+30,y+32,30,0,7);g.fill();g.textAlign='center';txt(g,String(n+1),P+30,y+44,F(800,33),toxt);g.textAlign='left'}z.forEach((q,j)=>txt(g,q,P+84,y+46+j*A,F(400,T),ink))}});if(fin>i+6)break}})}
+    for(let i=0;i<l.length;i+=6){let fin=i+6;if(l.length-fin===1)fin++;const z=l.slice(i,fin),ult=fin>=l.length;B.push({h:Math.max(i?0:62,z.length*A)+(ult?24:0),d:(g,y)=>{if(!i&&!enlEsT(pas,n)){g.fillStyle=tox;g.beginPath();g.arc(P+30,y+32,30,0,7);g.fill();g.textAlign='center';txt(g,String(enlNP(pas,n)),P+30,y+44,F(800,33),toxt);g.textAlign='left'}z.forEach((q,j)=>txt(g,q,P+84,y+46+j*A,F(400,T),ink))}});if(fin>i+6)break}})}
   if(r.historia&&r.historia.trim()){sec('La historia');let h=r.historia.trim();if(h.length>700)h=h.slice(0,700).replace(/\s+\S*$/,'').replace(/[\s,;:.]+$/,'')+'…';const l=mide(F(400,38),h,CW);for(let i=0;i<l.length;i+=3){const z=l.slice(i,i+3);B.push({h:z.length*52+4,d:(g,y)=>z.forEach((q,j)=>txt(g,q,P,y+42+j*52,F(400,38),dim))})}}
   let FH=!foto?0:Math.round(Math.max(440,Math.min(810,W*foto.naturalHeight/foto.naturalWidth))),MAXH=1920;const alto=CH+42+PIE+B.reduce((a,b)=>a+b.h,0);if(alto+FH>MAXH&&alto+(foto?360:0)<=2300){MAXH=2300;if(foto)FH=Math.max(360,Math.min(FH,2300-alto))}else if(alto+FH>MAXH)FH=Math.min(FH,560);
   const pags=[];let cur={top:FH+CH+6,l:[]},y=cur.top;
@@ -10534,7 +11026,7 @@ function recGuarda(r){
   return`<section class="recgu"><h2>Cuánto aguanta ya hecha</h2><p><b>En el refrigerador:</b> ${respHasta(r)}</p>${c?`<p><b>En el congelador:</b> ${esc(c[0].toLowerCase()+c.slice(1))}</p>`:''}<p class="h">Guárdela antes de que pasen 2 horas de servida.</p></section>`;
 }
 function recResp(r,s,busca){
-  const pas=renglones(r.pasos),paso=l=>l.slice(0,2).map(({p,i})=>`Paso ${i+1}: ${corto(p.replace(/\.$/,''),200)}.`).join(' '),con=re=>pas.map((p,i)=>({p,i})).filter(x=>re.test(norm(x.p)));
+  const pas=pasosN(r),paso=l=>l.slice(0,2).map(({p,i})=>`Paso ${i+1}: ${corto(p.replace(/\.$/,''),200)}.`).join(' '),con=re=>pas.map((p,i)=>({p,i})).filter(x=>re.test(norm(x.p)));
   if(/recalient|recalent|calentar/.test(s))return'';
   if(/congel/.test(s)){const c=recCong(r);return/^No conviene/.test(c)?`${c} En el refrigerador aguanta ${respHasta(r)}`:/dura|aguanta|dias|meses|tiempo/.test(s)&&c?`En el congelador, ${c}`:''}
   if(/refri|hielera|aguanta|conserv(?!ador)|cuantos dias|echa a perder|caduca/.test(s)&&!/adelant|antes|deja|reposa/.test(s)){const c=recCong(r);return`En el refrigerador, ${respHasta(r)}${c&&!/^No/.test(c)?` En el congelador, ${c}`:c?' No conviene congelarla.':''}`}
@@ -11465,7 +11957,7 @@ async function hjLeeR(r){
   if(!l.length){alLeer=null;hjVuelve({rid:r.id});return toast('No pude abrir la foto de esa receta')}hjAct={rid:r.id,orig:hjHojas(r).map(fotoUrl).filter(Boolean)};return cuadernoDe(l,'modos');
 }
 function hjLlena(r,tx,nota){
-  const v=cptLee(tx),n={...r};if(!renglones(n.ing).length&&v.ing)n.ing=v.ing;if(!renglones(n.pasos).length&&v.pasos)n.pasos=v.pasos;if(!renglones(n.ing).length&&!renglones(n.pasos).length)n.pasos=tx;for(const c of['tiempo','rinde'])if(!n[c]&&v[c])n[c]=v[c];if(hjProv.test(r.nombre)&&v.nombre){n.nombre=v.nombre;if(!n.tipo||n.tipo==='Otro')n.tipo=txTipo(n.nombre)}
+  const v=cptLee(tx),n={...r};if(!renglones(n.ing).length&&v.ing)n.ing=v.ing;if(!renglones(n.pasos).length&&v.pasos)n.pasos=v.pasos;if(!renglones(n.ing).length&&!renglones(n.pasos).length)n.pasos=tx;for(const c of['tiempo','rinde','historia'])if(!n[c]&&v[c])n[c]=v[c];if(hjProv.test(r.nombre)&&v.nombre){n.nombre=v.nombre;if(!n.tipo||n.tipo==='Otro')n.tipo=txTipo(n.nombre)}
   if(!n.persona&&v.persona){n.persona=v.persona;if(!n.rel||n.rel==='Otra'){n.rel='';relDe(n);n.rel||='Otra'}}
   abrirForm({...limpio(),...n,dictado:tx.slice(0,30000),toco:true,cptr:1,nota:nota||'Esto leí de su hoja. Revíselo y guarde.'});capturaEd();
 }
@@ -11510,7 +12002,7 @@ const hjOjo=x=>x.mal&&!renglones(x.ing).length&&!renglones(x.pasos).length?'<sma
 const TXSAL=[/\b(?:pastel(?:es)?|rosca|pay|pie|tarta|budin|gelatina|crepas?|mousse)\b.*\b(?:azteca|salad[oa]s?|carne|res|pollo|pavo|puerco|cerdo|jamon|atun|salmon|sardinas?|pescado|camaron(?:es)?|surimi|mariscos?|papas?|verduras?|espinacas?|rajas|huitlacoche|hongos|champinones|tortillas?|chorizo|brocoli|coliflor)\b/,/\b(?:pan|panque|muffins?|roles?)\b.*\b(?:carne|pollo|pavo|puerco|cerdo|atun|salmon|sardinas?|pescado)\b/];
 const TXMAS={Postre:/\b(?:jericallas?|mermeladas?|ate de)\b/,Bebida:/\b(?:rompope|chocolate caliente|chocomilk)\b/,'Plato fuerte':/\b(?:bacalao|romeritos|pizzas?|sushi|croquetas?|calabacitas|mole|pipian|tinga|cochinita|barbacoa|carnitas|picadillo|guisado|estofado|asado|adobada|fajitas|discada|lomo|chuletas?|filetes?|arrachera|mixiotes?|chicharron|cordero|borrego|conejo|pulpo|mojarras?|tilapia|huachinango|ceviche|aguachile|paella|lasana|espagueti|spaghetti|macarrones|hamburguesas?|alitas|enfrijoladas?|entomatadas?|enmoladas?|pastas?|fettuccine|ravioles|noquis|canelones|coliflor|berenjenas?|lentejas|chicken|beef|pork|steak|shrimp|chiles? (?:rellenos?|en nogada))\b/};
 function txTipo(n){
-  const s=norm(n).trim();if(!s)return'Otro';if(/\brosca de reyes\b/.test(s))return'Pan';if(/\bmole de olla\b/.test(s))return'Sopa o caldo';if(/\baguas? frescas?\b/.test(s))return'Bebida';if(TXSAL.some(x=>x.test(s)))return'Plato fuerte';
+  const s=norm(n).trim();if(!s)return'Otro';if(/\brosca de reyes\b/.test(s))return'Pan';if(/\bmole de olla\b/.test(s))return'Sopa o caldo';if(/\baguas? frescas?\b/.test(s))return'Bebida';if(SEPTM.test(s)||TXSAL.some(x=>x.test(s)))return'Plato fuerte';if(SEPTD.test(s)&&!SEPTS.test(s))return'Postre';
   const i=x=>{const m=x.exec(s);return m?m.index:-1},l=ENLT.map(([t,x])=>({t,i:[i(x),TXMAS[t]?i(TXMAS[t]):-1].filter(y=>y>=0).sort((a,b)=>a-b)[0]??-1})).filter(x=>x.i>=0);if(!l.length)return'Otro';
   const b=l.reduce((a,x)=>x.i<a.i?x:a);return b.t==='Guarnición'&&!/^(?:ensalada|pure)\b/.test(s)&&l.some(x=>x.t==='Plato fuerte')?'Plato fuerte':b.t;
 }
@@ -12019,7 +12511,7 @@ function ftVer(l,i=0,t=''){
 }
 function ftLista(r){
   const l=[],s=new Set(),m=(id,t,k)=>{if(typeof id==='string'&&fotoUrl(id)&&!s.has(id)){s.add(id);l.push({id,t,k})}};m(r.foto,r.nombre,'foto');
-  for(const v of vecesDe(r))m(v.foto,`Cómo quedó, ${ftDia(v.fecha)}`,'vez');renglones(r.pasos).forEach((x,i)=>m(fotoPaso(r,x),`Paso ${i+1}`,'paso'));
+  for(const v of vecesDe(r))m(v.foto,`Cómo quedó, ${ftDia(v.fecha)}`,'vez');pasosN(r).forEach((x,i)=>m(fotoPaso(r,x),`Paso ${i+1}`,'paso'));
   const h=hjHojas(r).filter(x=>fotoUrl(x));h.forEach((x,i)=>m(x,h.length>1?`Hoja ${i+1} de ${h.length}`:'La hoja original','hoja'));return l;
 }
 function ftAbre(id,b){
@@ -12164,7 +12656,7 @@ document.addEventListener('click',e=>{
 });
 $('orden').addEventListener('change',()=>{if($('pofd').open)$('pofd').close()});
 function reBarra(){
-  const b=$('reBa'),r=b&&R.find(x=>x.id===actual),l=r?renglones(r.pasos).length:0,si=!!l&&!(dpgN===0&&$('ver').querySelector('.quedo'));
+  const b=$('reBa'),r=b&&R.find(x=>x.id===actual),l=r?pasosN(r).length:0,si=!!l&&!(dpgN===0&&$('ver').querySelector('.quedo'));
   if(b){b.hidden=!si;if(si){const g=(mem('cocina')||{})[r.id]||0,t=g>0&&g<l?`Seguir en el paso ${g+1}`:'Empezar a cocinar',c=$('cocinar');if(c.textContent!==t)c.textContent=t}}
   const h=document.documentElement,v=si&&vista==='ver';if(v!==h.classList.contains('re-ba')){h.classList.toggle('re-ba',v);h.style.setProperty('--rt',$('relojes').offsetHeight+'px')}
 }
