@@ -1,6 +1,6 @@
-const HUELLA='a725afc57f345dabe2657369f55bdd613920416dec252c702c3c5ef74f159ddf';
-// Guarda la app en el teléfono para que abra sin internet. Versión b14df58be7
-const CACHE='jauria-b14df58be7',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',LIBC='libs-0283fd3b',BASE=["./", "index.html", "manifest.webmanifest", "icono-32.png", "icono-180.png", "icono-192.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js", "lib/jspdf/4.2.1/jspdf.umd.min.js"];
+const HUELLA='2f6bd47c7eb663e319b58cb31f480487d5ee651ff26e6060bab4e5ab10a16404';
+// Guarda la app en el teléfono para que abra sin internet. Versión 71e5ee9213
+const CACHE='jauria-71e5ee9213',LECTOR='lector-tesseract-7',OIDO='oido-whisper-base-2',LIBC='libs-0283fd3b',BASE=["./", "index.html", "manifest.webmanifest", "icono-32.png", "icono-180.png", "icono-192.png"],LIBS=["lib/mammoth/1.6.0/mammoth.browser.min.js", "lib/pdf.js/3.11.174/pdf.min.js", "lib/pdf.js/3.11.174/pdf.worker.min.js", "lib/jspdf/4.2.1/jspdf.umd.min.js"];
 const esApp=async r=>r.ok&&(t=>t.includes('recetas-jauria')&&t.trimEnd().endsWith('</html>'))(await r.clone().text());
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(async c=>{
   // primero la copia que el teléfono acaba de bajar al abrir, sin pedir nada a internet; si no está o no es exactamente esta versión, se baja
